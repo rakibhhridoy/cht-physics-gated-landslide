@@ -1,0 +1,14 @@
+  diverged (non-finite logits): {'width': 176, 'layers': 1, 'dropout': np.float64(0.2768750397348094), 'lr': 0.010000000000000004, 'weight_decay': 2.3079297154462624e-05, 'lambda_F': 0.09272600171256122, 'lambda_M': 0.10315876871341446, 'lambda_P': 0.26092055515819346, 'focal_gamma': np.float64(0.33002571531504055)}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/p2/src/tune/run.py", line 70, in <module>
+    main()
+  File "/workspace/p2/src/tune/run.py", line 64, in main
+    run.finish({"best_inner_auc": float(hist.auc.max()), "s_per_eval": round((time.time() - t0) / budget, 1)},
+  File "/workspace/p2/src/common/runs.py", line 45, in finish
+    progress(self.step, task_ids, self.id, headline)
+  File "/workspace/p2/src/common/runs.py", line 50, in progress
+    with open(ROOT / "logs" / "progress.md", "a") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/p2/logs/progress.md'

@@ -1,0 +1,44 @@
+framework_item,framework_section,factor_list_entries,status
+Elevation (FABDEM),Baseline covariates,elevation,baseline16; screened
+Slope (FABDEM),Baseline covariates; FoS,slope,baseline16; FoS role
+Aspect sine and cosine (FABDEM),Baseline covariates,aspect_sin; aspect_cos,baseline16; screened
+Plan curvature (FABDEM),Baseline covariates,plan_curv,baseline16; screened
+Profile curvature (FABDEM),Baseline covariates,prof_curv,baseline16; screened
+"Local relief, 300 m window",Baseline covariates,relief_300m (relief_100m replaced),baseline16; screened
+Topographic wetness index,Baseline covariates; FoS wetness,twi; sca,baseline16 (twi); FoS role
+Air temperature 2 m (ERA5-Land),Baseline covariates,t2m_annual,"baseline16; year before"
+"Soil water, top layer (ERA5-Land)",Baseline covariates,soil_water_l1_annual,"baseline16; year before"
+NDVI annual median,Baseline covariates,ndvi_annual,"baseline16; year before"
+NDMI annual median,Baseline covariates,ndmi_annual,"baseline16; year before"
+NBR annual median,Baseline covariates,nbr_annual,"baseline16; year before"
+VV backscatter,Baseline covariates,s1_vv_annual,"baseline16; year before (from 2015)"
+VH backscatter,Baseline covariates,s1_vh_annual,"baseline16; year before (from 2015)"
+Dynamic World tree probability,Baseline covariates,dw_tree_prob_annual,"baseline16; year before (from 2015)"
+"FABDEM terrain derivatives (TPI, TRI, SPI, distance to drainage, HAND, windward)",Terrain and hydrography,tpi_150; tpi_450; tpi_1500; tri; spi; dist_drainage; hand; windward,screened
+Copernicus GLO-30,Terrain and hydrography,hillcut_nf (input); DEM disagreement flag (S05),input / QC
+SRTM v3 (2000),Terrain and hydrography,hillcut_nf (input),input
+"Slope units, HAND, drainage network",Terrain and hydrography,graph (S07),graph
+USGS geology OF 97-470,"Geology, soils and strength",geology (area fractions),categorical factor; FoS priors
+Faults,"Geology, soils and strength",dist_faults,screened
+SoilGrids 2.0 texture and bulk density,"Geology, soils and strength",clay; sand; bdod,screened; FoS role
+Regolith depth (Pelletier),"Geology, soils and strength",soil_depth,FoS role
+SoilKsatDB,"Geology, soils and strength",(Ks bounds in the FoS model),physics input (S09)
+Strength priors,"Geology, soils and strength",(c' phi' gamma priors in the FoS model),physics input (S09)
+HiHydroSoil v2,"Geology, soils and strength",ksat (not used),framework: not needed
+GLHYMPS 2.0,"Geology, soils and strength",-,framework: not needed
+ESA WorldCover v200,"Land cover, vegetation and human modification",worldcover (area fractions),categorical factor
+Global Forest Change,"Land cover, vegetation and human modification",treecover2000; forest_loss_before,"screened; loss by year before"
+Canopy height,"Land cover, vegetation and human modification",canopy,FoS role (root cohesion)
+Sentinel-2 monsoon median NDVI,"Land cover, vegetation and human modification",ndvi_monsoon (not used),"2019-2024 product post-dates training landslides; annual NDVI of the year before used (leakage rule)"
+Sentinel-1 GRD,"Land cover, vegetation and human modification",s1_vv_annual; s1_vh_annual,baseline covariates
+Landsat Collection 2,"Land cover, vegetation and human modification",ndvi/ndmi/nbr_annual before 2017,baseline covariates
+OpenStreetMap roads,"Land cover, vegetation and human modification",dist_roads; road_cells (node road density),human modification
+Google Open Buildings,"Land cover, vegetation and human modification",buildings_2016 (node building density),human modification
+Hill-cutting index,"Land cover, vegetation and human modification",hillcut_nf,human modification
+Rohingya camp outlines,"Land cover, vegetation and human modification",camp_frac,human modification
+Administrative boundaries,"Land cover, vegetation and human modification",(districts for folds and aggregation),aggregation
+Dynamic World,"Land cover, vegetation and human modification",dw_tree_prob_annual,baseline covariate
+"Population (WorldPop, GHSL)","Land cover, vegetation and human modification",worldpop_2020 (not used),framework: not needed
+GPM IMERG V07,"Rainfall, soil moisture and climate",(daily rainfall and design recharge; not a static factor),dynamic (S09 / daily model)
+ERA5-Land,"Rainfall, soil moisture and climate",t2m_annual; soil_water_l1_annual,baseline covariates
+AlphaEarth embeddings,Comparison rung E,-,deferred (README)

@@ -1,0 +1,22 @@
+# Study regions (framework: "Study domain and data rule"). Areas are approximate (framework open question: BBS 2022).
+reuse_root: "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper"   # read-only earlier project
+chittagong:
+  enabled: true
+  crs: "EPSG:32646"          # UTM 46N
+  resolution_m: 30
+  grid_reference: "data/processed/grid.json (earlier project)"
+  bbox_wgs84: [91.35, 20.55, 92.85, 23.85]   # lon_min, lat_min, lon_max, lat_max (ERA5 extract of the earlier project)
+  boundaries: "OCHA COD-AB adm2 (bgd_adm2.geojson)"
+  districts:
+    - {name: Chattogram,   area_km2: 5280, setting: "Low urban hills, metropolitan fringe"}
+    - {name: "Cox's Bazar", area_km2: 2490, setting: "Coastal hills, Inani anticline, refugee camps"}
+    - {name: Rangamati,    area_km2: 6120, setting: "Dissected hills around Kaptai Lake"}
+    - {name: Khagrachhari, area_km2: 2750, setting: "Ranges bordering Tripura"}
+    - {name: Bandarban,    area_km2: 4480, setting: "Highest, steepest, most forested terrain"}
+  total_area_km2: 21100
+  lat_range: [20.7, 23.7]
+taiwan:
+  enabled: false             # DEFERRED (author, 18-20 Oct 2026); see README.md
+  domain: "Western Foothills geological province, Central Geological Survey map"
+  crs: "EPSG:32651"          # UTM 51N
+  resolution_m: 30

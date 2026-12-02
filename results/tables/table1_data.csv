@@ -1,0 +1,6 @@
+source,records_in,records_out,last_step
+rabby_li_2020,730,651,cleaned total
+nasa_glc,62,56,7 clip to domain
+nasa_open_2023,1811,1728,labels: static nodes
+news_reports,213,188,7 clip to domain
+sentinel2_scars,1612,0,labels: static nodes

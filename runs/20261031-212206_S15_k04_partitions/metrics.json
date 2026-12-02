@@ -1,0 +1,90 @@
+{
+ "check4_partitions_supported": false,
+ "summary": [
+  {
+   "partition": "blk",
+   "metric": "auc",
+   "folds": 10,
+   "mean_gain": -0.0078,
+   "mean_ci_low": -0.022,
+   "mean_ci_high": 0.0195,
+   "folds_positive": 5,
+   "folds_ci_excl_zero": 1,
+   "left_out_min": -0.0122,
+   "left_out_max": -0.002,
+   "sign_kept_all_left_out": true,
+   "left_out_positive_all": false
+  },
+  {
+   "partition": "blk",
+   "metric": "sr_auc",
+   "folds": 10,
+   "mean_gain": -0.0152,
+   "mean_ci_low": -0.0297,
+   "mean_ci_high": 0.0118,
+   "folds_positive": 2,
+   "folds_ci_excl_zero": 3,
+   "left_out_min": -0.0193,
+   "left_out_max": -0.0086,
+   "sign_kept_all_left_out": true,
+   "left_out_positive_all": false
+  },
+  {
+   "partition": "cv",
+   "metric": "auc",
+   "folds": 5,
+   "mean_gain": 0.0147,
+   "mean_ci_low": NaN,
+   "mean_ci_high": NaN,
+   "folds_positive": 3,
+   "folds_ci_excl_zero": 2,
+   "left_out_min": 0.0078,
+   "left_out_max": 0.0194,
+   "sign_kept_all_left_out": true,
+   "left_out_positive_all": true
+  },
+  {
+   "partition": "cv",
+   "metric": "sr_auc",
+   "folds": 5,
+   "mean_gain": 0.0077,
+   "mean_ci_low": NaN,
+   "mean_ci_high": NaN,
+   "folds_positive": 3,
+   "folds_ci_excl_zero": 2,
+   "left_out_min": 0.0016,
+   "left_out_max": 0.0113,
+   "sign_kept_all_left_out": true,
+   "left_out_positive_all": true
+  },
+  {
+   "partition": "lodo",
+   "metric": "auc",
+   "folds": 5,
+   "mean_gain": 0.0065,
+   "mean_ci_low": NaN,
+   "mean_ci_high": NaN,
+   "folds_positive": 2,
+   "folds_ci_excl_zero": 2,
+   "left_out_min": -0.0036,
+   "left_out_max": 0.0135,
+   "sign_kept_all_left_out": false,
+   "left_out_positive_all": false
+  },
+  {
+   "partition": "lodo",
+   "metric": "sr_auc",
+   "folds": 5,
+   "mean_gain": 0.0011,
+   "mean_ci_low": NaN,
+   "mean_ci_high": NaN,
+   "folds_positive": 2,
+   "folds_ci_excl_zero": 2,
+   "left_out_min": -0.0053,
+   "left_out_max": 0.0063,
+   "sign_kept_all_left_out": false,
+   "left_out_positive_all": false
+  }
+ ],
+ "wall_s": 79.6
+}

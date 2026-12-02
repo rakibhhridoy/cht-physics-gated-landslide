@@ -1,0 +1,12 @@
+{
+ "units": [
+  "20261031-110748_S15_pgnn_params_cv0",
+  "20261031-110748_S15_pgnn_params_cv1",
+  "20261031-110755_S15_pgnn_params_cv2",
+  "20261031-110843_S15_pgnn_params_cv3",
+  "20261031-110844_S15_pgnn_params_cv4"
+ ],
+ "rows": 1884720,
+ "weakest_corner": 0.4264888153147417,
+ "wall_s": 1.9
+}

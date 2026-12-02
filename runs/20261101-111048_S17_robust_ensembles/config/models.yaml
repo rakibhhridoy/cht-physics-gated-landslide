@@ -1,0 +1,78 @@
+# Model ladder, physics and hybrid (framework: Modules, "Model ladder and benchmarks", physics sections)
+ladder:
+  B1: {tier: 0, models: [logreg, rf, mlp, xgb], inputs: baseline16, unit: cell_scored_on_nodes, mlp_unit: node}
+  B2: {tier: 1, models: [logreg, rf, mlp, xgb], inputs: full_stack_screened, unit: cell_scored_on_nodes}
+  P:  {tier: 2, models: [slope_alone, fos_published, fos_calibrated], unit: node}
+  X:  {tier: 2, models: [xgb], inputs: full_stack_screened, unit: cell_scored_on_nodes}
+  G1: {tier: control, model: gcn, edges: [adj]}
+  G2: {tier: control, model: sage, edges: [adj]}
+  G3: {tier: control, model: gat, edges: [adj, flow]}
+  G4: {tier: control, model: rgcn, edges: [adj, flow, chan]}
+  G:  {tier: 2, model: physics_gnn, variants: [bounded, unbounded], edges: [adj, flow, chan]}
+  H:  {tier: 3, model: physics_gated_hybrid, ablations: [no_G, no_X, no_F, unweighted_mean, nn_logistic]}
+  E:  {tier: comparison, model: xgb_alphaearth, enabled: false}   # DEFERRED
+cell_to_node_score: p90                     # mean and max in check 7
+baseline16: [elevation, slope, aspect_sin, aspect_cos, plan_curv, prof_curv, relief_300m, twi,
+             t2m_annual, soil_water_l1_annual, ndvi_annual, ndmi_annual, nbr_annual, s1_vv_annual, s1_vh_annual,
+             dw_tree_prob_annual]
+baseline16_year: calendar_year_before       # Landsat before 2017; S1 and Dynamic World from 2015
+graph:
+  delineation: r.slopeunits                # tuned per district; three delineations (r0, r1, r2) for check 7
+  segments: hand_terciles
+  edges:
+    adj: {directed: false, min_shared_cells: 1, weight: normalised_shared_boundary}
+    flow: {directed: true, source: dinf, weight: outflow_share}
+    chan: {directed: true, weight: upstream_area_ratio}
+physics:
+  fos: infinite_slope
+  wetness: "m = min(1, R a / (T b sin beta)), T = Ks z cos beta"
+  design_recharge: district_p99_3day_rain
+  slope_at: node_p90
+  monte_carlo_draws: 500
+  priors: [rangamati_residual_colluvial, bhuban_w, bokabil_w, upper_marine_shale, tipam_ums_contact, tipam_w,
+           dupitila_w, girujan, kutupalong_soils]
+  calibration:
+    params: [c_eff, phi_eff, depth_multiplier]
+    likelihoods:                           # both fitted; choice at gate G3 (README)
+      literal: "P(fail) = Phi((1 - FS)/sigma)"
+      completeness: "P = q Phi((1 - FS)/sigma), q ~ Beta(1,1)"
+    fit_on: training_folds_only
+    engine: "PyMC (NUTS via numpyro backend), ArviZ diagnostics"
+  very_safe: {definition: "pi_pub < 0.05 under saturation, published priors", top_area: 0.10}
+sampling:
+  tau: 1.5
+  tau_steepest_class: 1.2
+  near_share: 0.5
+  near_hops: [1, 2]
+  match_slope_histogram: per_district
+  scar_exclusion_m: 20
+  daily: {min_days_from_event: 15, min_rain_7d_mm: 2, storm_in_one_fold: true}
+  pos_neg_ratio: "1:2"
+  fresh_draw_per_member: true
+  comparisons: [random, flat_terrain, failure_probability_class]
+loss: {base: focal, p_hi: 0.7, p_lo: 0.3, mono_on: [wetness, routed_inflow], slope_unconstrained: true,
+       collocation: unlabelled_all_districts}
+physics_gnn:
+  flow_hops: 3                             # 1-5 in ablation
+  context: graphsage_adjacency
+  ensemble: 10                             # cut rule 1: 10 -> 5 only if G3 projection overruns
+  ensemble_varies: [seed, negative_draw, delineation]
+  ks_bounds: soilksatdb_p5_p95_by_texture
+  output_head: "sigma(a (1 - F) + g_A(e) + g_V(h)), a > 0"
+hybrid:
+  experts: [G, X, F]
+  pF: "Phi((1 - FS_cal)/sigma)"
+  gate: softmax
+  gate_features: [logit_pi_cal, hillcut_index, dist_roads, building_density]
+  sign_constraints: {G: "+pi_cal", X: "+human_modification only", F: remainder}
+  fit: penalised_likelihood_out_of_fold
+daily:
+  index: ari7
+  exponent: 2
+  model: "sigma(b0 + b1 log(1+ARI) + b2 logit S + b3 log(1+ARI) logit S)"
+  calibration: isotonic_training_years
+  alert: false_alarm_budget_per_district_year
+  comparisons: [ari7_alone, learned_daily_1_3_7_30d, learned_daily_plus_era5_sm, lhasa_v2, published_thresholds,
+                nasa_global_susceptibility]
+  climate: {ensembles: [mishra_2020_13, nex_gddp_5], ssp: [ssp245, ssp585], horizon: mid_century}   # cut rule 4
+metrics: [auc, average_precision, sr_auc, capture_top_1_5_10_20, transfer_loss, brier, reliability, morans_i_999]

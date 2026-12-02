@@ -1,0 +1,23 @@
+{
+ "model": "xgb",
+ "outer": "cv0",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "n_estimators": 278,
+  "max_depth": 10,
+  "learning_rate": 0.07712349726451022,
+  "subsample": 0.8144322438515285,
+  "colsample_bytree": 0.3,
+  "min_child_weight": 1.0,
+  "gamma": 0.0,
+  "reg_lambda": 0.4957719260384128
+ },
+ "best_inner_auc": 0.8767949703445848,
+ "s_per_eval": 14.8,
+ "wall_s": 2954,
+ "likelihood": "completeness",
+ "outer_auc": 0.8665651810297034,
+ "final_wall_s": 264
+}

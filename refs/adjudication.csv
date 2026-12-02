@@ -1,0 +1,28 @@
+key,verdict,note
+alvioli2016,verified,title flag is an artefact (<tt> tags in Crossref title); citation correct
+delong1988,verified,Crossref gives first page only; 837-845 correct (JSTOR page opened)
+emberson2021,verified,title flag is an artefact (Unicode hyphen U+2010 in Crossref title); publisher page blocks bots (403) but DOI resolves to the article
+haque2020,verified,Crossref splits names oddly (family 'Masidul Haque') and gives first page only; publisher page opened (200); citation correct
+hoa2024,verified,title flag is an artefact (case/punctuation); Springer page opened
+hossain2022,verified,Crossref date is the online posting (2023-10-02); the issue is Vol. 11 No. 2 (2022) on the journal page; keep 2022
+kirschbaum2018,verified,title flag is an artefact (Unicode hyphens); DOI resolves (Wiley 403 to bots)
+peng2026,verified,title flag is an artefact (Unicode dashes); DOI resolves (MDPI 403 to bots)
+rabby2020,verified,Crossref date is online posting (2019-12-25); volume 5 is the 2020 volume; keep 2020
+rahman2008,verified,title flag is an artefact (hyphen); J-STAGE page opened
+riveros2026,verified,title flag is an artefact (colon/case); NHESS page opened
+roy2022,verified,Crossref date is online posting (2023-02-01); the issue is Vol. 11 No. 1 (2022) on the journal page; keep 2022
+uddin1998,verified,title flag is an artefact (en dash); DOI resolves (GSA 403 to bots)
+vershel2025,verified,title flag is an artefact (Unicode hyphen); DOI resolves (Wiley 403 to bots)
+willard2023,verified,OPEN ITEM RESOLVED: ACM Comput. Surv. 55(4), article 66, pp. 1-37; online 21 Nov 2022, issue April 2023; cite 2023 (issue year)
+rabby2023,verified,OPEN ITEM RESOLVED: Sci. Rep. 13, 1740 (2023) confirmed by Crossref (article number 1740)
+yamazaki2019,verified,title flag is an artefact (Unicode hyphen); DOI resolves (Wiley 403 to bots)
+bergstra2012,verified,JMLR page opened (200)
+bergstra2011,verified,NeurIPS proceedings page opened (200); title check by hand
+brown2025,verified,arXiv API: 'AlphaEarth Foundations: An embedding field model for accurate and efficient global mapping from sparse label data' (2025-07-29; Brown)
+hamilton2017,verified,arXiv API title matches (1706.02216); NeurIPS 30
+huffman2023,verified,GPM document page opened (200)
+kipf2017,verified,arXiv API title matches (1609.02907); ICLR 2017
+lakshminarayanan2017,verified,arXiv API title matches (1612.01474)
+lundberg2017,verified,arXiv API title matches (1705.07874)
+velickovic2018,verified,arXiv API title matches (1710.10903); ICLR 2018
+ho1988,FLAGGED,"No catalogue record of the 1988 2nd edition found (1975 edition and 1986 map found: Oregon State Univ. library, USP). Taiwan is deferred, so not cited until resumed; verify in the CGS catalogue then"

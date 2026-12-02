@@ -1,0 +1,16 @@
+{
+ "model": "logreg",
+ "outer": "cv2",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "l2": 67.31702160253346
+ },
+ "best_inner_auc": 0.8364587671332704,
+ "s_per_eval": 8.1,
+ "wall_s": 1630,
+ "likelihood": "completeness",
+ "outer_auc": 0.8160909432015384,
+ "final_wall_s": 46
+}

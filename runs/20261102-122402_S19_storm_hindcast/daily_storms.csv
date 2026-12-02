@@ -1,0 +1,9 @@
+storm,model,n_upazilas,n_pos,upazila_auc,perm_p,pos_in_top25pct_area,upazilas_in_top25pct_area,median_rank_pos,pos_ranks
+Aug 2024,combined,51,3,0.5208333333333333,0.4667,1,20,21.0,Pekua:15;Matiranga:21;Maheshkhali:39
+Aug 2024,rain (pixel ari7),51,3,0.7291666666666666,0.102,1,11,15.0,Matiranga:7;Maheshkhali:15;Pekua:23
+Aug 2024,static (hybrid),51,3,0.3680555555555555,0.7697,1,23,35.0,Pekua:15;Matiranga:35;Maheshkhali:47
+Aug 2024,LHASA (own run),51,3,0.5208333333333334,0.4579,0,3,28.0,Matiranga:17;Maheshkhali:28;Pekua:30
+Jul 2026,combined,51,9,0.7089947089947091,0.0266,6,22,16.0,Panchlaish:1;Sitakunda:7;Rangunia:11;Bandarban Sadar:12;Cox's Bazar Sadar:16;Lama:22;Chakaria:24;Rangamati Sadar:30;Ukhia:32
+Jul 2026,rain (pixel ari7),51,9,0.6441798941798942,0.0895,3,17,20.0,Panchlaish:5;Bandarban Sadar:9;Lama:11;Rangunia:19;Chakaria:20;Cox's Bazar Sadar:22;Sitakunda:24;Ukhia:34;Rangamati Sadar:36
+Jul 2026,static (hybrid),51,9,0.7301587301587301,0.0166,6,23,13.0,Panchlaish:1;Sitakunda:6;Rangunia:10;Cox's Bazar Sadar:12;Bandarban Sadar:13;Chakaria:22;Lama:25;Rangamati Sadar:28;Ukhia:30
+Jul 2026,LHASA (own run),51,9,0.5608465608465608,0.2976,0,6,28.0,Bandarban Sadar:7;Lama:9;Rangamati Sadar:14;Panchlaish:18;Cox's Bazar Sadar:28;Rangunia:31;Sitakunda:32;Chakaria:34;Ukhia:38

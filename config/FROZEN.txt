@@ -1,0 +1,11 @@
+# Cleaning rules frozen 2026-10-23 01:39 (S05), before any held-out fold is scored.
+# Check with: python -m src.clean.freeze --check
+combined sha256: 2522f10ba8af63905f96ba2592eec418fd1441bd035a2b1c509f8b7acca91981
+cfeecef99180d0db1ba422c03b3c51a81d82620880bbf315fc7a1b53d2a700a2  config/cleaning.yaml
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  src/clean/__init__.py
+763b2f64381a2c6f5ffcd6f2522782299811db39df290a4a6214ff1dcd03a482  src/clean/common.py
+b25b53b66ca7fa1d59bf8e961ea00600970f8630cd011bfaa9743c08d0789050  src/clean/fill.py
+8d2f7f219ee0cee8000c96568a60f7bf3553da80d4fe3b395e0eda39d2979e9a  src/clean/freeze.py
+18959110f6d1ae781e2694dacf44e32ce02da928c5f454e9adb51c0378bf20da  src/clean/inventory.py
+769dca464f2a9182602974657007f30c76355e333bff8f804a9890eeacb4f9fa  src/clean/rain_qm.py
+ad04fee6096edd4b653c0b387486508ab1614352b173c58d99536879ba04c330  src/clean/rasters.py

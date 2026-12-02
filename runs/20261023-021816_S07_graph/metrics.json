@@ -1,0 +1,337 @@
+{
+ "summary": {
+  "r1": {
+   "nodes": 214151,
+   "landslide_nodes": 412,
+   "rabby_off_node": 15,
+   "nasa23_off_node": 0,
+   "fwd2023_nodes": 1021,
+   "edges": {
+    "adj": 721587,
+    "flow": 795433,
+    "chan": 98241
+   },
+   "folds": {
+    "catchment": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      83,
+      83,
+      82,
+      82,
+      82
+     ],
+     "cut_edges": 52727,
+     "border_nodes": 22743
+    },
+    "latband": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      83,
+      82,
+      82,
+      82,
+      83
+     ],
+     "cut_edges": 7031,
+     "border_nodes": 3089
+    },
+    "block": {
+     "folds": 10,
+     "landslide_nodes_per_fold": [
+      42,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      42,
+      41
+     ],
+     "cut_edges": 146647,
+     "border_nodes": 59619
+    },
+    "district": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      117,
+      70,
+      102,
+      60,
+      63
+     ],
+     "cut_edges": 18342,
+     "border_nodes": 8654
+    }
+   },
+   "districts": {
+    "nodes": {
+     "Bandarban": 60468,
+     "Chattogram": 24648,
+     "Cox's Bazar": 14514,
+     "Khagrachhari": 41987,
+     "Rangamati": 72534
+    },
+    "landslide_nodes": {
+     "Bandarban": 63,
+     "Chattogram": 117,
+     "Cox's Bazar": 70,
+     "Khagrachhari": 60,
+     "Rangamati": 102
+    }
+   }
+  },
+  "r0": {
+   "nodes": 303749,
+   "landslide_nodes": 416,
+   "rabby_off_node": 15,
+   "nasa23_off_node": 0,
+   "fwd2023_nodes": 1120,
+   "edges": {
+    "adj": 1031902,
+    "flow": 1103499,
+    "chan": 138824
+   },
+   "folds": {
+    "catchment": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      83,
+      83,
+      84,
+      83,
+      83
+     ],
+     "cut_edges": 64036,
+     "border_nodes": 28193
+    },
+    "latband": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      84,
+      83,
+      83,
+      83,
+      83
+     ],
+     "cut_edges": 8836,
+     "border_nodes": 3921
+    },
+    "block": {
+     "folds": 10,
+     "landslide_nodes_per_fold": [
+      41,
+      42,
+      42,
+      42,
+      41,
+      42,
+      41,
+      42,
+      42,
+      41
+     ],
+     "cut_edges": 156686,
+     "border_nodes": 65059
+    },
+    "district": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      120,
+      68,
+      102,
+      58,
+      68
+     ],
+     "cut_edges": 21139,
+     "border_nodes": 9864
+    }
+   },
+   "districts": {
+    "nodes": {
+     "Bandarban": 83752,
+     "Chattogram": 36519,
+     "Cox's Bazar": 21434,
+     "Khagrachhari": 61304,
+     "Rangamati": 100740
+    },
+    "landslide_nodes": {
+     "Bandarban": 68,
+     "Chattogram": 120,
+     "Cox's Bazar": 68,
+     "Khagrachhari": 58,
+     "Rangamati": 102
+    }
+   }
+  },
+  "r2": {
+   "nodes": 129026,
+   "landslide_nodes": 369,
+   "rabby_off_node": 15,
+   "nasa23_off_node": 0,
+   "fwd2023_nodes": 845,
+   "edges": {
+    "adj": 434804,
+    "flow": 498121,
+    "chan": 57194
+   },
+   "folds": {
+    "catchment": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      74,
+      74,
+      74,
+      73,
+      74
+     ],
+     "cut_edges": 21205,
+     "border_nodes": 8736
+    },
+    "latband": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      74,
+      74,
+      73,
+      74,
+      74
+     ],
+     "cut_edges": 5650,
+     "border_nodes": 2418
+    },
+    "block": {
+     "folds": 10,
+     "landslide_nodes_per_fold": [
+      37,
+      37,
+      37,
+      37,
+      37,
+      36,
+      37,
+      37,
+      37,
+      37
+     ],
+     "cut_edges": 17532,
+     "border_nodes": 7009
+    },
+    "district": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      99,
+      64,
+      92,
+      52,
+      62
+     ],
+     "cut_edges": 14950,
+     "border_nodes": 6953
+    }
+   },
+   "districts": {
+    "nodes": {
+     "Bandarban": 36914,
+     "Chattogram": 14376,
+     "Cox's Bazar": 9189,
+     "Khagrachhari": 24579,
+     "Rangamati": 43968
+    },
+    "landslide_nodes": {
+     "Bandarban": 62,
+     "Chattogram": 99,
+     "Cox's Bazar": 64,
+     "Khagrachhari": 52,
+     "Rangamati": 92
+    }
+   }
+  },
+  "r1u": {
+   "nodes": 72615,
+   "landslide_nodes": 323,
+   "rabby_off_node": 6,
+   "nasa23_off_node": 0,
+   "fwd2023_nodes": 711,
+   "edges": {
+    "adj": 198352,
+    "flow": 313933,
+    "chan": 98241
+   },
+   "folds": {
+    "catchment": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      65,
+      65,
+      65,
+      64,
+      64
+     ],
+     "cut_edges": 25698,
+     "border_nodes": 10186
+    },
+    "latband": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      65,
+      64,
+      65,
+      64,
+      65
+     ],
+     "cut_edges": 4180,
+     "border_nodes": 1629
+    },
+    "block": {
+     "folds": 10,
+     "landslide_nodes_per_fold": [
+      32,
+      32,
+      32,
+      32,
+      33,
+      32,
+      32,
+      33,
+      33,
+      32
+     ],
+     "cut_edges": 83210,
+     "border_nodes": 29055
+    },
+    "district": {
+     "folds": 5,
+     "landslide_nodes_per_fold": [
+      85,
+      64,
+      79,
+      44,
+      51
+     ],
+     "cut_edges": 10844,
+     "border_nodes": 4796
+    }
+   },
+   "districts": {
+    "nodes": {
+     "Bandarban": 20406,
+     "Chattogram": 8406,
+     "Cox's Bazar": 5026,
+     "Khagrachhari": 14227,
+     "Rangamati": 24550
+    },
+    "landslide_nodes": {
+     "Bandarban": 51,
+     "Chattogram": 85,
+     "Cox's Bazar": 64,
+     "Khagrachhari": 44,
+     "Rangamati": 79
+    }
+   }
+  }
+ },
+ "wall_s": 4252.8
+}

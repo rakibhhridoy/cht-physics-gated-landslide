@@ -1,0 +1,16 @@
+{
+ "unit": "cv0",
+ "params_from": "/workspace/p2/runs/20261027-161203_S12_tune_physics_gnn_full_cv0_woa/best.json",
+ "params": {
+  "width": 95,
+  "layers": 2,
+  "dropout": 0.31137365256259486,
+  "lr": 0.0025339848109590607,
+  "weight_decay": 1.1304255227837181e-06,
+  "lambda_F": 0.004422562583132901,
+  "lambda_M": 0.041053697314929305,
+  "lambda_P": 0.005475785222412597,
+  "focal_gamma": 0.5129064526172308
+ },
+ "members": 10
+}

@@ -1,0 +1,20 @@
+{
+ "model": "mlp",
+ "outer": "cv1",
+ "inputs": "b16",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 119,
+  "layers": 1,
+  "dropout": 0.07058996915682361,
+  "lr": 0.0012049380973147231,
+  "weight_decay": 9.184131686586341e-07
+ },
+ "best_inner_auc": 0.7734826089343436,
+ "s_per_eval": 9.8,
+ "wall_s": 586,
+ "likelihood": "completeness",
+ "outer_auc": 0.6480958696475938,
+ "final_wall_s": 21
+}

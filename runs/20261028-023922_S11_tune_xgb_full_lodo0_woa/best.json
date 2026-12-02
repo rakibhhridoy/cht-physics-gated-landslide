@@ -1,0 +1,23 @@
+{
+ "model": "xgb",
+ "outer": "lodo0",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "n_estimators": 791,
+  "max_depth": 3,
+  "learning_rate": 0.27107916584518676,
+  "subsample": 0.5,
+  "colsample_bytree": 0.6450390998498465,
+  "min_child_weight": 6.4217863235644925,
+  "gamma": 0.0,
+  "reg_lambda": 0.10000000000000002
+ },
+ "best_inner_auc": 0.8630518597432899,
+ "s_per_eval": 12.1,
+ "wall_s": 2417,
+ "likelihood": "completeness",
+ "outer_auc": 0.8051211440911668,
+ "final_wall_s": 193
+}

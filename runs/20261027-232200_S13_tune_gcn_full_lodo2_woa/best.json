@@ -1,0 +1,20 @@
+{
+ "model": "gcn",
+ "outer": "lodo2",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 200,
+  "layers": 1,
+  "dropout": 0.4085345877097103,
+  "lr": 0.00010000000000000009,
+  "weight_decay": 6.148866843662417e-05
+ },
+ "best_inner_auc": 0.8435893991869724,
+ "s_per_eval": 65.4,
+ "wall_s": 3922,
+ "likelihood": "completeness",
+ "outer_auc": 0.8128870874348582,
+ "final_wall_s": 140
+}

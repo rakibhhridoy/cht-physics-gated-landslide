@@ -1,0 +1,24 @@
+{
+ "model": "physics_gnn",
+ "outer": "blk8",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 61,
+  "layers": 2,
+  "dropout": 0.20415026320051566,
+  "lr": 0.005547481240407649,
+  "weight_decay": 1.7802666891959916e-07,
+  "lambda_F": 0.03767232526724953,
+  "lambda_M": 0.17944022822950792,
+  "lambda_P": 0.31266887002107874,
+  "focal_gamma": 0.0
+ },
+ "best_inner_auc": 0.8777899729169835,
+ "params_from": "runs/20261027-161203_S12_tune_physics_gnn_full_cv2_woa/best.json",
+ "wall_s": 0,
+ "likelihood": "completeness",
+ "outer_auc": 0.8065289286908699,
+ "final_wall_s": 429
+}

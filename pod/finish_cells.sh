@@ -1,0 +1,65 @@
+#!/bin/bash
+# As finish_stage3.sh, for the cell-model CPU pod (pod/cells_pod.sh, 29 Oct): watch every 30 min, pull back and
+# verify when FINISHED, merge, delete the pod. Spend cap by pod time, not balance (another project's pod shares the
+# account): at CAP_USD / USD_PER_H hours after START the batch is stopped and what is done is pulled.
+#   bash pod/finish_cells.sh <pod_id> <host> <port> <start_epoch> [CAP_USD=15] [USD_PER_H=0.96]
+ID=$1; HOST=$2; PORT=$3
+REPO="/Volumes/SSD Ex/landslide-hybrid"
+DL="$REPO/logs/pod_cells"
+LOG="$REPO/logs/pod_watch.log"
+K=~/.runpod/ssh/RunPod-Key-Go
+r() { ssh -o StrictHostKeyChecking=no -o ConnectTimeout=20 -o ServerAliveInterval=30 -i $K -p $PORT root@$HOST "$@" </dev/null; }
+up() { until [ -d "$REPO/logs" ]; do sleep 60; done; }  # the external drive has dropped off USB (28 Oct)
+# never wait for the drive while the pod bills (30 Oct: SSD Ex away 05:55-12:35 held an idle pod ~6.7 h past FINISHED)
+say() { L="$LOG"; [ -d "$REPO/logs" ] || L=~/pod_watch.log; echo "$(date '+%Y-%m-%d %H:%M') $*" | tee -a "$L"; }
+
+START=$4; CAP=${5:-15}; RATE=${6:-0.96}
+STOP=$(awk "BEGIN{printf \"%d\", $START + $CAP / $RATE * 3600}")
+while true; do
+  s=$(r 'cat /workspace/status.txt' 2>/dev/null)
+  spent=$(awk "BEGIN{printf \"%.2f\", ($(date +%s) - $START) / 3600 * $RATE}")
+  say "${s:-pod unreachable}; spent ~USD $spent of $CAP"
+  echo "$s" | grep -q FINISHED && break
+  if [ "$(date +%s)" -ge "$STOP" ]; then
+    say "ALERT spend cap reached (~USD $spent): stopping the batch, pulling what is done"
+    r 'cd /workspace; pkill -f "[c]ells_pod.sh"; pkill -f "[x]args -P"; pkill -f "[s]rc.tune.run"; sleep 5;
+       echo "CAPPED done $(ls jobs/*.done | wc -l) total $(wc -l < joblist.txt)" > status.txt'
+    break
+  fi
+  now=$(date +%s); sleep $(( STOP - now < 1800 ? (STOP - now > 60 ? STOP - now : 60) : 1800 ))
+done
+
+[ -d "$REPO/logs" ] || DL=~/pod_pull_$ID  # drive away: pull to the internal disk, merge once it is back
+mkdir -p "$DL"
+ok=0
+for try in 1 2 3; do
+  r 'cd /workspace && tar -czf cells_out.tgz p2/runs jobs p2/logs/progress.md status.txt joblist.txt \
+     && md5sum cells_out.tgz | cut -d" " -f1 > cells_out.md5 && tar -tzf cells_out.tgz | grep -vc "/$" > cells_out.n' \
+    || { say "pack failed (try $try)"; continue; }
+  scp -o StrictHostKeyChecking=no -i $K -P $PORT root@$HOST:/workspace/cells_out.{tgz,md5,n} "$DL/" \
+    || { say "scp failed (try $try)"; continue; }
+  want=$(cat "$DL/cells_out.md5"); got=$(md5 -q "$DL/cells_out.tgz")
+  rm -rf "$DL/x" && mkdir -p "$DL/x" && tar -xzf "$DL/cells_out.tgz" -C "$DL/x" 2>/dev/null
+  n=$(find "$DL/x" -type f ! -name "._*" | wc -l | tr -d ' ')  # exFAT adds ._ sidecars
+  if [ "$want" = "$got" ] && [ "$n" = "$(cat "$DL/cells_out.n")" ]; then ok=1; break; fi
+  say "verify failed (try $try): md5 $want vs $got, files $n vs $(cat "$DL/cells_out.n")"
+done
+if [ $ok != 1 ]; then say "ALERT pull not verified; pod $ID left running"; exit 1; fi
+say "pulled and verified: $n files, md5 $got"
+
+runpodctl pod delete "$ID" > /dev/null 2>&1
+sleep 20
+if runpodctl pod list 2>/dev/null | grep -q "$ID"; then say "ALERT pod $ID still listed after delete"; exit 2; fi
+say "pod $ID deleted"
+up
+# merge: runs into the repo, job logs + status beside them, pod progress lines appended (pod clock is UTC)
+cp -Rn "$DL/x/p2/runs/"* "$REPO/runs/"
+rm -rf "$DL/jobs" && mv "$DL/x/jobs" "$DL/" && cp "$DL/x/status.txt" "$DL/x/joblist.txt" "$DL/"
+new=$(grep -vxF -f "$REPO/logs/progress.md" "$DL/x/p2/logs/progress.md")
+[ -n "$new" ] && { echo "- $(date '+%Y-%m-%d %H:%M') | S11 | W01 | - | cell pod lines merged below (pod clock UTC)"; echo "$new"; } >> "$REPO/logs/progress.md"
+nr=$(ls -d "$DL"/x/p2/runs/* | wc -l | tr -d ' '); nm=$(ls -d "$REPO"/runs/* | wc -l | tr -d ' ')
+say "merged $nr pod runs (repo now $nm runs); $(cat "$DL/status.txt")"
+find "$REPO/runs" "$DL" -name '._*' -delete 2>/dev/null
+
+rm -rf "$DL/x"
+echo DONE > "$DL/FINISHED"

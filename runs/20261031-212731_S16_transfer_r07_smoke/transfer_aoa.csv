@@ -1,0 +1,2 @@
+unit,district,threshold,di_median,share_nodes_inside,share_landslides_inside,pos_inside,pos_outside
+lodo0,Chattogram,0.7038077022818061,0.3646025067286364,0.9936452917388793,0.991304347826087,114,1

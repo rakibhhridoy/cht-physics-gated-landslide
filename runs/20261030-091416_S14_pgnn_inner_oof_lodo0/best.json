@@ -1,0 +1,22 @@
+{
+ "unit": "lodo0",
+ "params_from": "/workspace/p2/runs/20261027-164255_S12_tune_physics_gnn_full_lodo0_woa/best.json",
+ "params": {
+  "width": 42,
+  "layers": 2,
+  "dropout": 0.0,
+  "lr": 0.008587657697741953,
+  "weight_decay": 9.999999999999994e-08,
+  "lambda_F": 0.12645153476851448,
+  "lambda_M": 0.0010000000000000002,
+  "lambda_P": 6.663759113591279,
+  "focal_gamma": 0.9870014071248574
+ },
+ "calib_tags": [
+  "lodo0i1",
+  "lodo0i2",
+  "lodo0i3",
+  "lodo0i4"
+ ],
+ "members": 10
+}

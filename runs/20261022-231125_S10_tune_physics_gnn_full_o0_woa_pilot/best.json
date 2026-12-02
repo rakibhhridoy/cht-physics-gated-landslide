@@ -1,0 +1,22 @@
+{
+ "model": "physics_gnn",
+ "outer": 0,
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 32,
+  "layers": 1,
+  "dropout": 0.08840249090080424,
+  "lr": 0.0016639700130059313,
+  "weight_decay": 1.0000000000000004e-06,
+  "lambda_F": 0.010000000000000004,
+  "lambda_M": 0.010000000000000004,
+  "lambda_P": 0.20915209242578486,
+  "focal_gamma": 0.0
+ },
+ "best_inner_auc": 0.8565606388817313,
+ "wall_s": 906,
+ "s_per_eval": 15.1,
+ "likelihood": "completeness"
+}

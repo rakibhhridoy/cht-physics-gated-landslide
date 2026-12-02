@@ -1,0 +1,5 @@
+{
+ "rule": "Not supported",
+ "evidence": "transfer loss (cv - LODO AUC): trees +0.090 [-0.020,+0.209], GNN +0.086 [-0.036,+0.189], hybrid +0.099 [-0.006,+0.205]; physics_gnn - trees -0.004 [-0.088,+0.055] p_holm 1.000; hybrid - trees +0.008 [-0.020,+0.035] p_holm 1.000; adversarial AUC 0.992-1.000",
+ "wall_s": 115.0
+}

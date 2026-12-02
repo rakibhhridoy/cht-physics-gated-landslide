@@ -1,0 +1,16 @@
+{
+ "model": "logreg",
+ "outer": "lodo3",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "l2": 0.0076099707954724516
+ },
+ "best_inner_auc": 0.8122066780699407,
+ "s_per_eval": 8.4,
+ "wall_s": 1676,
+ "likelihood": "completeness",
+ "outer_auc": 0.8804752251238468,
+ "final_wall_s": 19
+}

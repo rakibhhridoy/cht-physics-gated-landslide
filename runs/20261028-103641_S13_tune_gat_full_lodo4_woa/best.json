@@ -1,0 +1,20 @@
+{
+ "model": "gat",
+ "outer": "lodo4",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 212,
+  "layers": 1,
+  "dropout": 0.4287021382937847,
+  "lr": 0.00011672695343339125,
+  "weight_decay": 8.291283895033417e-05
+ },
+ "best_inner_auc": 0.8536419535219912,
+ "s_per_eval": 32.9,
+ "wall_s": 1973,
+ "likelihood": "completeness",
+ "outer_auc": 0.7485465275720977,
+ "final_wall_s": 79
+}

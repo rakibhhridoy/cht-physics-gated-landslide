@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archive and the article."
+title: "Physics-gated machine learning for landslide susceptibility in the Chittagong Hill Tracts: code and data"
+version: 1.0.0
+date-released: 2026-12-02
+doi: 10.5281/zenodo.24741737
+license: MIT
+repository-code: https://github.com/rakibhhridoy/cht-physics-gated-landslide
+authors:
+  - family-names: Zubyer
+    given-names: Shoumik
+    orcid: https://orcid.org/0009-0006-4085-1493
+    affiliation: "Department of Soil, Water and Environment, University of Dhaka"
+  - family-names: Hasan
+    given-names: Md Rakib
+    orcid: https://orcid.org/0009-0002-4007-7590
+    affiliation: "Department of Soil, Water and Environment, University of Dhaka; Fermium Systems"

@@ -1,0 +1,24 @@
+{
+ "model": "physics_gnn_unbounded",
+ "outer": "lodo3",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 91,
+  "layers": 2,
+  "dropout": 0.1845211559848615,
+  "lr": 0.0070433958489501194,
+  "weight_decay": 4.97657212199731e-07,
+  "lambda_F": 0.037758225442284465,
+  "lambda_M": 0.2256000689685921,
+  "lambda_P": 1.5283558802050001,
+  "focal_gamma": 0.0
+ },
+ "best_inner_auc": 0.8159965401341538,
+ "s_per_eval": 26.4,
+ "wall_s": 1585,
+ "likelihood": "completeness",
+ "outer_auc": 0.8833373108114649,
+ "final_wall_s": 146
+}

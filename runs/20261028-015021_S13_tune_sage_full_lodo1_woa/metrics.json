@@ -1,0 +1,7 @@
+{
+ "best_inner_auc": 0.8116626175845819,
+ "s_per_eval": 32.0,
+ "outer_auc": 0.8846794723443647,
+ "final_wall_s": 44,
+ "wall_s": 1974.8
+}

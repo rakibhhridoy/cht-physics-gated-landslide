@@ -1,0 +1,16 @@
+{
+ "mean_auc": {
+  "blk": {
+   "ablate_noF": 0.8954,
+   "ablate_noG": 0.8966,
+   "ablate_noX": 0.8212,
+   "expert_F": 0.6335,
+   "expert_G": 0.8488,
+   "expert_X": 0.9002,
+   "hybrid": 0.8925,
+   "mean": 0.8913,
+   "nn_logistic": 0.9061
+  }
+ },
+ "wall_s": 24.4
+}

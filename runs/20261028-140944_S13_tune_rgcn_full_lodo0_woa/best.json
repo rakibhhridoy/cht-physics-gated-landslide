@@ -1,0 +1,20 @@
+{
+ "model": "rgcn",
+ "outer": "lodo0",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 94,
+  "layers": 1,
+  "dropout": 0.3684456199920481,
+  "lr": 0.00010000000000000009,
+  "weight_decay": 0.0010000000000000002
+ },
+ "best_inner_auc": 0.8639377219465075,
+ "s_per_eval": 27.3,
+ "wall_s": 1636,
+ "likelihood": "completeness",
+ "outer_auc": 0.8250320435637104,
+ "final_wall_s": 41
+}

@@ -1,0 +1,20 @@
+{
+ "model": "sage",
+ "outer": "lodo3",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 191,
+  "layers": 1,
+  "dropout": 0.4214140960632283,
+  "lr": 0.00010000000000000009,
+  "weight_decay": 4.608916335632205e-07
+ },
+ "best_inner_auc": 0.8494077491823911,
+ "s_per_eval": 38.0,
+ "wall_s": 2283,
+ "likelihood": "completeness",
+ "outer_auc": 0.8341697361190967,
+ "final_wall_s": 64
+}

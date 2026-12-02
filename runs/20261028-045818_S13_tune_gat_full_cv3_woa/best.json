@@ -1,0 +1,20 @@
+{
+ "model": "gat",
+ "outer": "cv3",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 252,
+  "layers": 3,
+  "dropout": 0.5,
+  "lr": 0.00010000000000000009,
+  "weight_decay": 1.6383384512319791e-06
+ },
+ "best_inner_auc": 0.8615966671476234,
+ "s_per_eval": 100.5,
+ "wall_s": 6031,
+ "likelihood": "completeness",
+ "outer_auc": 0.9100923817998591,
+ "final_wall_s": 263
+}

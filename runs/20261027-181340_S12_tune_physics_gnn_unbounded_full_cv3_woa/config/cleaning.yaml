@@ -1,0 +1,68 @@
+# Cleaning rules (framework: "Data cleaning and quality control"). Applied in this order; every step writes
+# records in / out / reason to the cleaning ledger. Frozen (config/FROZEN.txt hash) before any held-out fold is scored.
+inventory:
+  sources: [rabby_li_2020, nasa_open_2023, nasa_glc, news_reports, sentinel2_scars]
+  schema: [location, date, date_precision, location_accuracy_m, geometry_type, source]
+  dedup: {distance_m: 30, days: 3, same_place_and_day: true, keep: best_location_accuracy,
+          undated: same_year}                # year-only records: merged within 30 m if the same year (S05 reading)
+  location:
+    max_uncertainty_static_m: 250        # larger: keep date for district-day labels, drop from static node labels
+    min_slope_deg: 5                     # flatter or in water -> move to steepest cell within stated accuracy
+    max_move_m: 60                       # if none qualifies -> drop and log
+  one_point_per_failure:
+    polygon_to: highest_elevation_cell
+    min_polygon_cells_10m: 5             # varied 1-20 in robustness check 6
+  date_check: {min_rain_7d_mm: 2, rain_product: imerg_gauge_corrected, keep_if_other_trigger_named: true,
+               window: "7 days ending on the landslide day"}   # IMERG qm, nearest 0.1 deg cell
+  scar_check: {after_year: 2015, test: "monsoon NDVI drop, Sentinel-2 before vs after", unconfirmed: flag,
+               pre: [[-1, "10-15"], [0, "03-01"]], post: [[0, "10-15"], [1, "03-01"]],  # [year offset, MM-DD): same clear season before and after the monsoon
+               cloud_score_min: 0.6, ndvi_drop_min: 0.10, radius_m: 20}       # largest drop of 10 m pixels within 20 m
+  static_labels: {sources: [rabby_li_2020, nasa_open_2023], s2_candidates: validation_only}  # see README (S05)
+  clip: {to: five_districts, drop_built_up_flat: true}
+rasters:
+  grid: {chittagong_crs: "EPSG:32646", taiwan_crs: "EPSG:32651", resolution_m: 30}
+  resampling: {continuous: bilinear, categorical: mode}
+  terrain:
+    slope_from: fabdem_unfilled
+    fill_for_routing_only: true
+    dem_disagreement_flag_m: 20          # |FABDEM - GLO-30|
+  satellite: {mask_cloud_shadow: true, s1_drop_border_noise: true, s1_drop_layover_shadow: true}
+  rainfall: {gauge_qc: [impossible_values, neighbour_disagreement], imerg_correction: monthly_quantile_mapping}
+  outliers: {out_of_range: set_missing, robust_sd_inspect: 6}
+  ranges:                                # physical ranges [min, max]; outside -> missing (S06 applies, S05 counts)
+    terrain/dem: [-10, 1100]             # m; highest point of the five districts ~1,050 m
+    terrain/slope: [0, 90]               # deg
+    terrain/aspect: [-1, 360]            # -1 = flat (WhiteboxTools)
+    terrain/plan_curv: [-10, 10]
+    terrain/prof_curv: [-10, 10]
+    terrain/twi: [0, 40]
+    terrain/relief_100m: [0, 1100]
+    terrain/hand: [0, 1100]
+    terrain/dist_drainage: [0, 20000]
+    terrain/tri: [0, 500]
+    terrain/spi: [0, 1.0e12]
+    soil_depth: [0, 50]                  # m
+    ksat: [0.01, 5000]                   # cm/day
+    soil/clay: [0, 100]
+    soil/sand: [0, 100]
+    soil/bdod: [0.5, 2.2]                # g/cm3 (SoilGrids bdod scaled to g/cm3 upstream)
+    canopy: [0, 60]                      # m
+    imerg_annual_mm: [500, 8000]
+    dist_roads: [0, 100000]
+    dist_faults: [0, 300000]
+    gee/optical: [-10000, 10000]         # NDVI/NDMI/NBR x 1e4
+    gee/s1: [-5000, 2000]                # dB x 100
+    gee/dw: [0, 10000]                   # probability x 1e4
+    gee/era5/t2m: [5, 40]                # degC, annual mean
+    gee/era5/swvl1: [0, 0.8]             # m3/m3
+  s1_geometry: {look: [east, west], incidence_deg: [31, 45]}   # layover: slope towards sensor > incidence; shadow: slope away > 90 - incidence
+  gauge_qc: {impossible_mm: [0, 1000], neighbour: {value_mm: 150, neighbours: 3, neighbour_max_mm: 10, imerg_max_mm: 10}}
+  missing: {fill: slope_unit_median, add_flag: true}
+  collinearity: {spearman_abs_max: 0.8, vif_max: 5, keep: physical_role_in_fos}
+leakage:
+  no_post_event_covariates: true
+  changing_covariates_year: calendar_year_before
+  negatives_year: random_paired_landslide_year
+  no_coordinates: true
+  no_fold_ids: true
+label_noise: {method: confident_learning, action: flag_and_check_on_imagery, removed_only_in: K08}

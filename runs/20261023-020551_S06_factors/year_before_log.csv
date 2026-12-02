@@ -1,0 +1,10 @@
+covariate,records,first_year,clamped_to_first_year,after_landslide
+t2m_annual,2379,2000,4,4
+soil_water_l1_annual,2379,2000,4,4
+ndvi_annual,2379,2000,4,4
+ndmi_annual,2379,2000,4,4
+nbr_annual,2379,2000,4,4
+s1_vv_annual,2379,2015,297,297
+s1_vh_annual,2379,2015,297,297
+dw_tree_prob_annual,2379,2015,297,297
+forest_loss_before,2379,2001,6,6

@@ -1,0 +1,7 @@
+{
+ "best_inner_auc": 0.8777899729169835,
+ "params_from": "runs/20261027-161203_S12_tune_physics_gnn_full_cv2_woa/best.json",
+ "outer_auc": 0.840757530596175,
+ "final_wall_s": 415,
+ "wall_s": 420.3
+}

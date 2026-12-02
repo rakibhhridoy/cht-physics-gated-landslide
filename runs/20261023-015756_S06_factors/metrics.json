@@ -1,0 +1,30 @@
+{
+ "n_factors_full_stack": 27,
+ "dropped": {
+  "nbr_annual": "Spearman |rho| = 0.94 with ndmi_annual",
+  "tri": "Spearman |rho| = 0.94 with slope (kept: FoS role)",
+  "s1_vh_annual": "Spearman |rho| = 0.93 with s1_vv_annual",
+  "spi": "Spearman |rho| = 0.85 with sca (kept: FoS role)",
+  "tpi_150": "Spearman |rho| = 0.84 with tpi_450",
+  "bdod": "Spearman |rho| = 0.83 with soil_depth",
+  "relief_300m": "Spearman |rho| = 0.82 with soil_depth (kept: FoS role)",
+  "tpi_450": "Spearman |rho| = 0.82 with tpi_1500",
+  "elevation": "Spearman |rho| = 0.81 with soil_depth (kept: FoS role)",
+  "windward": "VIF 7.2 > 5",
+  "hand": "VIF 5.9 > 5",
+  "twi": "VIF 11.0 > 5 (only FoS-role variables left above 5)"
+ },
+ "after_landslide": 917,
+ "clamped": {
+  "t2m_annual": 4,
+  "soil_water_l1_annual": 4,
+  "ndvi_annual": 4,
+  "ndmi_annual": 4,
+  "nbr_annual": 4,
+  "s1_vv_annual": 297,
+  "s1_vh_annual": 297,
+  "dw_tree_prob_annual": 297,
+  "forest_loss_before": 6
+ },
+ "wall_s": 436.2
+}

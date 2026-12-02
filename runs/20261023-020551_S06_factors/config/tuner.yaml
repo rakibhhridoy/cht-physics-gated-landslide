@@ -1,0 +1,46 @@
+# Hyperparameter search (framework: "Hyperparameter search"). Tuning is never cut (README).
+tuner: woa
+woa: {whales: 20, b_spiral: 1.0, a_schedule: "linear 2 -> 0"}
+objective: {metric: mean_inner_fold_auc, tie_break: brier}
+where: inner_catchment_folds_only
+early_stopping_of_evaluations: false        # author, 18 Oct: full evaluations only
+budget: {logreg: 200, rf: 200, xgb: 200, mlp: 60, gcn: 60, sage: 60, gat: 60, rgcn: 60, physics_gnn: 60}
+evaluation_unit: one_ensemble_member
+main_run: {seeds: 1, per: [model, outer_fold]}
+check10: {tuners: [woa, tpe, random], seeds: 5, models: [xgb, physics_gnn], tpe_impl: optuna}
+integer: round
+categorical: index
+not_searched: [daily_logistic, hybrid_gate]   # penalised likelihood
+spaces:
+  xgb:
+    n_estimators: {type: int, low: 100, high: 1000}
+    max_depth: {type: int, low: 3, high: 10}
+    learning_rate: {type: float, low: 0.01, high: 0.3, log: true}
+    subsample: {type: float, low: 0.5, high: 1.0}
+    colsample_bytree: {type: float, low: 0.5, high: 1.0}
+    min_child_weight: {type: float, low: 1, high: 20}
+    gamma: {type: float, low: 0, high: 5}
+    reg_lambda: {type: float, low: 0.1, high: 10, log: true}
+  rf:
+    n_estimators: {type: int, low: 200, high: 1000}
+    max_features: {type: float, low: 0.2, high: 0.8}
+    min_samples_leaf: {type: int, low: 1, high: 20}
+  logreg:
+    l2: {type: float, low: 1.0e-4, high: 1.0e+2, log: true}
+  mlp: &nn
+    width: {type: int, low: 32, high: 256}
+    layers: {type: int, low: 1, high: 3}
+    dropout: {type: float, low: 0.0, high: 0.5}
+    lr: {type: float, low: 1.0e-4, high: 1.0e-2, log: true}
+    weight_decay: {type: float, low: 1.0e-6, high: 1.0e-3, log: true}
+  gcn: *nn
+  sage: *nn
+  gat: *nn
+  rgcn: *nn
+  physics_gnn:
+    <<: *nn
+    lambda_F: {type: float, low: 1.0e-2, high: 10, log: true}
+    lambda_M: {type: float, low: 1.0e-2, high: 10, log: true}
+    lambda_P: {type: float, low: 1.0e-2, high: 10, log: true}
+    focal_gamma: {type: float, low: 0.0, high: 3.0}
+    # flow hops fixed at 3 here; 1-5 in the graph ablation

@@ -1,0 +1,27 @@
+{
+ "mean_auc": {
+  "cv": {
+   "ablate_noF": 0.8755,
+   "ablate_noG": 0.8715,
+   "ablate_noX": 0.8327,
+   "expert_F": 0.626,
+   "expert_G": 0.8438,
+   "expert_X": 0.8623,
+   "hybrid": 0.877,
+   "mean": 0.8711,
+   "nn_logistic": 0.8746
+  },
+  "lodo": {
+   "ablate_noF": 0.7734,
+   "ablate_noG": 0.7804,
+   "ablate_noX": 0.7572,
+   "expert_F": 0.6407,
+   "expert_G": 0.7577,
+   "expert_X": 0.7719,
+   "hybrid": 0.7783,
+   "mean": 0.7777,
+   "nn_logistic": 0.7794
+  }
+ },
+ "wall_s": 89.5
+}

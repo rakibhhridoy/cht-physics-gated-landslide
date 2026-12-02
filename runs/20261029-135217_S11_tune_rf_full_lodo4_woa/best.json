@@ -1,0 +1,18 @@
+{
+ "model": "rf",
+ "outer": "lodo4",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "n_estimators": 964,
+  "max_features": 0.2844934393160344,
+  "min_samples_leaf": 1
+ },
+ "best_inner_auc": 0.858513075379298,
+ "s_per_eval": 69.1,
+ "wall_s": 13827,
+ "likelihood": "completeness",
+ "outer_auc": 0.8008454821689098,
+ "final_wall_s": 430
+}

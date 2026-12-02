@@ -1,0 +1,7 @@
+likelihood,road_distance,hill_cutting,hill_nodes,landslide_nodes,landslide_nodes_stable_saturated,share_landslides_on_stable_saturated,share_nodes_stable_saturated
+completeness,<50 m,cut (>2 m),1412,19,17,0.895,0.921
+completeness,<50 m,no cut,4824,92,65,0.707,0.924
+completeness,50-200 m,cut (>2 m),6678,32,23,0.719,0.901
+completeness,50-200 m,no cut,19206,117,76,0.65,0.863
+completeness,>200 m,cut (>2 m),39017,49,15,0.306,0.825
+completeness,>200 m,no cut,140505,103,61,0.592,0.754

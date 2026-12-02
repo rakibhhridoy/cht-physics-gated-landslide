@@ -1,0 +1,18 @@
+{
+ "model": "rf",
+ "outer": "cv2",
+ "inputs": "b16",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "n_estimators": 543,
+  "max_features": 0.27666716961435506,
+  "min_samples_leaf": 1
+ },
+ "best_inner_auc": 0.7779943303635642,
+ "s_per_eval": 37.7,
+ "wall_s": 7536,
+ "likelihood": "completeness",
+ "outer_auc": 0.8403236139358976,
+ "final_wall_s": 166
+}

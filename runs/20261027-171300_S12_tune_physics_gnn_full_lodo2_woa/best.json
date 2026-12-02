@@ -1,0 +1,24 @@
+{
+ "model": "physics_gnn",
+ "outer": "lodo2",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 98,
+  "layers": 3,
+  "dropout": 0.3426908530004603,
+  "lr": 0.010000000000000004,
+  "weight_decay": 2.946122514063629e-06,
+  "lambda_F": 0.005043055245632038,
+  "lambda_M": 0.05022540342964396,
+  "lambda_P": 0.005116373721875146,
+  "focal_gamma": 0.3545272961679088
+ },
+ "best_inner_auc": 0.8223432495000841,
+ "s_per_eval": 20.8,
+ "wall_s": 1250,
+ "likelihood": "completeness",
+ "outer_auc": 0.7981467863346844,
+ "final_wall_s": 621
+}

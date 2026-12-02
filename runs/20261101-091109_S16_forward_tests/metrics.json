@@ -1,0 +1,27 @@
+{
+ "a01_auc": {
+  "fos_cal": 0.7092,
+  "slope": 0.6816,
+  "physics_gnn": 0.6735,
+  "mean": 0.6735,
+  "ablate_noX": 0.6606,
+  "fos_pub": 0.659,
+  "ablate_noF": 0.654,
+  "nn_logistic": 0.653,
+  "hybrid": 0.6512,
+  "mlp_full": 0.6385,
+  "ablate_noG": 0.6276,
+  "xgb_full": 0.6163,
+  "mlp_b16": 0.6123,
+  "rf_full": 0.6088,
+  "logreg_full": 0.6007,
+  "xgb_b16": 0.5828,
+  "rf_b16": 0.56,
+  "logreg_b16": 0.5415
+ },
+ "dropped_events": {
+  "Pahartali": 3,
+  "Guimara": 1
+ },
+ "wall_s": 651.8
+}

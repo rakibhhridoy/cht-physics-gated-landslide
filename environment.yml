@@ -1,0 +1,36 @@
+# One environment for everything (S01). On this Mac the working setup is the anaconda base env (Python 3.11, torch
+# 2.5 CPU/MPS, torch_geometric, xgboost, optuna, numpyro, geo stack) plus an isolated venv ~/.venvs/lhybrid
+# (--system-site-packages) that adds pymc, arviz and cleanlab without changing base (their pins would downgrade
+# numpy). Use `make` (PY = ~/.venvs/lhybrid/bin/python). GRASS r.slopeunits runs in the separate `grass` env.
+# On RunPod pods: pytorch CUDA image + `pip install -r pod/requirements.txt`.
+name: lhybrid
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.11
+  - gdal
+  - rasterio
+  - rioxarray
+  - geopandas
+  - xarray
+  - netcdf4
+  - pyarrow
+  - pyyaml
+  - whitebox
+  - scikit-learn
+  - xgboost
+  - optuna
+  - shap
+  - numpyro
+  - pandoc
+  - openpyxl
+  - requests
+  - earthengine-api
+  - cdsapi
+  - pip
+  - pip:
+      - torch>=2.5          # CUDA wheels on pods; CPU/MPS on the Mac
+      - torch_geometric>=2.6
+      - pymc==5.28.5        # sampled with nuts_sampler="numpyro" (pytensor C compiler fails on this Mac)
+      - arviz==0.23.4
+      - cleanlab==2.9.0
+# grass (r.slopeunits) lives in its own env: conda create -n grass -c conda-forge grass

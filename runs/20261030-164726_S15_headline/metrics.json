@@ -1,0 +1,11 @@
+{
+ "best_expert": "xgb_full",
+ "rules": {
+  "Hybrid beats every expert on catchment AUC and SR-AUC (paired bootstrap, Holm)": "Not supported",
+  "Hybrid gain survives each fold left out (check 4)": "Supported",
+  "The GNN and the trees beat the baseline floor and the full-stack baselines; the FoS beats its physics references": "Not supported",
+  "Physics gate beats the unweighted and logistic combiners": "Not supported",
+  "Hybrid keeps physical consistency close to the GNN": "Supported"
+ },
+ "wall_s": 2481.9
+}

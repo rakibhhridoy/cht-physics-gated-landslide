@@ -1,0 +1,20 @@
+{
+ "model": "mlp",
+ "outer": "lodo0",
+ "inputs": "b16",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 256,
+  "layers": 3,
+  "dropout": 0.5,
+  "lr": 0.010000000000000004,
+  "weight_decay": 0.0010000000000000002
+ },
+ "best_inner_auc": 0.7835569598812763,
+ "s_per_eval": 16.8,
+ "wall_s": 1007,
+ "likelihood": "completeness",
+ "outer_auc": 0.765203797065198,
+ "final_wall_s": 96
+}

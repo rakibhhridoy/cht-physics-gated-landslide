@@ -1,0 +1,15 @@
+station,date,gauge_mm,neighbour_max_mm,imerg_mm,rule
+Sitakunda,2002-09-09,184.0,0.0,8.0,neighbour disagreement
+Sitakunda,2004-08-30,242.0,5.0,5.5,neighbour disagreement
+Sitakunda,2004-08-31,242.0,5.0,5.8,neighbour disagreement
+Sitakunda,2016-02-07,229.0,0.0,0.0,neighbour disagreement
+Sandwip,2002-05-18,214.0,0.0,2.2,neighbour disagreement
+Sandwip,2002-06-04,339.0,7.0,7.1,neighbour disagreement
+Sandwip,2002-09-15,196.0,0.0,7.5,neighbour disagreement
+Sandwip,2003-05-18,214.0,0.0,0.0,neighbour disagreement
+Sandwip,2003-07-04,236.0,4.0,0.9,neighbour disagreement
+Sandwip,2003-07-05,259.0,4.0,5.1,neighbour disagreement
+Sandwip,2003-07-06,160.0,0.0,2.2,neighbour disagreement
+Sandwip,2003-07-08,183.0,5.0,2.2,neighbour disagreement
+Sandwip,2003-09-14,211.0,0.0,4.7,neighbour disagreement
+Sandwip,2003-09-15,196.0,3.0,2.7,neighbour disagreement

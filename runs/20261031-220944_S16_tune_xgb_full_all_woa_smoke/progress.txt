@@ -1,0 +1,2 @@
+1	0.8311	0.1388	59s	{"n_estimators": 655, "max_depth": 5, "learning_rate": 0.011495367582735366, "subsample": 0.5082638177642645, "colsample_bytree": 0.8692891674401906, "min_child_weight": 45.72502328660836, "gamma": 3.0331788788358995, "reg_lambda": 2.877352845007084}
+2	0.8483	0.1867	72s	{"n_estimators": 566, "max_depth": 10, "learning_rate": 0.16036685991738306, "subsample": 0.501369250085074, "colsample_bytree": 0.9001829936112984, "min_child_weight": 2.645693189967753, "gamma": 3.64827723214972, "reg_lambda": 0.22454905991317248}

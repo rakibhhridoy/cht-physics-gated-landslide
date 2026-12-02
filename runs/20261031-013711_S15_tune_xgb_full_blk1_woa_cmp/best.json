@@ -1,0 +1,23 @@
+{
+ "model": "xgb",
+ "outer": "blk1",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 200,
+ "best": {
+  "n_estimators": 143,
+  "max_depth": 10,
+  "learning_rate": 0.016177540926987432,
+  "subsample": 1.0,
+  "colsample_bytree": 0.6066776028990822,
+  "min_child_weight": 1.0746061099402413,
+  "gamma": 0.42751651058655904,
+  "reg_lambda": 0.10000000000000002
+ },
+ "best_inner_auc": 0.8799954158168718,
+ "params_from": "runs/20261027-232214_S11_tune_xgb_full_cv1_woa/best.json",
+ "wall_s": 0,
+ "likelihood": "completeness",
+ "outer_auc": 0.905343129200604,
+ "final_wall_s": 400
+}

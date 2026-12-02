@@ -1,0 +1,24 @@
+{
+ "model": "physics_gnn",
+ "outer": "cv0",
+ "inputs": "full",
+ "method": "tpe",
+ "budget": 60,
+ "best": {
+  "width": 169,
+  "layers": 2,
+  "dropout": 0.40371930619846735,
+  "lr": 0.007703545752816319,
+  "weight_decay": 3.639517006436322e-05,
+  "lambda_F": 0.06237864750572442,
+  "lambda_M": 0.08623654534156545,
+  "lambda_P": 0.04678554393982516,
+  "focal_gamma": 0.25283933521743385
+ },
+ "best_inner_auc": 0.8527635677960574,
+ "s_per_eval": 23.7,
+ "wall_s": 1423,
+ "likelihood": "completeness",
+ "outer_auc": 0.8551085802347326,
+ "final_wall_s": 713
+}

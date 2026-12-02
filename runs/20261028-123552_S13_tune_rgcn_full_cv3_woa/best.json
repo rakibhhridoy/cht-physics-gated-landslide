@@ -1,0 +1,20 @@
+{
+ "model": "rgcn",
+ "outer": "cv3",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 256,
+  "layers": 3,
+  "dropout": 0.5,
+  "lr": 0.00040244268781681016,
+  "weight_decay": 0.0010000000000000002
+ },
+ "best_inner_auc": 0.8690772393288,
+ "s_per_eval": 48.5,
+ "wall_s": 2910,
+ "likelihood": "completeness",
+ "outer_auc": 0.9002383231482235,
+ "final_wall_s": 248
+}

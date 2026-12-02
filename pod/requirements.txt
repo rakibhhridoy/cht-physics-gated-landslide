@@ -1,0 +1,14 @@
+# on top of the runpod pytorch CUDA image (torch preinstalled)
+torch_geometric>=2.6
+numpy<2  # torch 2.1 images (runpod-torch-v21) are built against NumPy 1.x
+pandas
+pyarrow
+pyyaml
+scipy
+scikit-learn
+geopandas
+rasterio
+jax==0.4.30
+jaxlib==0.4.30
+numpyro==0.15.3
+optuna==4.4.0

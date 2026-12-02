@@ -1,0 +1,9 @@
+data/
+runs/*/predictions*.parquet
+runs/*/*.npz
+runs/*/*.pt
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.zip

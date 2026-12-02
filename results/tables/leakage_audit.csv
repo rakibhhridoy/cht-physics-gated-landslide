@@ -1,0 +1,27 @@
+check,graph,result,hard,detail
+1 cleaning rules frozen,-,pass,True,cleaning rules unchanged
+3 covariate year < landslide year,-,pass,True,"t2m_annual: 4 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"soil_water_l1_annual: 4 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"ndvi_annual: 4 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"ndmi_annual: 4 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"nbr_annual: 4 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"s1_vv_annual: 297 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"s1_vh_annual: 297 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"dw_tree_prob_annual: 297 at or after the landslide, all under the first-full-year rule"
+3 covariate year < landslide year,-,pass,True,"forest_loss_before: 6 at or after the landslide, all under the first-full-year rule"
+2 no coordinates / fold ids in features,r1,pass,True,255 columns; banned: []
+4 no edge across a fold border,r1,pass,True,"adj, flow, chan x catchment, latband, block, district: 0 kept"
+5 training vs 2023 test in time,r1,pass,True,"training landslides <= 2017; 2023 test uses 2022 covariates; 1 nodes hold both a training and a 2023 landslide (kept out of training in the forward test, S14)"
+6 static product dated after landslides,r1,pass,False,"worldcover_60_frac (worldcover, 2021): positive-node mean 0.0005 vs other nodes 0.0008"
+6 static product dated after landslides,r1,pass,False,"worldcover_30_frac (worldcover, 2021): positive-node mean 0.0153 vs other nodes 0.0239"
+6 static product dated after landslides,r1,pass,False,"canopy_mean (canopy, 2020): positive-node mean 16.6777 vs other nodes 16.9763"
+6 static product dated after landslides,r1,pass,False,"road_cells_mean (road_cells, 2024): positive-node mean 0.1315 vs other nodes 0.0189"
+2 no coordinates / fold ids in features,r0,pass,True,255 columns; banned: []
+4 no edge across a fold border,r0,pass,True,"adj, flow, chan x catchment, latband, block, district: 0 kept"
+5 training vs 2023 test in time,r0,pass,True,"training landslides <= 2017; 2023 test uses 2022 covariates; 1 nodes hold both a training and a 2023 landslide (kept out of training in the forward test, S14)"
+2 no coordinates / fold ids in features,r2,pass,True,255 columns; banned: []
+4 no edge across a fold border,r2,pass,True,"adj, flow, chan x catchment, latband, block, district: 0 kept"
+5 training vs 2023 test in time,r2,pass,True,"training landslides <= 2017; 2023 test uses 2022 covariates; 2 nodes hold both a training and a 2023 landslide (kept out of training in the forward test, S14)"
+2 no coordinates / fold ids in features,r1u,pass,True,255 columns; banned: []
+4 no edge across a fold border,r1u,pass,True,"adj, flow, chan x catchment, latband, block, district: 0 kept"
+5 training vs 2023 test in time,r1u,pass,True,"training landslides <= 2017; 2023 test uses 2022 covariates; 4 nodes hold both a training and a 2023 landslide (kept out of training in the forward test, S14)"

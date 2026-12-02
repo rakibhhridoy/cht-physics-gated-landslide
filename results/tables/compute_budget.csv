@@ -1,0 +1,12 @@
+item,measured_or_projected,unit_cost,count,hours,usd,where,notes
+physics GNN one evaluation (4 inner fits x 60 epochs),measured,15.1 s,1,,,RTX 4090 pod,pilot run 20261022-231125 (outer 0); Mac CPU: 66 s per fit = ~4.5 min per evaluation
+XGB cell model one evaluation (4 inner folds; ~12M cells scored),measured,53.5 s (memmap) / ~15-23 s (in-RAM float16 cache),1,,,Mac,pilot run on the Mac (outer 0); cache change made after the pilot started
+RF and logistic regression one evaluation,measured,~same as XGB (cell scoring dominates; RF 4.6 s and LR 5.9 s on the smallest inner fold),1,,,Mac,
+stage 2 pilot,measured,,1,0.87,0.77,pod,balance 21.20 -> 20.43
+stage 3 GPU: graph models + MLP,projected,15 s/eval (physics GNN cost used as upper bound for MLP/GCN/SAGE/GAT/RGCN),"10 outer units (5 catchment + 5 withheld districts) x 8 searches (MLP b16, MLP full, GCN, SAGE, GAT, RGCN, physics GNN bounded, unbounded) x 60 evals = 4,800 evals",20,18,RTX 4090 secure 0.89/h,+ 10-member ensembles and routing-off / delineation variants ~+3 h; total 23 h ~ USD 20-22
+stage 3 cell models: option A Mac,projected,~15-20 s/eval,"10 units x 6 searches (LR, RF, XGB x b16, full) x 200 evals = 12,000 evals",50-67,0,Mac,2-3 days of continuous Mac time; G4 (Mon 26) at risk
+stage 3 cell models: option B CPU pod,projected,~5-10 s/eval with 16-32 searches in parallel,12000 evals,3-5 (after a 4-6 h upload of the 1.1 GB float16 cell cache to a network volume),3-6,CPU pod + network volume,upload limited by this connection (31-75 KB/s measured)
+stage 3 total,projected,,,,23-28,,within the README stage-3 estimate (USD 45-65)
+stage 4 check 10 (WOA/TPE/random x 5 seeds; XGB + physics GNN; 5 outer folds),projected,,"GNN 75 searches x 60 x 15 s = 19 h; XGB 75 x 200 evals on CPU pod",19 GPU + ~8 CPU,20-25,pods,"on 2 folds instead of 5: ~USD 8-10"
+stage 4 robustness retrains (checks 6-10 except tuner),projected,,,,8-12,pods,
+week total incl. pilot,projected,,,,52-66,,cap USD 100; balance USD 20.43 -> needs a top-up of ~USD 35-50 before stage 4

@@ -1,0 +1,20 @@
+{
+ "model": "sage",
+ "outer": "cv1",
+ "inputs": "full",
+ "method": "woa",
+ "budget": 60,
+ "best": {
+  "width": 62,
+  "layers": 1,
+  "dropout": 0.3579034467540551,
+  "lr": 0.00010000000000000009,
+  "weight_decay": 9.999999999999994e-08
+ },
+ "best_inner_auc": 0.869960804209247,
+ "s_per_eval": 32.9,
+ "wall_s": 1975,
+ "likelihood": "completeness",
+ "outer_auc": 0.8041735084838534,
+ "final_wall_s": 37
+}

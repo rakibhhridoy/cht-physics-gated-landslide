@@ -1,0 +1,175 @@
+model,district,event_start,year,lead_days
+comb,Bandarban,2018-05-21,2018,
+comb,Bandarban,2018-07-03,2018,0.0
+comb,Bandarban,2019-07-08,2019,2.0
+comb,Bandarban,2019-07-13,2019,7.0
+comb,Bandarban,2021-07-27,2021,0.0
+comb,Bandarban,2021-09-15,2021,
+comb,Bandarban,2023-08-04,2023,-2.0
+comb,Bandarban,2024-08-01,2024,1.0
+comb,Bandarban,2025-06-02,2025,1.0
+comb,Bandarban,2026-07-08,2026,2.0
+comb,Chattogram,2018-04-23,2018,
+comb,Chattogram,2018-10-14,2018,
+comb,Chattogram,2019-07-13,2019,6.0
+comb,Chattogram,2021-12-03,2021,
+comb,Chattogram,2022-06-18,2022,1.0
+comb,Chattogram,2023-08-07,2023,1.0
+comb,Chattogram,2023-08-27,2023,
+comb,Chattogram,2025-05-01,2025,
+comb,Chattogram,2025-07-09,2025,
+comb,Chattogram,2026-07-07,2026,0.0
+comb,Cox's Bazar,2018-05-04,2018,
+comb,Cox's Bazar,2018-05-18,2018,
+comb,Cox's Bazar,2018-06-10,2018,1.0
+comb,Cox's Bazar,2018-07-25,2018,1.0
+comb,Cox's Bazar,2019-05-11,2019,
+comb,Cox's Bazar,2019-07-06,2019,0.0
+comb,Cox's Bazar,2019-07-14,2019,1.0
+comb,Cox's Bazar,2019-09-10,2019,
+comb,Cox's Bazar,2021-06-05,2021,
+comb,Cox's Bazar,2021-07-27,2021,0.0
+comb,Cox's Bazar,2022-06-19,2022,
+comb,Cox's Bazar,2023-08-07,2023,1.0
+comb,Cox's Bazar,2023-08-15,2023,
+comb,Cox's Bazar,2024-06-19,2024,
+comb,Cox's Bazar,2024-07-03,2024,2.0
+comb,Cox's Bazar,2024-07-11,2024,
+comb,Cox's Bazar,2024-08-17,2024,-1.0
+comb,Cox's Bazar,2024-09-13,2024,1.0
+comb,Cox's Bazar,2024-12-20,2024,
+comb,Cox's Bazar,2026-07-06,2026,0.0
+comb,Cox's Bazar,2026-07-20,2026,
+comb,Cox's Bazar,2026-08-05,2026,
+comb,Khagrachhari,2019-07-09,2019,2.0
+comb,Khagrachhari,2023-08-27,2023,
+comb,Khagrachhari,2024-07-02,2024,1.0
+comb,Khagrachhari,2024-08-17,2024,-2.0
+comb,Rangamati,2018-06-10,2018,1.0
+comb,Rangamati,2019-07-08,2019,1.0
+comb,Rangamati,2019-07-13,2019,6.0
+comb,Rangamati,2020-10-20,2020,
+comb,Rangamati,2022-10-05,2022,
+comb,Rangamati,2023-08-06,2023,0.0
+comb,Rangamati,2023-09-18,2023,
+comb,Rangamati,2024-05-02,2024,
+comb,Rangamati,2025-05-30,2025,1.0
+comb,Rangamati,2025-07-21,2025,
+comb,Rangamati,2025-08-03,2025,
+comb,Rangamati,2026-07-09,2026,2.0
+ari7,Bandarban,2018-05-21,2018,
+ari7,Bandarban,2018-07-03,2018,0.0
+ari7,Bandarban,2019-07-08,2019,2.0
+ari7,Bandarban,2019-07-13,2019,7.0
+ari7,Bandarban,2021-07-27,2021,0.0
+ari7,Bandarban,2021-09-15,2021,
+ari7,Bandarban,2023-08-04,2023,-2.0
+ari7,Bandarban,2024-08-01,2024,1.0
+ari7,Bandarban,2025-06-02,2025,1.0
+ari7,Bandarban,2026-07-08,2026,2.0
+ari7,Chattogram,2018-04-23,2018,
+ari7,Chattogram,2018-10-14,2018,
+ari7,Chattogram,2019-07-13,2019,6.0
+ari7,Chattogram,2021-12-03,2021,
+ari7,Chattogram,2022-06-18,2022,1.0
+ari7,Chattogram,2023-08-07,2023,1.0
+ari7,Chattogram,2023-08-27,2023,
+ari7,Chattogram,2025-05-01,2025,
+ari7,Chattogram,2025-07-09,2025,
+ari7,Chattogram,2026-07-07,2026,0.0
+ari7,Cox's Bazar,2018-05-04,2018,
+ari7,Cox's Bazar,2018-05-18,2018,
+ari7,Cox's Bazar,2018-06-10,2018,1.0
+ari7,Cox's Bazar,2018-07-25,2018,1.0
+ari7,Cox's Bazar,2019-05-11,2019,
+ari7,Cox's Bazar,2019-07-06,2019,0.0
+ari7,Cox's Bazar,2019-07-14,2019,1.0
+ari7,Cox's Bazar,2019-09-10,2019,
+ari7,Cox's Bazar,2021-06-05,2021,
+ari7,Cox's Bazar,2021-07-27,2021,0.0
+ari7,Cox's Bazar,2022-06-19,2022,
+ari7,Cox's Bazar,2023-08-07,2023,1.0
+ari7,Cox's Bazar,2023-08-15,2023,
+ari7,Cox's Bazar,2024-06-19,2024,
+ari7,Cox's Bazar,2024-07-03,2024,2.0
+ari7,Cox's Bazar,2024-07-11,2024,
+ari7,Cox's Bazar,2024-08-17,2024,-1.0
+ari7,Cox's Bazar,2024-09-13,2024,1.0
+ari7,Cox's Bazar,2024-12-20,2024,
+ari7,Cox's Bazar,2026-07-06,2026,0.0
+ari7,Cox's Bazar,2026-07-20,2026,
+ari7,Cox's Bazar,2026-08-05,2026,
+ari7,Khagrachhari,2019-07-09,2019,2.0
+ari7,Khagrachhari,2023-08-27,2023,
+ari7,Khagrachhari,2024-07-02,2024,1.0
+ari7,Khagrachhari,2024-08-17,2024,-2.0
+ari7,Rangamati,2018-06-10,2018,1.0
+ari7,Rangamati,2019-07-08,2019,1.0
+ari7,Rangamati,2019-07-13,2019,6.0
+ari7,Rangamati,2020-10-20,2020,
+ari7,Rangamati,2022-10-05,2022,
+ari7,Rangamati,2023-08-06,2023,0.0
+ari7,Rangamati,2023-09-18,2023,
+ari7,Rangamati,2024-05-02,2024,
+ari7,Rangamati,2025-05-30,2025,1.0
+ari7,Rangamati,2025-07-21,2025,
+ari7,Rangamati,2025-08-03,2025,
+ari7,Rangamati,2026-07-09,2026,2.0
+lhasa_max,Bandarban,2018-05-21,2018,
+lhasa_max,Bandarban,2018-07-03,2018,0.0
+lhasa_max,Bandarban,2019-07-08,2019,-1.0
+lhasa_max,Bandarban,2019-07-13,2019,4.0
+lhasa_max,Bandarban,2021-07-27,2021,-1.0
+lhasa_max,Bandarban,2021-09-15,2021,
+lhasa_max,Bandarban,2023-08-04,2023,-2.0
+lhasa_max,Bandarban,2024-08-01,2024,1.0
+lhasa_max,Bandarban,2025-06-02,2025,1.0
+lhasa_max,Bandarban,2026-07-08,2026,
+lhasa_max,Chattogram,2018-04-23,2018,
+lhasa_max,Chattogram,2018-10-14,2018,
+lhasa_max,Chattogram,2019-07-13,2019,4.0
+lhasa_max,Chattogram,2021-12-03,2021,
+lhasa_max,Chattogram,2022-06-18,2022,1.0
+lhasa_max,Chattogram,2023-08-07,2023,1.0
+lhasa_max,Chattogram,2023-08-27,2023,
+lhasa_max,Chattogram,2025-05-01,2025,
+lhasa_max,Chattogram,2025-07-09,2025,
+lhasa_max,Chattogram,2026-07-07,2026,
+lhasa_max,Cox's Bazar,2018-05-04,2018,
+lhasa_max,Cox's Bazar,2018-05-18,2018,
+lhasa_max,Cox's Bazar,2018-06-10,2018,-1.0
+lhasa_max,Cox's Bazar,2018-07-25,2018,1.0
+lhasa_max,Cox's Bazar,2019-05-11,2019,
+lhasa_max,Cox's Bazar,2019-07-06,2019,-1.0
+lhasa_max,Cox's Bazar,2019-07-14,2019,3.0
+lhasa_max,Cox's Bazar,2019-09-10,2019,1.0
+lhasa_max,Cox's Bazar,2021-06-05,2021,
+lhasa_max,Cox's Bazar,2021-07-27,2021,0.0
+lhasa_max,Cox's Bazar,2022-06-19,2022,
+lhasa_max,Cox's Bazar,2023-08-07,2023,0.0
+lhasa_max,Cox's Bazar,2023-08-15,2023,
+lhasa_max,Cox's Bazar,2024-06-19,2024,0.0
+lhasa_max,Cox's Bazar,2024-07-03,2024,2.0
+lhasa_max,Cox's Bazar,2024-07-11,2024,
+lhasa_max,Cox's Bazar,2024-08-17,2024,0.0
+lhasa_max,Cox's Bazar,2024-09-13,2024,1.0
+lhasa_max,Cox's Bazar,2024-12-20,2024,
+lhasa_max,Cox's Bazar,2026-07-06,2026,
+lhasa_max,Cox's Bazar,2026-07-20,2026,
+lhasa_max,Cox's Bazar,2026-08-05,2026,
+lhasa_max,Khagrachhari,2019-07-09,2019,1.0
+lhasa_max,Khagrachhari,2023-08-27,2023,
+lhasa_max,Khagrachhari,2024-07-02,2024,1.0
+lhasa_max,Khagrachhari,2024-08-17,2024,-2.0
+lhasa_max,Rangamati,2018-06-10,2018,0.0
+lhasa_max,Rangamati,2019-07-08,2019,-2.0
+lhasa_max,Rangamati,2019-07-13,2019,3.0
+lhasa_max,Rangamati,2020-10-20,2020,
+lhasa_max,Rangamati,2022-10-05,2022,
+lhasa_max,Rangamati,2023-08-06,2023,0.0
+lhasa_max,Rangamati,2023-09-18,2023,
+lhasa_max,Rangamati,2024-05-02,2024,
+lhasa_max,Rangamati,2025-05-30,2025,-2.0
+lhasa_max,Rangamati,2025-07-21,2025,
+lhasa_max,Rangamati,2025-08-03,2025,
+lhasa_max,Rangamati,2026-07-09,2026,

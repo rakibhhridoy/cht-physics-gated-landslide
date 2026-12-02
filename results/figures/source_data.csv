@@ -1,0 +1,942 @@
+figure,panel,label,value,table,column,run_id,quantity
+2,a,hybrid cv auc,0.8770046766273399,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_hybrid_cv_auc
+2,a,hybrid cv lo,0.8027372103258181,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_hybrid_cv_lo
+2,a,hybrid cv hi,0.9123514835133992,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_hybrid_cv_hi
+2,a,nn_logistic cv auc,0.8745845668622275,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_nn_logistic_cv_auc
+2,a,nn_logistic cv lo,0.7917167932919545,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_nn_logistic_cv_lo
+2,a,nn_logistic cv hi,0.9088385099176794,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_nn_logistic_cv_hi
+2,a,mean cv auc,0.8711095894663776,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_mean_cv_auc
+2,a,mean cv lo,0.7790491079437887,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_mean_cv_lo
+2,a,mean cv hi,0.9050585795047156,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_mean_cv_hi
+2,a,rgcn cv auc,0.8467131706671663,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_rgcn_cv_auc
+2,a,rgcn cv lo,0.7801514566966568,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_rgcn_cv_lo
+2,a,rgcn cv hi,0.8903461048509912,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_rgcn_cv_hi
+2,a,gat cv auc,0.8441267719290438,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_gat_cv_auc
+2,a,gat cv lo,0.770686729482909,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_gat_cv_lo
+2,a,gat cv hi,0.8926064619429468,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_gat_cv_hi
+2,a,sage cv auc,0.8588905461294543,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_sage_cv_auc
+2,a,sage cv lo,0.7942524085962976,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_sage_cv_lo
+2,a,sage cv hi,0.900549196628184,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_sage_cv_hi
+2,a,gcn cv auc,0.8492311506052481,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_gcn_cv_auc
+2,a,gcn cv lo,0.7740738686079484,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_gcn_cv_lo
+2,a,gcn cv hi,0.8915693077720754,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_gcn_cv_hi
+2,a,physics_gnn_unbounded cv auc,0.8476105364813623,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_physics_gnn_unbounded_cv_auc
+2,a,physics_gnn_unbounded cv lo,0.7749781160001983,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_physics_gnn_unbounded_cv_lo
+2,a,physics_gnn_unbounded cv hi,0.8801454715562386,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_physics_gnn_unbounded_cv_hi
+2,a,physics_gnn cv auc,0.8438419831117387,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_physics_gnn_cv_auc
+2,a,physics_gnn cv lo,0.7383268725314769,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_physics_gnn_cv_lo
+2,a,physics_gnn cv hi,0.8812230846263723,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_physics_gnn_cv_hi
+2,a,xgb_full cv auc,0.8622574083768416,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_xgb_full_cv_auc
+2,a,xgb_full cv lo,0.7799490045557942,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_xgb_full_cv_lo
+2,a,xgb_full cv hi,0.9037758313180488,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_xgb_full_cv_hi
+2,a,rf_full cv auc,0.8763424266244607,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_rf_full_cv_auc
+2,a,rf_full cv lo,0.8079958610173458,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_rf_full_cv_lo
+2,a,rf_full cv hi,0.9110611767910012,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_rf_full_cv_hi
+2,a,mlp_full cv auc,0.848607622407702,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_mlp_full_cv_auc
+2,a,mlp_full cv lo,0.7898674136592244,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_mlp_full_cv_lo
+2,a,mlp_full cv hi,0.889611418505809,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_mlp_full_cv_hi
+2,a,logreg_full cv auc,0.8008827054285057,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_logreg_full_cv_auc
+2,a,logreg_full cv lo,0.6943474716963676,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_logreg_full_cv_lo
+2,a,logreg_full cv hi,0.8674576131224272,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_logreg_full_cv_hi
+2,a,xgb_b16 cv auc,0.744577350405399,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_xgb_b16_cv_auc
+2,a,xgb_b16 cv lo,0.6541427201944617,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_xgb_b16_cv_lo
+2,a,xgb_b16 cv hi,0.8183020964624547,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_xgb_b16_cv_hi
+2,a,mlp_b16 cv auc,0.726568153640811,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_mlp_b16_cv_auc
+2,a,mlp_b16 cv lo,0.6481886946561792,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_mlp_b16_cv_lo
+2,a,mlp_b16 cv hi,0.7925247500332758,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_mlp_b16_cv_hi
+2,a,rf_b16 cv auc,0.78236877656673,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_rf_b16_cv_auc
+2,a,rf_b16 cv lo,0.6932149029027257,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_rf_b16_cv_lo
+2,a,rf_b16 cv hi,0.8326313483005178,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_rf_b16_cv_hi
+2,a,logreg_b16 cv auc,0.7746437849002572,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_logreg_b16_cv_auc
+2,a,logreg_b16 cv lo,0.6592422844018213,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_logreg_b16_cv_lo
+2,a,logreg_b16 cv hi,0.8256357270231909,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_logreg_b16_cv_hi
+2,a,fos_cal cv auc,0.6260344839799395,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_fos_cal_cv_auc
+2,a,fos_cal cv lo,0.5289754054359015,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_fos_cal_cv_lo
+2,a,fos_cal cv hi,0.6868772749905093,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_fos_cal_cv_hi
+2,a,fos_pub cv auc,0.628299929884323,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_fos_pub_cv_auc
+2,a,fos_pub cv lo,0.5262035022777498,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_fos_pub_cv_lo
+2,a,fos_pub cv hi,0.70806490504121,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_fos_pub_cv_hi
+2,a,slope cv auc,0.5843874252577004,metrics_summary,auc,20261030-164726_S15_headline,fig2_a_slope_cv_auc
+2,a,slope cv lo,0.5059269164195335,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_a_slope_cv_lo
+2,a,slope cv hi,0.680998457961264,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_a_slope_cv_hi
+2,b,hybrid lodo auc,0.7783326859678142,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_hybrid_lodo_auc
+2,b,hybrid lodo lo,0.6675507734623684,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_hybrid_lodo_lo
+2,b,hybrid lodo hi,0.8485587387832483,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_hybrid_lodo_hi
+2,b,nn_logistic lodo auc,0.7794061208072482,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_nn_logistic_lodo_auc
+2,b,nn_logistic lodo lo,0.6675007211635267,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_nn_logistic_lodo_lo
+2,b,nn_logistic lodo hi,0.8543524479664686,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_nn_logistic_lodo_hi
+2,b,mean lodo auc,0.7776682454275061,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_mean_lodo_auc
+2,b,mean lodo lo,0.6672338224397473,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_mean_lodo_lo
+2,b,mean lodo hi,0.848172650650416,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_mean_lodo_hi
+2,b,rgcn lodo auc,0.829741487275067,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_rgcn_lodo_auc
+2,b,rgcn lodo lo,0.7258466055954538,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_rgcn_lodo_lo
+2,b,rgcn lodo hi,0.8750538699986028,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_rgcn_lodo_hi
+2,b,gat lodo auc,0.8130124914648386,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_gat_lodo_auc
+2,b,gat lodo lo,0.6978940460441867,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_gat_lodo_lo
+2,b,gat lodo hi,0.872295049395246,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_gat_lodo_hi
+2,b,sage lodo auc,0.834238782160926,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_sage_lodo_auc
+2,b,sage lodo lo,0.7440316484302462,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_sage_lodo_lo
+2,b,sage lodo hi,0.8784121033152458,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_sage_lodo_hi
+2,b,gcn lodo auc,0.8208517331803916,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_gcn_lodo_auc
+2,b,gcn lodo lo,0.7011570541032538,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_gcn_lodo_lo
+2,b,gcn lodo hi,0.874966002750418,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_gcn_lodo_hi
+2,b,physics_gnn_unbounded lodo auc,0.7721696382891705,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_physics_gnn_unbounded_lodo_auc
+2,b,physics_gnn_unbounded lodo lo,0.6585752495642335,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_physics_gnn_unbounded_lodo_lo
+2,b,physics_gnn_unbounded lodo hi,0.8332832015353147,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_physics_gnn_unbounded_lodo_hi
+2,b,physics_gnn lodo auc,0.7577477177294906,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_physics_gnn_lodo_auc
+2,b,physics_gnn lodo lo,0.6546931884769299,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_physics_gnn_lodo_lo
+2,b,physics_gnn lodo hi,0.8194942788787632,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_physics_gnn_lodo_hi
+2,b,xgb_full lodo auc,0.7718534280975684,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_xgb_full_lodo_auc
+2,b,xgb_full lodo lo,0.6549814425325945,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_xgb_full_lodo_lo
+2,b,xgb_full lodo hi,0.8484709815158928,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_xgb_full_lodo_hi
+2,b,rf_full lodo auc,0.8240551107666457,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_rf_full_lodo_auc
+2,b,rf_full lodo lo,0.713279691241689,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_rf_full_lodo_lo
+2,b,rf_full lodo hi,0.8644150981521652,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_rf_full_lodo_hi
+2,b,mlp_full lodo auc,0.8356681272027128,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_mlp_full_lodo_auc
+2,b,mlp_full lodo lo,0.7573327840795723,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_mlp_full_lodo_lo
+2,b,mlp_full lodo hi,0.8735831082376455,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_mlp_full_lodo_hi
+2,b,logreg_full lodo auc,0.8171154707099124,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_logreg_full_lodo_auc
+2,b,logreg_full lodo lo,0.7344555161141997,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_logreg_full_lodo_lo
+2,b,logreg_full lodo hi,0.859856478471459,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_logreg_full_lodo_hi
+2,b,xgb_b16 lodo auc,0.7233368054527287,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_xgb_b16_lodo_auc
+2,b,xgb_b16 lodo lo,0.5902593355038984,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_xgb_b16_lodo_lo
+2,b,xgb_b16 lodo hi,0.7712893995262979,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_xgb_b16_lodo_hi
+2,b,mlp_b16 lodo auc,0.7313154812049207,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_mlp_b16_lodo_auc
+2,b,mlp_b16 lodo lo,0.6219071797074547,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_mlp_b16_lodo_lo
+2,b,mlp_b16 lodo hi,0.7915233863129442,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_mlp_b16_lodo_hi
+2,b,rf_b16 lodo auc,0.6902172470305252,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_rf_b16_lodo_auc
+2,b,rf_b16 lodo lo,0.5798336664651796,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_rf_b16_lodo_lo
+2,b,rf_b16 lodo hi,0.7471922572407097,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_rf_b16_lodo_hi
+2,b,logreg_b16 lodo auc,0.7303931416490531,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_logreg_b16_lodo_auc
+2,b,logreg_b16 lodo lo,0.6201925977698298,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_logreg_b16_lodo_lo
+2,b,logreg_b16 lodo hi,0.7901052574883203,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_logreg_b16_lodo_hi
+2,b,fos_cal lodo auc,0.6406960029645233,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_fos_cal_lodo_auc
+2,b,fos_cal lodo lo,0.5563915198872242,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_fos_cal_lodo_lo
+2,b,fos_cal lodo hi,0.6835534230873771,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_fos_cal_lodo_hi
+2,b,fos_pub lodo auc,0.6375928813835637,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_fos_pub_lodo_auc
+2,b,fos_pub lodo lo,0.5362702495926657,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_fos_pub_lodo_lo
+2,b,fos_pub lodo hi,0.6938409918543995,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_fos_pub_lodo_hi
+2,b,slope lodo auc,0.6592130581385051,metrics_summary,auc,20261030-164726_S15_headline,fig2_b_slope_lodo_auc
+2,b,slope lodo lo,0.596630446986965,metrics_summary,auc_lo,20261030-164726_S15_headline,fig2_b_slope_lodo_lo
+2,b,slope lodo hi,0.7425027760461057,metrics_summary,auc_hi,20261030-164726_S15_headline,fig2_b_slope_lodo_hi
+2,c,cv cv0 fold,0.0012309831890922,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv0_fold
+2,c,cv cv1 fold,0.042713990989853,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv1_fold
+2,c,cv cv2 fold,-0.0003432382073158,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv2_fold
+2,c,cv cv3 fold,0.0338441327311159,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv3_fold
+2,c,cv cv4 fold,-0.0037095274502542,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv4_fold
+2,c,cv cv0 left out,0.0181263395158497,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv0_left_out
+2,c,cv cv1 left out,0.0077555875656595,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv1_left_out
+2,c,cv cv2 left out,0.0185198948649517,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv2_left_out
+2,c,cv cv3 left out,0.0099730521303438,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv3_left_out
+2,c,cv cv4 left out,0.0193614671756863,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_cv_cv4_left_out
+2,c,lodo lodo0 fold,-0.0144889342893319,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo0_fold
+2,c,lodo lodo1 fold,0.0308636669201353,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo1_fold
+2,c,lodo lodo2 fold,0.0469621453387377,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo2_fold
+2,c,lodo lodo3 fold,-0.0092414793500942,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo3_fold
+2,c,lodo lodo4 fold,-0.0216991092682178,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo4_fold
+2,c,lodo lodo0 left out,0.0117213059101404,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo0_left_out
+2,c,lodo lodo1 left out,0.0003831556077735,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo1_left_out
+2,c,lodo lodo2 left out,-0.0036414639968771,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo2_left_out
+2,c,lodo lodo3 left out,0.0104094421753307,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo3_left_out
+2,c,lodo lodo4 left out,0.0135238496548617,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_lodo_lodo4_left_out
+2,c,blk blk0 fold,-0.0100736491749876,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk0_fold
+2,c,blk blk1 fold,-0.0259653076074455,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk1_fold
+2,c,blk blk2 fold,-0.01006081420748,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk2_fold
+2,c,blk blk3 fold,0.0019090874630847,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk3_fold
+2,c,blk blk4 fold,0.0051633831846529,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk4_fold
+2,c,blk blk5 fold,-0.0599696071996641,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk5_fold
+2,c,blk blk6 fold,0.0011474531023366,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk6_fold
+2,c,blk blk7 fold,0.0318380148452553,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk7_fold
+2,c,blk blk8 fold,-0.0162944520827914,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk8_fold
+2,c,blk blk9 fold,0.0047488784711708,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk9_fold
+2,c,blk blk0 left out,-0.0074981515589867,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk0_left_out
+2,c,blk blk1 left out,-0.005732411733158,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk1_left_out
+2,c,blk blk2 left out,-0.0074995776664875,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk2_left_out
+2,c,blk blk3 left out,-0.0088295667409947,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk3_left_out
+2,c,blk blk4 left out,-0.0091911551545023,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk4_left_out
+2,c,blk blk5 left out,-0.0019541562229115,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk5_left_out
+2,c,blk blk6 left out,-0.0087449407009116,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk6_left_out
+2,c,blk blk7 left out,-0.0121550031167915,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk7_left_out
+2,c,blk blk8 left out,-0.0068069512358974,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk8_left_out
+2,c,blk blk9 left out,-0.0091450990752265,hybrid_gain_partitions,gain,20261031-212206_S15_k04_partitions,fig2_c_blk_blk9_left_out
+3,a,hybrid loss,0.0986719906595257,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_hybrid_loss
+3,a,hybrid loss lo,-0.0062251227542825,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_hybrid_loss_lo
+3,a,hybrid loss hi,0.2054261889501926,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_hybrid_loss_hi
+3,a,nn_logistic loss,0.0951784460549792,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_nn_logistic_loss
+3,a,nn_logistic loss lo,-0.0131903237966401,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_nn_logistic_loss_lo
+3,a,nn_logistic loss hi,0.2027299127468051,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_nn_logistic_loss_hi
+3,a,mean loss,0.0934413440388715,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_mean_loss
+3,a,mean loss lo,-0.0180261626290274,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_mean_loss_lo
+3,a,mean loss hi,0.2004191724369149,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_mean_loss_hi
+3,a,rf_b16 loss,0.0921515295362047,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_rf_b16_loss
+3,a,rf_b16 loss lo,-0.0089521074947484,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_rf_b16_loss_lo
+3,a,rf_b16 loss hi,0.2138062011082488,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_rf_b16_loss_hi
+3,a,xgb_full loss,0.0904039802792732,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_xgb_full_loss
+3,a,xgb_full loss lo,-0.0198784294863463,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_xgb_full_loss_lo
+3,a,xgb_full loss hi,0.2093448855913947,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_xgb_full_loss_hi
+3,a,physics_gnn loss,0.0860942653822481,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_loss
+3,a,physics_gnn loss lo,-0.035706856431158,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_loss_lo
+3,a,physics_gnn loss hi,0.188902105169324,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_loss_hi
+3,a,physics_gnn_unbounded loss,0.0754408981921918,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_unbounded_loss
+3,a,physics_gnn_unbounded loss lo,-0.0163329143061368,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_unbounded_loss_lo
+3,a,physics_gnn_unbounded loss hi,0.1833190387321725,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_physics_gnn_unbounded_loss_hi
+3,a,rf_full loss,0.0522873158578149,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_rf_full_loss
+3,a,rf_full loss lo,-0.0177139910975688,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_rf_full_loss_lo
+3,a,rf_full loss hi,0.162843510188942,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_rf_full_loss_hi
+3,a,logreg_b16 loss,0.044250643251204,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_logreg_b16_loss
+3,a,logreg_b16 loss lo,-0.0742398909287223,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_logreg_b16_loss_lo
+3,a,logreg_b16 loss hi,0.1686578838060877,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_logreg_b16_loss_hi
+3,a,gat loss,0.0311142804642052,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_gat_loss
+3,a,gat loss lo,-0.0632152082777334,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_gat_loss_lo
+3,a,gat loss hi,0.1495345471751446,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_gat_loss_hi
+3,a,gcn loss,0.0283794174248565,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_gcn_loss
+3,a,gcn loss lo,-0.0582939132972322,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_gcn_loss_lo
+3,a,gcn loss hi,0.1497474089794593,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_gcn_loss_hi
+3,a,sage loss,0.0246517639685283,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_sage_loss
+3,a,sage loss lo,-0.0512272285224342,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_sage_loss_lo
+3,a,sage loss hi,0.1143748105585843,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_sage_loss_hi
+3,a,xgb_b16 loss,0.0212405449526702,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_xgb_b16_loss
+3,a,xgb_b16 loss lo,-0.0756264227848842,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_xgb_b16_loss_lo
+3,a,xgb_b16 loss hi,0.172692628909087,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_xgb_b16_loss_hi
+3,a,rgcn loss,0.0169716833920993,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_rgcn_loss
+3,a,rgcn loss lo,-0.0560953310355682,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_rgcn_loss_lo
+3,a,rgcn loss hi,0.1291954554439685,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_rgcn_loss_hi
+3,a,mlp_full loss,0.0129394952049892,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_mlp_full_loss
+3,a,mlp_full loss lo,-0.0539963109348672,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_mlp_full_loss_lo
+3,a,mlp_full loss hi,0.0971371212379255,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_mlp_full_loss_hi
+3,a,mlp_b16 loss,-0.0047473275641097,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_mlp_b16_loss
+3,a,mlp_b16 loss lo,-0.0984080493823259,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_mlp_b16_loss_lo
+3,a,mlp_b16 loss hi,0.1290911623612914,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_mlp_b16_loss_hi
+3,a,fos_pub loss,-0.0092929514992406,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_fos_pub_loss
+3,a,fos_pub loss lo,-0.1252399766894038,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_fos_pub_loss_lo
+3,a,fos_pub loss hi,0.1212158961461018,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_fos_pub_loss_hi
+3,a,fos_cal loss,-0.0146615189845837,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_fos_cal_loss
+3,a,fos_cal loss lo,-0.1195174066549839,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_fos_cal_loss_lo
+3,a,fos_cal loss hi,0.0883517310419949,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_fos_cal_loss_hi
+3,a,logreg_full loss,-0.0162327652814067,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_logreg_full_loss
+3,a,logreg_full loss lo,-0.1295519656966678,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_logreg_full_loss_lo
+3,a,logreg_full loss hi,0.0871815353836621,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_logreg_full_loss_hi
+3,a,slope loss,-0.0748256328808046,transfer_loss,loss,20261031-212758_S16_transfer_r07,fig3_a_slope_loss
+3,a,slope loss lo,-0.1900006736319331,transfer_loss,loss_lo,20261031-212758_S16_transfer_r07,fig3_a_slope_loss_lo
+3,a,slope loss hi,0.0422919995322354,transfer_loss,loss_hi,20261031-212758_S16_transfer_r07,fig3_a_slope_loss_hi
+3,b,hybrid Chattogram,0.7938163690175637,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_hybrid_Chattogram
+3,b,hybrid Cox's Bazar,0.7038912950044633,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_hybrid_Cox's_Bazar
+3,b,hybrid Rangamati,0.8666876809496236,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_hybrid_Rangamati
+3,b,hybrid Khagrachhari,0.8048235910597616,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_hybrid_Khagrachhari
+3,b,hybrid Bandarban,0.722444493807659,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_hybrid_Bandarban
+3,b,xgb_full Chattogram,0.8083053033068958,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_xgb_full_Chattogram
+3,b,xgb_full Cox's Bazar,0.6730276280843279,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_xgb_full_Cox's_Bazar
+3,b,xgb_full Rangamati,0.8197255356108859,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_xgb_full_Rangamati
+3,b,xgb_full Khagrachhari,0.8140650704098558,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_xgb_full_Khagrachhari
+3,b,xgb_full Bandarban,0.7441436030758767,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_xgb_full_Bandarban
+3,b,physics_gnn Chattogram,0.7457391770436026,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_physics_gnn_Chattogram
+3,b,physics_gnn Cox's Bazar,0.7310664418509825,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_physics_gnn_Cox's_Bazar
+3,b,physics_gnn Rangamati,0.7981467863346844,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_physics_gnn_Rangamati
+3,b,physics_gnn Khagrachhari,0.8537627084672724,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_physics_gnn_Khagrachhari
+3,b,physics_gnn Bandarban,0.6600234749509111,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_physics_gnn_Bandarban
+3,b,fos_cal Chattogram,0.6365331582913206,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_fos_cal_Chattogram
+3,b,fos_cal Cox's Bazar,0.8435117532317254,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_fos_cal_Cox's_Bazar
+3,b,fos_cal Rangamati,0.6388921540243196,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_fos_cal_Rangamati
+3,b,fos_cal Khagrachhari,0.5459118460622543,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_fos_cal_Khagrachhari
+3,b,fos_cal Bandarban,0.5386311032129968,transfer_districts,auc_lodo,20261031-212758_S16_transfer_r07,fig3_b_fos_cal_Bandarban
+3,c,hybrid 2018,0.1147213809509849,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2018
+3,c,hybrid 2019,0.2083400229672205,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2019
+3,c,hybrid 2020,0.139117339238737,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2020
+3,c,hybrid 2021,0.1632411508763523,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2021
+3,c,hybrid 2022,0.2642838708133568,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2022
+3,c,hybrid 2023,0.1585512823248467,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2023
+3,c,hybrid 2024,0.0801952295147353,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2024
+3,c,hybrid 2025,0.1141248024948428,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2025
+3,c,hybrid 2026,0.1844569322110757,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_hybrid_2026
+3,c,xgb_full 2018,0.1605238039772665,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2018
+3,c,xgb_full 2019,0.2575902602857998,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2019
+3,c,xgb_full 2020,0.1537319788365783,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2020
+3,c,xgb_full 2021,0.1965020579572183,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2021
+3,c,xgb_full 2022,0.2874074915747747,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2022
+3,c,xgb_full 2023,0.183418480463234,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2023
+3,c,xgb_full 2024,0.140643751158017,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2024
+3,c,xgb_full 2025,0.1309281985933453,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2025
+3,c,xgb_full 2026,0.2475294065764446,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_xgb_full_2026
+3,c,physics_gnn 2018,0.1089490592204139,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2018
+3,c,physics_gnn 2019,0.1917353624244631,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2019
+3,c,physics_gnn 2020,0.1575214692149461,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2020
+3,c,physics_gnn 2021,0.1549357318082359,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2021
+3,c,physics_gnn 2022,0.2606242238126702,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2022
+3,c,physics_gnn 2023,0.1679658317439962,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2023
+3,c,physics_gnn 2024,0.0874415762452093,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2024
+3,c,physics_gnn 2025,0.1116273062800526,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2025
+3,c,physics_gnn 2026,0.1853876860098474,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_physics_gnn_2026
+3,c,fos_cal 2018,0.0805186098609767,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2018
+3,c,fos_cal 2019,0.0881373943980163,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2019
+3,c,fos_cal 2020,0.0892156667381155,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2020
+3,c,fos_cal 2021,0.0906749132185277,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2021
+3,c,fos_cal 2022,0.0378582537008126,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2022
+3,c,fos_cal 2023,0.0843979473882318,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2023
+3,c,fos_cal 2024,0.0360608275976162,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2024
+3,c,fos_cal 2025,0.0798565767764798,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2025
+3,c,fos_cal 2026,0.0598150992909584,forward_years,capture10,20261101-091109_S16_forward_tests,fig3_c_fos_cal_2026
+3,d,logreg_b16 2023,0.5414535313254325,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_logreg_b16_2023
+3,d,logreg_b16 2023 lo,0.4895834766093134,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_logreg_b16_2023_lo
+3,d,logreg_b16 2023 hi,0.5845969351974157,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_logreg_b16_2023_hi
+3,d,rf_b16 2023,0.5600327241880597,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_rf_b16_2023
+3,d,rf_b16 2023 lo,0.4641525208071033,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_rf_b16_2023_lo
+3,d,rf_b16 2023 hi,0.6032580199714006,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_rf_b16_2023_hi
+3,d,xgb_b16 2023,0.5828379460214659,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_xgb_b16_2023
+3,d,xgb_b16 2023 lo,0.5147729497488895,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_xgb_b16_2023_lo
+3,d,xgb_b16 2023 hi,0.6199671725747936,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_xgb_b16_2023_hi
+3,d,logreg_full 2023,0.6007249759855741,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_logreg_full_2023
+3,d,logreg_full 2023 lo,0.4779219219680503,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_logreg_full_2023_lo
+3,d,logreg_full 2023 hi,0.6694986428396523,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_logreg_full_2023_hi
+3,d,rf_full 2023,0.6087737319377127,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_rf_full_2023
+3,d,rf_full 2023 lo,0.5404320639175014,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_rf_full_2023_lo
+3,d,rf_full 2023 hi,0.6519630698464995,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_rf_full_2023_hi
+3,d,mlp_b16 2023,0.6123103094293293,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_mlp_b16_2023
+3,d,mlp_b16 2023 lo,0.5514962947581021,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_mlp_b16_2023_lo
+3,d,mlp_b16 2023 hi,0.6635911166682479,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_mlp_b16_2023_hi
+3,d,xgb_full 2023,0.6162978387718463,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_xgb_full_2023
+3,d,xgb_full 2023 lo,0.5418449869191091,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_xgb_full_2023_lo
+3,d,xgb_full 2023 hi,0.6619662573820528,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_xgb_full_2023_hi
+3,d,mlp_full 2023,0.6384851564411768,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_mlp_full_2023
+3,d,mlp_full 2023 lo,0.5778048150821697,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_mlp_full_2023_lo
+3,d,mlp_full 2023 hi,0.6920868729014322,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_mlp_full_2023_hi
+3,d,hybrid 2023,0.6512017155634535,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_hybrid_2023
+3,d,hybrid 2023 lo,0.5888300682315312,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_hybrid_2023_lo
+3,d,hybrid 2023 hi,0.6903404376582779,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_hybrid_2023_hi
+3,d,nn_logistic 2023,0.6529865289948752,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_nn_logistic_2023
+3,d,nn_logistic 2023 lo,0.5747736249166748,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_nn_logistic_2023_lo
+3,d,nn_logistic 2023 hi,0.6955460537914309,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_nn_logistic_2023_hi
+3,d,fos_pub 2023,0.6590087574868161,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_fos_pub_2023
+3,d,fos_pub 2023 lo,0.5944782347279185,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_fos_pub_2023_lo
+3,d,fos_pub 2023 hi,0.7200663426574796,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_fos_pub_2023_hi
+3,d,mean 2023,0.6735098680224232,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_mean_2023
+3,d,mean 2023 lo,0.5818603026041118,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_mean_2023_lo
+3,d,mean 2023 hi,0.7147046868684105,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_mean_2023_hi
+3,d,physics_gnn 2023,0.6735462651426571,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_physics_gnn_2023
+3,d,physics_gnn 2023 lo,0.5976314835385641,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_physics_gnn_2023_lo
+3,d,physics_gnn 2023 hi,0.7142036171367516,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_physics_gnn_2023_hi
+3,d,slope 2023,0.6815546375564567,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_slope_2023
+3,d,slope 2023 lo,0.6228804611762642,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_slope_2023_lo
+3,d,slope 2023 hi,0.8343109464991408,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_slope_2023_hi
+3,d,fos_cal 2023,0.7091578668358555,forward_a01,auc,20261101-091109_S16_forward_tests,fig3_d_fos_cal_2023
+3,d,fos_cal 2023 lo,0.554046023580824,forward_a01,auc_lo,20261101-091109_S16_forward_tests,fig3_d_fos_cal_2023_lo
+3,d,fos_cal 2023 hi,0.7834673896083147,forward_a01,auc_hi,20261101-091109_S16_forward_tests,fig3_d_fos_cal_2023_hi
+4,a,G mean weight,0.3208504617214203,gate_shares,mean_weight,20261030-164726_S15_headline,fig4_a_G_mean_weight
+4,b,X mean weight,0.367159903049469,gate_shares,mean_weight,20261030-164726_S15_headline,fig4_b_X_mean_weight
+4,c,F mean weight,0.3119896352291107,gate_shares,mean_weight,20261030-164726_S15_headline,fig4_c_F_mean_weight
+4,d,fos_cal very safe,0.0355194012142563,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_fos_cal_very_safe
+4,d,fos_cal lo,0.0255529800877355,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_fos_cal_lo
+4,d,fos_cal hi,0.0498410618135132,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_fos_cal_hi
+4,d,rgcn very safe,0.1328716836994279,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_rgcn_very_safe
+4,d,rgcn lo,0.0815623808942334,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_rgcn_lo
+4,d,rgcn hi,0.2066172890262747,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_rgcn_hi
+4,d,gcn very safe,0.1590899567835821,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_gcn_very_safe
+4,d,gcn lo,0.1051995403818425,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_gcn_lo
+4,d,gcn hi,0.2328005163863451,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_gcn_hi
+4,d,mlp_full very safe,0.1677557659077695,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_mlp_full_very_safe
+4,d,mlp_full lo,0.1206362893287231,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_mlp_full_lo
+4,d,mlp_full hi,0.2354252733876387,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_mlp_full_hi
+4,d,sage very safe,0.1821113355791793,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_sage_very_safe
+4,d,sage lo,0.1310168926063496,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_sage_lo
+4,d,sage hi,0.2545248696702389,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_sage_hi
+4,d,gat very safe,0.2124344345273326,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_gat_very_safe
+4,d,gat lo,0.1611432494704498,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_gat_lo
+4,d,gat hi,0.2895421327134412,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_gat_hi
+4,d,mlp_b16 very safe,0.3067760741717564,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_mlp_b16_very_safe
+4,d,mlp_b16 lo,0.265131184396522,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_mlp_b16_lo
+4,d,mlp_b16 hi,0.3686826536377929,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_mlp_b16_hi
+4,d,physics_gnn very safe,0.3078013364988641,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_physics_gnn_very_safe
+4,d,physics_gnn lo,0.2522001382755207,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_physics_gnn_lo
+4,d,physics_gnn hi,0.3742130216016444,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_physics_gnn_hi
+4,d,physics_gnn_unbounded very safe,0.3227776325054136,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_physics_gnn_unbounded_very_safe
+4,d,physics_gnn_unbounded lo,0.2704702484239548,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_physics_gnn_unbounded_lo
+4,d,physics_gnn_unbounded hi,0.3878970159658041,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_physics_gnn_unbounded_hi
+4,d,mean very safe,0.3262635322610911,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_mean_very_safe
+4,d,mean lo,0.2720762932847088,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_mean_lo
+4,d,mean hi,0.3991134795023176,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_mean_hi
+4,d,nn_logistic very safe,0.3790850235624329,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_nn_logistic_very_safe
+4,d,nn_logistic lo,0.3189322218188037,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_nn_logistic_lo
+4,d,nn_logistic hi,0.4538897000301445,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_nn_logistic_hi
+4,d,hybrid very safe,0.3851342878253199,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_hybrid_very_safe
+4,d,hybrid lo,0.3245463596193233,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_hybrid_lo
+4,d,hybrid hi,0.4549508464874371,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_hybrid_hi
+4,d,xgb_b16 very safe,0.4526074438342429,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_xgb_b16_very_safe
+4,d,xgb_b16 lo,0.4102457720930197,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_xgb_b16_lo
+4,d,xgb_b16 hi,0.5087962035498521,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_xgb_b16_hi
+4,d,xgb_full very safe,0.4726908713056904,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_xgb_full_very_safe
+4,d,xgb_full lo,0.4062456833829229,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_xgb_full_lo
+4,d,xgb_full hi,0.550418987905733,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_xgb_full_hi
+4,d,rf_full very safe,0.5050883770006995,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_rf_full_very_safe
+4,d,rf_full lo,0.4402026328598814,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_rf_full_lo
+4,d,rf_full hi,0.5870444014894939,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_rf_full_hi
+4,d,logreg_b16 very safe,0.5486540054866618,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_logreg_b16_very_safe
+4,d,logreg_b16 lo,0.5006220510095296,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_logreg_b16_lo
+4,d,logreg_b16 hi,0.6035207060551029,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_logreg_b16_hi
+4,d,rf_b16 very safe,0.594925608730057,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_rf_b16_very_safe
+4,d,rf_b16 lo,0.5476194997106855,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_rf_b16_lo
+4,d,rf_b16 hi,0.6538039873581963,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_rf_b16_hi
+4,d,logreg_full very safe,0.614849018510405,physical_consistency,share_very_safe,20261030-164726_S15_headline,fig4_d_logreg_full_very_safe
+4,d,logreg_full lo,0.5581186902682901,physical_consistency,share_lo,20261030-164726_S15_headline,fig4_d_logreg_full_lo
+4,d,logreg_full hi,0.6820552266879972,physical_consistency,share_hi,20261030-164726_S15_headline,fig4_d_logreg_full_hi
+5,a,K01 share,0.3333333333333333,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K01_share
+5,a,K02 share,0.0,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K02_share
+5,a,K03 share,0.0,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K03_share
+5,a,K04 share,0.0,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K04_share
+5,a,K05 share,0.6666666666666666,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K05_share
+5,a,K10 share,0.0,robustness,share_ci_excl_zero,20261102-094345_S17_robust_tuners,fig5_a_K10_share
+5,b,reactivated landslides gain,-0.0079461989484562,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_reactivated_landslides_gain
+5,b,reactivated landslides lo,-0.0475469985497554,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_reactivated_landslides_lo
+5,b,reactivated landslides hi,0.0693390778501568,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_reactivated_landslides_hi
+5,b,reactivated landslides rank,9.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_reactivated_landslides_rank
+5,b,first-time landslides gain,0.0208695321851609,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_first-time_landslides_gain
+5,b,first-time landslides lo,-0.0009670506910066,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_first-time_landslides_lo
+5,b,first-time landslides hi,0.0474290250530324,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_first-time_landslides_hi
+5,b,first-time landslides rank,1.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_first-time_landslides_rank
+5,b,near negatives 20-200 m gain,0.0160254813945343,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_near_negatives_20-200_m_gain
+5,b,near negatives 20-200 m lo,-0.0050847659388872,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_near_negatives_20-200_m_lo
+5,b,near negatives 20-200 m hi,0.0388025281718618,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_near_negatives_20-200_m_hi
+5,b,near negatives 20-200 m rank,3.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_near_negatives_20-200_m_rank
+5,b,far negatives > 200 m gain,0.0146615068234646,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_far_negatives_>_200_m_gain
+5,b,far negatives > 200 m lo,-0.0046042615594333,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_far_negatives_>_200_m_lo
+5,b,far negatives > 200 m hi,0.0403713101161901,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_far_negatives_>_200_m_hi
+5,b,far negatives > 200 m rank,1.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_far_negatives_>_200_m_rank
+5,b,steep >= 20 deg gain,0.025360568392819,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_steep_>=_20_deg_gain
+5,b,steep >= 20 deg lo,-0.0311906211935401,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_steep_>=_20_deg_lo
+5,b,steep >= 20 deg hi,0.0655888933348164,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_steep_>=_20_deg_hi
+5,b,steep >= 20 deg rank,2.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_steep_>=_20_deg_rank
+5,b,natural slopes gain,0.0106041994955691,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_natural_slopes_gain
+5,b,natural slopes lo,-0.0485972868609613,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_natural_slopes_lo
+5,b,natural slopes hi,0.0962056952499395,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_natural_slopes_hi
+5,b,natural slopes rank,3.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_natural_slopes_rank
+5,b,modified slopes gain,0.0184682684352173,robustness_variants,gain,20261101-110238_S17_robust_eval,fig5_b_modified_slopes_gain
+5,b,modified slopes lo,0.0003790817608977,robustness_variants,gain_lo,20261101-110238_S17_robust_eval,fig5_b_modified_slopes_lo
+5,b,modified slopes hi,0.0578877823800536,robustness_variants,gain_hi,20261101-110238_S17_robust_eval,fig5_b_modified_slopes_hi
+5,b,modified slopes rank,1.0,robustness_variants,hybrid_rank,20261101-110238_S17_robust_eval,fig5_b_modified_slopes_rank
+5,c,hybrid woa s0,0.871761621514955,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_woa_s0
+5,c,hybrid woa s1,0.8699386387769101,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_woa_s1
+5,c,hybrid woa s2,0.8733797536154257,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_woa_s2
+5,c,hybrid woa s3,0.8604516110844868,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_woa_s3
+5,c,hybrid woa s4,0.8612597374528984,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_woa_s4
+5,c,hybrid tpe s0,0.8667474793035078,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_tpe_s0
+5,c,hybrid tpe s1,0.8629925107358649,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_tpe_s1
+5,c,hybrid tpe s2,0.8750147999887238,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_tpe_s2
+5,c,hybrid tpe s3,0.8706095715990565,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_tpe_s3
+5,c,hybrid tpe s4,0.8740431689829823,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_tpe_s4
+5,c,hybrid random s0,0.8696097501386031,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_random_s0
+5,c,hybrid random s1,0.8656593277516234,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_random_s1
+5,c,hybrid random s2,0.8706283652355312,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_random_s2
+5,c,hybrid random s3,0.8659055243894418,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_random_s3
+5,c,hybrid random s4,0.8636333737396517,robustness_tuners,hybrid,20261102-094345_S17_robust_tuners,fig5_c_hybrid_random_s4
+5,c,xgb_full woa s0,0.8705306383258629,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_woa_s0
+5,c,xgb_full woa s1,0.8551837547806314,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_woa_s1
+5,c,xgb_full woa s2,0.867677764309005,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_woa_s2
+5,c,xgb_full woa s3,0.868254728948778,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_woa_s3
+5,c,xgb_full woa s4,0.8620659844576627,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_woa_s4
+5,c,xgb_full tpe s0,0.8701171783234197,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_tpe_s0
+5,c,xgb_full tpe s1,0.8605982014489894,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_tpe_s1
+5,c,xgb_full tpe s2,0.8711527076931751,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_tpe_s2
+5,c,xgb_full tpe s3,0.8748644508969263,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_tpe_s3
+5,c,xgb_full tpe s4,0.860829363177628,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_tpe_s4
+5,c,xgb_full random s0,0.871885659515688,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_random_s0
+5,c,xgb_full random s1,0.8629436472810306,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_random_s1
+5,c,xgb_full random s2,0.8682340559486558,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_random_s2
+5,c,xgb_full random s3,0.8668508443041186,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_random_s3
+5,c,xgb_full random s4,0.8683374209492667,robustness_tuners,xgb_full,20261102-094345_S17_robust_tuners,fig5_c_xgb_full_random_s4
+5,c,physics_gnn woa s0,0.8341875041111079,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_woa_s0
+5,c,physics_gnn woa s1,0.8636202181941194,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_woa_s1
+5,c,physics_gnn woa s2,0.8416786476099194,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_woa_s2
+5,c,physics_gnn woa s3,0.8353094842086469,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_woa_s3
+5,c,physics_gnn woa s4,0.8171736250105713,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_woa_s4
+5,c,physics_gnn tpe s0,0.8311842810024526,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_tpe_s0
+5,c,physics_gnn tpe s1,0.8275702647083697,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_tpe_s1
+5,c,physics_gnn tpe s2,0.8551085802347326,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_tpe_s2
+5,c,physics_gnn tpe s3,0.8414061398810362,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_tpe_s3
+5,c,physics_gnn tpe s4,0.8577735178868435,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_tpe_s4
+5,c,physics_gnn random s0,0.8377094315864649,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_random_s0
+5,c,physics_gnn random s1,0.8079929335926855,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_random_s1
+5,c,physics_gnn random s2,0.8318345408244768,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_random_s2
+5,c,physics_gnn random s3,0.8402879185107922,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_random_s3
+5,c,physics_gnn random s4,0.8364446198517183,robustness_tuners,physics_gnn,20261102-094345_S17_robust_tuners,fig5_c_physics_gnn_random_s4
+5,d,woa s3 gain,-0.0078031178642912,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_woa_s3_gain
+5,d,woa s3 lo,-0.023584779597697,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_woa_s3_lo
+5,d,woa s3 hi,0.0244589025605867,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_woa_s3_hi
+5,d,random s4 gain,-0.004704047209615,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_random_s4_gain
+5,d,random s4 lo,-0.0190624502714468,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_random_s4_lo
+5,d,random s4 hi,0.0131673998180001,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_random_s4_hi
+5,d,tpe s3 gain,-0.0042548792978698,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_tpe_s3_gain
+5,d,tpe s3 lo,-0.0416666666666667,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_tpe_s3_lo
+5,d,tpe s3 hi,0.0039542152723893,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_tpe_s3_hi
+5,d,tpe s0 gain,-0.0033696990199119,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_tpe_s0_gain
+5,d,tpe s0 lo,-0.058135213702074,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_tpe_s0_lo
+5,d,tpe s0 hi,0.0080044304490337,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_tpe_s0_hi
+5,d,random s0 gain,-0.0022759093770848,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_random_s0_gain
+5,d,random s0 lo,-0.0571324467430713,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_random_s0_lo
+5,d,random s0 hi,0.0086312174101143,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_random_s0_hi
+5,d,random s3 gain,-0.0009453199146768,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_random_s3_gain
+5,d,random s3 lo,-0.0397848281918981,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_random_s3_lo
+5,d,random s3 hi,0.0076841840138924,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_random_s3_hi
+5,d,woa s4 gain,-0.0008062470047642,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_woa_s4_gain
+5,d,woa s4 lo,-0.0376218384727947,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_woa_s4_lo
+5,d,woa s4 hi,0.007032927825007,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_woa_s4_hi
+5,d,woa s0 gain,0.001230983189092,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_woa_s0_gain
+5,d,woa s0 lo,-0.062721877946539,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_woa_s0_lo
+5,d,woa s0 hi,0.0151316128717089,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_woa_s0_hi
+5,d,"woa s0, 5 members gain",0.001394487826422,robustness_tuners,gain,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_5_members_gain"
+5,d,"woa s0, 5 members lo",-0.057172914470567,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_5_members_lo"
+5,d,"woa s0, 5 members hi",0.013624908167141,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_5_members_hi"
+5,d,random s2 gain,0.0023943092868754,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_random_s2_gain
+5,d,random s2 lo,-0.0377570919630142,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_random_s2_lo
+5,d,random s2 hi,0.0131721580736024,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_random_s2_hi
+5,d,tpe s1 gain,0.0023943092868755,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_tpe_s1_gain
+5,d,tpe s1 lo,-0.0146940877508463,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_tpe_s1_lo
+5,d,tpe s1 hi,0.0157846401102054,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_tpe_s1_hi
+5,d,random s1 gain,0.0027156804705927,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_random_s1_gain
+5,d,random s1 lo,-0.0501463032548029,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_random_s1_lo
+5,d,random s1 hi,0.0150522486048801,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_random_s1_hi
+5,d,tpe s2 gain,0.0038620922955486,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_tpe_s2_gain
+5,d,tpe s2 lo,-0.0250690189849481,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_tpe_s2_lo
+5,d,tpe s2 hi,0.0114763029429751,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_tpe_s2_hi
+5,d,"woa s0, 1 member gain",0.0053749800317614,robustness_tuners,gain,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_1_member_gain"
+5,d,"woa s0, 1 member lo",-0.0270468639943607,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_1_member_lo"
+5,d,"woa s0, 1 member hi",0.0145173138604344,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,"fig5_d_woa_s0,_1_member_hi"
+5,d,woa s2 gain,0.0057019893064207,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_woa_s2_gain
+5,d,woa s2 lo,-0.021338563956253,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_woa_s2_lo
+5,d,woa s2 hi,0.0396894116357494,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_woa_s2_hi
+5,d,tpe s4 gain,0.0132138058053542,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_tpe_s4_gain
+5,d,tpe s4 lo,-0.0358650653993374,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_tpe_s4_lo
+5,d,tpe s4 hi,0.0269505227405177,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_tpe_s4_hi
+5,d,woa s1 gain,0.0147548839962787,robustness_tuners,gain,20261102-094345_S17_robust_tuners,fig5_d_woa_s1_gain
+5,d,woa s1 lo,-0.0437930268709748,robustness_tuners,gain_lo,20261102-094345_S17_robust_tuners,fig5_d_woa_s1_lo
+5,d,woa s1 hi,0.0337660868581571,robustness_tuners,gain_hi,20261102-094345_S17_robust_tuners,fig5_d_woa_s1_hi
+6,a,comb-lhasa_max held-out 2024-26,0.0183743145439452,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_held-out_2024-26
+6,a,comb-lhasa_max held-out 2024-26 lo,-0.0096617639392768,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_held-out_2024-26_lo
+6,a,comb-lhasa_max held-out 2024-26 hi,0.0623055564959583,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_held-out_2024-26_hi
+6,a,ari7-lhasa_max held-out 2024-26,0.0206718346253229,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_held-out_2024-26
+6,a,ari7-lhasa_max held-out 2024-26 lo,-0.0060024341963486,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_held-out_2024-26_lo
+6,a,ari7-lhasa_max held-out 2024-26 hi,0.0626543509523473,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_held-out_2024-26_hi
+6,a,comb-ari7 held-out 2024-26,-0.0022975200813777,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_held-out_2024-26
+6,a,comb-ari7 held-out 2024-26 lo,-0.0060295851765367,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_held-out_2024-26_lo
+6,a,comb-ari7 held-out 2024-26 hi,0.0005323328803343,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_held-out_2024-26_hi
+6,a,comb-XGB_r held-out 2024-26,0.00497503712278,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_held-out_2024-26
+6,a,comb-XGB_r held-out 2024-26 lo,-0.017694569651734,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_held-out_2024-26_lo
+6,a,comb-XGB_r held-out 2024-26 hi,0.0255425635648038,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_held-out_2024-26_hi
+6,a,XGB_rs-XGB_r held-out 2024-26,0.0008724824328453,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_held-out_2024-26
+6,a,XGB_rs-XGB_r held-out 2024-26 lo,-0.0092668829386194,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_held-out_2024-26_lo
+6,a,XGB_rs-XGB_r held-out 2024-26 hi,0.0116225576969542,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_held-out_2024-26_hi
+6,a,LR_rs-LR_r held-out 2024-26,0.0002526380108576,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_held-out_2024-26
+6,a,LR_rs-LR_r held-out 2024-26 lo,-0.0035360231068904,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_held-out_2024-26_lo
+6,a,LR_rs-LR_r held-out 2024-26 hi,0.0064207845535712,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_held-out_2024-26_hi
+6,a,comb-lhasa_max LOYO 2015-2026,0.014339020918678,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_LOYO_2015-2026
+6,a,comb-lhasa_max LOYO 2015-2026 lo,-0.0027669898302497,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_LOYO_2015-2026_lo
+6,a,comb-lhasa_max LOYO 2015-2026 hi,0.0345247658376416,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-lhasa_max_LOYO_2015-2026_hi
+6,a,ari7-lhasa_max LOYO 2015-2026,0.0199347088032235,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_LOYO_2015-2026
+6,a,ari7-lhasa_max LOYO 2015-2026 lo,0.0052207162245311,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_LOYO_2015-2026_lo
+6,a,ari7-lhasa_max LOYO 2015-2026 hi,0.0380017220475833,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_ari7-lhasa_max_LOYO_2015-2026_hi
+6,a,comb-ari7 LOYO 2015-2026,-0.0055956878845455,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_LOYO_2015-2026
+6,a,comb-ari7 LOYO 2015-2026 lo,-0.01049421696262,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_LOYO_2015-2026_lo
+6,a,comb-ari7 LOYO 2015-2026 hi,-0.0012735865952061,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-ari7_LOYO_2015-2026_hi
+6,a,comb-XGB_r LOYO 2015-2026,0.0200885836200257,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_LOYO_2015-2026
+6,a,comb-XGB_r LOYO 2015-2026 lo,0.005120607131186,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_LOYO_2015-2026_lo
+6,a,comb-XGB_r LOYO 2015-2026 hi,0.0382304082449161,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_comb-XGB_r_LOYO_2015-2026_hi
+6,a,XGB_rs-XGB_r LOYO 2015-2026,0.00456192975878,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_LOYO_2015-2026
+6,a,XGB_rs-XGB_r LOYO 2015-2026 lo,-0.0015123985803436,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_LOYO_2015-2026_lo
+6,a,XGB_rs-XGB_r LOYO 2015-2026 hi,0.0115947370492948,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_XGB_rs-XGB_r_LOYO_2015-2026_hi
+6,a,LR_rs-LR_r LOYO 2015-2026,-0.0027609841821131,daily_bootstrap,diff,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_LOYO_2015-2026
+6,a,LR_rs-LR_r LOYO 2015-2026 lo,-0.0047421052815599,daily_bootstrap,ci_lo,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_LOYO_2015-2026_lo
+6,a,LR_rs-LR_r LOYO 2015-2026 hi,-0.0007875009391112,daily_bootstrap,ci_hi,20261102-152526_S19_daily_hazard,fig6_a_LR_rs-LR_r_LOYO_2015-2026_hi
+6,b,coef b0,-7.315967953546598,daily_coefs,b0,20261102-152526_S19_daily_hazard,fig6_b_coef_b0
+6,b,coef A,3.77399568996903,daily_coefs,A,20261102-152526_S19_daily_hazard,fig6_b_coef_A
+6,b,coef L,1.326121844263214,daily_coefs,L,20261102-152526_S19_daily_hazard,fig6_b_coef_L
+6,b,coef AL,0.117192126536933,daily_coefs,AL,20261102-152526_S19_daily_hazard,fig6_b_coef_AL
+6,c,ari7 ahead,20.0,daily_lead_summary,ahead,20261102-152526_S19_daily_hazard,fig6_c_ari7_ahead
+6,c,ari7 same_day,10.0,daily_lead_summary,same_day,20261102-152526_S19_daily_hazard,fig6_c_ari7_same_day
+6,c,ari7 late,3.0,daily_lead_summary,late,20261102-152526_S19_daily_hazard,fig6_c_ari7_late
+6,c,ari7 missed,25.0,daily_lead_summary,missed,20261102-152526_S19_daily_hazard,fig6_c_ari7_missed
+6,c,comb ahead,20.0,daily_lead_summary,ahead,20261102-152526_S19_daily_hazard,fig6_c_comb_ahead
+6,c,comb same_day,10.0,daily_lead_summary,same_day,20261102-152526_S19_daily_hazard,fig6_c_comb_same_day
+6,c,comb late,3.0,daily_lead_summary,late,20261102-152526_S19_daily_hazard,fig6_c_comb_late
+6,c,comb missed,25.0,daily_lead_summary,missed,20261102-152526_S19_daily_hazard,fig6_c_comb_missed
+6,c,lhasa_max ahead,14.0,daily_lead_summary,ahead,20261102-152526_S19_daily_hazard,fig6_c_lhasa_max_ahead
+6,c,lhasa_max same_day,8.0,daily_lead_summary,same_day,20261102-152526_S19_daily_hazard,fig6_c_lhasa_max_same_day
+6,c,lhasa_max late,8.0,daily_lead_summary,late,20261102-152526_S19_daily_hazard,fig6_c_lhasa_max_late
+6,c,lhasa_max missed,28.0,daily_lead_summary,missed,20261102-152526_S19_daily_hazard,fig6_c_lhasa_max_missed
+6,c,events,58.0,daily_lead_summary,events,20261102-152526_S19_daily_hazard,fig6_c_events
+6,d,combined Aug 2024,0.5208333333333333,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_combined_Aug_2024
+6,d,combined Jul 2026,0.7089947089947091,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_combined_Jul_2026
+6,d,rain (pixel ari7) Aug 2024,0.7291666666666666,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_rain_(pixel_ari7)_Aug_2024
+6,d,rain (pixel ari7) Jul 2026,0.6441798941798942,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_rain_(pixel_ari7)_Jul_2026
+6,d,static (hybrid) Aug 2024,0.3680555555555555,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_static_(hybrid)_Aug_2024
+6,d,static (hybrid) Jul 2026,0.7301587301587301,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_static_(hybrid)_Jul_2026
+6,d,LHASA (own run) Aug 2024,0.5208333333333334,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_LHASA_(own_run)_Aug_2024
+6,d,LHASA (own run) Jul 2026,0.5608465608465608,daily_storms,upazila_auc,20261102-122402_S19_storm_hindcast,fig6_d_LHASA_(own_run)_Jul_2026
+6,d,Aug 2024 positives,3.0,daily_storms,n_pos,20261102-122402_S19_storm_hindcast,fig6_d_Aug_2024_positives
+6,d,Jul 2026 positives,9.0,daily_storms,n_pos,20261102-122402_S19_storm_hindcast,fig6_d_Jul_2026_positives
+T1,-,rabby_li_2020 in,730.0,cleaning_ledger,records_in,S05@e94aa53,figT1_-_rabby_li_2020_in
+T1,-,rabby_li_2020 out,651.0,cleaning_ledger,records_out,S05@e94aa53,figT1_-_rabby_li_2020_out
+T1,-,nasa_glc in,62.0,cleaning_ledger,records_in,S05@e94aa53,figT1_-_nasa_glc_in
+T1,-,nasa_glc out,56.0,cleaning_ledger,records_out,S05@e94aa53,figT1_-_nasa_glc_out
+T1,-,nasa_open_2023 in,1811.0,cleaning_ledger,records_in,S05@e94aa53,figT1_-_nasa_open_2023_in
+T1,-,nasa_open_2023 out,1728.0,cleaning_ledger,records_out,S05@e94aa53,figT1_-_nasa_open_2023_out
+T1,-,news_reports in,213.0,cleaning_ledger,records_in,S05@e94aa53,figT1_-_news_reports_in
+T1,-,news_reports out,188.0,cleaning_ledger,records_out,S05@e94aa53,figT1_-_news_reports_out
+T1,-,sentinel2_scars in,1612.0,cleaning_ledger,records_in,S05@e94aa53,figT1_-_sentinel2_scars_in
+T1,-,sentinel2_scars out,0.0,cleaning_ledger,records_out,S05@e94aa53,figT1_-_sentinel2_scars_out
+T2,-,slope cv auc,0.5843874252577004,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_slope_cv_auc
+T2,-,slope cv auc_lo,0.5059269164195335,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_slope_cv_auc_lo
+T2,-,slope cv auc_hi,0.680998457961264,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_slope_cv_auc_hi
+T2,-,slope cv sr_auc,0.5109340931648736,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_slope_cv_sr_auc
+T2,-,slope cv sr_auc_lo,0.4331558149972542,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_slope_cv_sr_auc_lo
+T2,-,slope cv sr_auc_hi,0.6179763987006299,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_slope_cv_sr_auc_hi
+T2,-,slope cv cap10,0.0735231107396055,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_slope_cv_cap10
+T2,-,slope cv cap10_lo,0.0387939308959115,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_slope_cv_cap10_lo
+T2,-,slope cv cap10_hi,0.166071736758401,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_slope_cv_cap10_hi
+T2,-,slope lodo auc,0.6592130581385051,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_slope_lodo_auc
+T2,-,slope lodo auc_lo,0.596630446986965,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_slope_lodo_auc_lo
+T2,-,slope lodo auc_hi,0.7425027760461057,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_slope_lodo_auc_hi
+T2,-,slope lodo sr_auc,0.5942949268675923,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_slope_lodo_sr_auc
+T2,-,slope lodo sr_auc_lo,0.5362302867497015,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_slope_lodo_sr_auc_lo
+T2,-,slope lodo sr_auc_hi,0.6875392218338983,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_slope_lodo_sr_auc_hi
+T2,-,slope lodo cap10,0.1929519599001115,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_slope_lodo_cap10
+T2,-,slope lodo cap10_lo,0.0785124438186373,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_slope_lodo_cap10_lo
+T2,-,slope lodo cap10_hi,0.3297112696641914,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_slope_lodo_cap10_hi
+T2,-,fos_pub cv auc,0.628299929884323,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_fos_pub_cv_auc
+T2,-,fos_pub cv auc_lo,0.5262035022777498,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_fos_pub_cv_auc_lo
+T2,-,fos_pub cv auc_hi,0.70806490504121,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_fos_pub_cv_auc_hi
+T2,-,fos_pub cv sr_auc,0.5976868874439241,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_fos_pub_cv_sr_auc
+T2,-,fos_pub cv sr_auc_lo,0.4884816940420662,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_fos_pub_cv_sr_auc_lo
+T2,-,fos_pub cv sr_auc_hi,0.6852818243091061,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_fos_pub_cv_sr_auc_hi
+T2,-,fos_pub cv cap10,0.2029570218230011,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_fos_pub_cv_cap10
+T2,-,fos_pub cv cap10_lo,0.097853815915009,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_fos_pub_cv_cap10_lo
+T2,-,fos_pub cv cap10_hi,0.2937430964405129,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_fos_pub_cv_cap10_hi
+T2,-,fos_pub lodo auc,0.6375928813835637,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_auc
+T2,-,fos_pub lodo auc_lo,0.5362702495926657,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_auc_lo
+T2,-,fos_pub lodo auc_hi,0.6938409918543995,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_auc_hi
+T2,-,fos_pub lodo sr_auc,0.6113051264274307,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_sr_auc
+T2,-,fos_pub lodo sr_auc_lo,0.5022041659268115,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_sr_auc_lo
+T2,-,fos_pub lodo sr_auc_hi,0.6763095949901309,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_sr_auc_hi
+T2,-,fos_pub lodo cap10,0.2143136225853197,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_cap10
+T2,-,fos_pub lodo cap10_lo,0.0908021287217608,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_cap10_lo
+T2,-,fos_pub lodo cap10_hi,0.298006834828294,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_fos_pub_lodo_cap10_hi
+T2,-,fos_cal cv auc,0.6260344839799395,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_fos_cal_cv_auc
+T2,-,fos_cal cv auc_lo,0.5289754054359015,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_fos_cal_cv_auc_lo
+T2,-,fos_cal cv auc_hi,0.6868772749905093,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_fos_cal_cv_auc_hi
+T2,-,fos_cal cv sr_auc,0.6104141054115592,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_fos_cal_cv_sr_auc
+T2,-,fos_cal cv sr_auc_lo,0.5145517051790617,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_fos_cal_cv_sr_auc_lo
+T2,-,fos_cal cv sr_auc_hi,0.6733671932873545,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_fos_cal_cv_sr_auc_hi
+T2,-,fos_cal cv cap10,0.1561024205354102,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_fos_cal_cv_cap10
+T2,-,fos_cal cv cap10_lo,0.0688111320316159,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_fos_cal_cv_cap10_lo
+T2,-,fos_cal cv cap10_hi,0.2307117538964341,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_fos_cal_cv_cap10_hi
+T2,-,fos_cal lodo auc,0.6406960029645233,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_auc
+T2,-,fos_cal lodo auc_lo,0.5563915198872242,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_auc_lo
+T2,-,fos_cal lodo auc_hi,0.6835534230873771,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_auc_hi
+T2,-,fos_cal lodo sr_auc,0.6285969836488755,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_sr_auc
+T2,-,fos_cal lodo sr_auc_lo,0.5437758652777014,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_sr_auc_lo
+T2,-,fos_cal lodo sr_auc_hi,0.6721260006707269,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_sr_auc_hi
+T2,-,fos_cal lodo cap10,0.1777953343592271,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_cap10
+T2,-,fos_cal lodo cap10_lo,0.0815921601002643,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_cap10_lo
+T2,-,fos_cal lodo cap10_hi,0.2495216652445345,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_fos_cal_lodo_cap10_hi
+T2,-,logreg_b16 cv auc,0.7746437849002572,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_auc
+T2,-,logreg_b16 cv auc_lo,0.6592422844018213,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_auc_lo
+T2,-,logreg_b16 cv auc_hi,0.8256357270231909,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_auc_hi
+T2,-,logreg_b16 cv sr_auc,0.7990889984420522,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_sr_auc
+T2,-,logreg_b16 cv sr_auc_lo,0.6710624744486389,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_sr_auc_lo
+T2,-,logreg_b16 cv sr_auc_hi,0.8489584788121256,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_sr_auc_hi
+T2,-,logreg_b16 cv cap10,0.4933324689700164,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_cap10
+T2,-,logreg_b16 cv cap10_lo,0.3147344801309242,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_cap10_lo
+T2,-,logreg_b16 cv cap10_hi,0.5847745437105466,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_cv_cap10_hi
+T2,-,logreg_b16 lodo auc,0.7303931416490531,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_auc
+T2,-,logreg_b16 lodo auc_lo,0.6201925977698298,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_auc_lo
+T2,-,logreg_b16 lodo auc_hi,0.7901052574883203,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_auc_hi
+T2,-,logreg_b16 lodo sr_auc,0.7618615867917371,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_sr_auc
+T2,-,logreg_b16 lodo sr_auc_lo,0.6384986546582362,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_sr_auc_lo
+T2,-,logreg_b16 lodo sr_auc_hi,0.8165778443830024,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_sr_auc_hi
+T2,-,logreg_b16 lodo cap10,0.4626061738326087,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_cap10
+T2,-,logreg_b16 lodo cap10_lo,0.2982198039167864,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_cap10_lo
+T2,-,logreg_b16 lodo cap10_hi,0.5736762235079472,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_logreg_b16_lodo_cap10_hi
+T2,-,rf_b16 cv auc,0.78236877656673,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rf_b16_cv_auc
+T2,-,rf_b16 cv auc_lo,0.6932149029027257,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rf_b16_cv_auc_lo
+T2,-,rf_b16 cv auc_hi,0.8326313483005178,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rf_b16_cv_auc_hi
+T2,-,rf_b16 cv sr_auc,0.8024490836590322,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rf_b16_cv_sr_auc
+T2,-,rf_b16 cv sr_auc_lo,0.7053390276911038,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rf_b16_cv_sr_auc_lo
+T2,-,rf_b16 cv sr_auc_hi,0.8504666225085215,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rf_b16_cv_sr_auc_hi
+T2,-,rf_b16 cv cap10,0.4603104429908553,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rf_b16_cv_cap10
+T2,-,rf_b16 cv cap10_lo,0.3111849145773994,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rf_b16_cv_cap10_lo
+T2,-,rf_b16 cv cap10_hi,0.6018826137784253,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rf_b16_cv_cap10_hi
+T2,-,rf_b16 lodo auc,0.6902172470305252,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_auc
+T2,-,rf_b16 lodo auc_lo,0.5798336664651796,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_auc_lo
+T2,-,rf_b16 lodo auc_hi,0.7471922572407097,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_auc_hi
+T2,-,rf_b16 lodo sr_auc,0.7142233911450969,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_sr_auc
+T2,-,rf_b16 lodo sr_auc_lo,0.5985946985060367,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_sr_auc_lo
+T2,-,rf_b16 lodo sr_auc_hi,0.7638110036979204,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_sr_auc_hi
+T2,-,rf_b16 lodo cap10,0.3366029545452312,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_cap10
+T2,-,rf_b16 lodo cap10_lo,0.1838981070157948,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_cap10_lo
+T2,-,rf_b16 lodo cap10_hi,0.4423062804842796,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rf_b16_lodo_cap10_hi
+T2,-,mlp_b16 cv auc,0.726568153640811,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_auc
+T2,-,mlp_b16 cv auc_lo,0.6481886946561792,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_auc_lo
+T2,-,mlp_b16 cv auc_hi,0.7925247500332758,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_auc_hi
+T2,-,mlp_b16 cv sr_auc,0.7375231253115693,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_sr_auc
+T2,-,mlp_b16 cv sr_auc_lo,0.6435947277998321,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_sr_auc_lo
+T2,-,mlp_b16 cv sr_auc_hi,0.8025696557673426,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_sr_auc_hi
+T2,-,mlp_b16 cv cap10,0.3998312156044115,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_cap10
+T2,-,mlp_b16 cv cap10_lo,0.2671017889630123,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_cap10_lo
+T2,-,mlp_b16 cv cap10_hi,0.5211859612066895,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_cv_cap10_hi
+T2,-,mlp_b16 lodo auc,0.7313154812049207,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_auc
+T2,-,mlp_b16 lodo auc_lo,0.6219071797074547,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_auc_lo
+T2,-,mlp_b16 lodo auc_hi,0.7915233863129442,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_auc_hi
+T2,-,mlp_b16 lodo sr_auc,0.7529688388969147,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_sr_auc
+T2,-,mlp_b16 lodo sr_auc_lo,0.627927088807208,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_sr_auc_lo
+T2,-,mlp_b16 lodo sr_auc_hi,0.8132680561480072,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_sr_auc_hi
+T2,-,mlp_b16 lodo cap10,0.4530828204403258,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_cap10
+T2,-,mlp_b16 lodo cap10_lo,0.2896658830860283,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_cap10_lo
+T2,-,mlp_b16 lodo cap10_hi,0.573876046436981,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mlp_b16_lodo_cap10_hi
+T2,-,xgb_b16 cv auc,0.744577350405399,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_auc
+T2,-,xgb_b16 cv auc_lo,0.6541427201944617,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_auc_lo
+T2,-,xgb_b16 cv auc_hi,0.8183020964624547,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_auc_hi
+T2,-,xgb_b16 cv sr_auc,0.7520409101086409,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_sr_auc
+T2,-,xgb_b16 cv sr_auc_lo,0.6601910377946695,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_sr_auc_lo
+T2,-,xgb_b16 cv sr_auc_hi,0.8379015055647565,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_sr_auc_hi
+T2,-,xgb_b16 cv cap10,0.4474708876770732,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_cap10
+T2,-,xgb_b16 cv cap10_lo,0.2938414188907836,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_cap10_lo
+T2,-,xgb_b16 cv cap10_hi,0.5889805756506212,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_cv_cap10_hi
+T2,-,xgb_b16 lodo auc,0.7233368054527287,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_auc
+T2,-,xgb_b16 lodo auc_lo,0.5902593355038984,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_auc_lo
+T2,-,xgb_b16 lodo auc_hi,0.7712893995262979,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_auc_hi
+T2,-,xgb_b16 lodo sr_auc,0.7433104756983399,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_sr_auc
+T2,-,xgb_b16 lodo sr_auc_lo,0.5998043664640791,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_sr_auc_lo
+T2,-,xgb_b16 lodo sr_auc_hi,0.7877557721600529,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_sr_auc_hi
+T2,-,xgb_b16 lodo cap10,0.3757203754030097,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_cap10
+T2,-,xgb_b16 lodo cap10_lo,0.2071616022621798,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_cap10_lo
+T2,-,xgb_b16 lodo cap10_hi,0.4463743124940598,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_xgb_b16_lodo_cap10_hi
+T2,-,logreg_full cv auc,0.8008827054285057,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_logreg_full_cv_auc
+T2,-,logreg_full cv auc_lo,0.6943474716963676,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_logreg_full_cv_auc_lo
+T2,-,logreg_full cv auc_hi,0.8674576131224272,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_logreg_full_cv_auc_hi
+T2,-,logreg_full cv sr_auc,0.8278141043381553,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_logreg_full_cv_sr_auc
+T2,-,logreg_full cv sr_auc_lo,0.7096888423244997,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_logreg_full_cv_sr_auc_lo
+T2,-,logreg_full cv sr_auc_hi,0.8936764126656274,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_logreg_full_cv_sr_auc_hi
+T2,-,logreg_full cv cap10,0.6659672780291337,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_logreg_full_cv_cap10
+T2,-,logreg_full cv cap10_lo,0.4575551494741542,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_logreg_full_cv_cap10_lo
+T2,-,logreg_full cv cap10_hi,0.7655832340272503,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_logreg_full_cv_cap10_hi
+T2,-,logreg_full lodo auc,0.8171154707099124,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_auc
+T2,-,logreg_full lodo auc_lo,0.7344555161141997,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_auc_lo
+T2,-,logreg_full lodo auc_hi,0.859856478471459,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_auc_hi
+T2,-,logreg_full lodo sr_auc,0.8463322072491376,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_sr_auc
+T2,-,logreg_full lodo sr_auc_lo,0.7506496376825378,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_sr_auc_lo
+T2,-,logreg_full lodo sr_auc_hi,0.8799559923089859,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_sr_auc_hi
+T2,-,logreg_full lodo cap10,0.6155344117512817,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_cap10
+T2,-,logreg_full lodo cap10_lo,0.4568447524315499,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_cap10_lo
+T2,-,logreg_full lodo cap10_hi,0.7005182089226807,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_logreg_full_lodo_cap10_hi
+T2,-,mlp_full cv auc,0.848607622407702,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mlp_full_cv_auc
+T2,-,mlp_full cv auc_lo,0.7898674136592244,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mlp_full_cv_auc_lo
+T2,-,mlp_full cv auc_hi,0.889611418505809,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mlp_full_cv_auc_hi
+T2,-,mlp_full cv sr_auc,0.8502081224161511,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mlp_full_cv_sr_auc
+T2,-,mlp_full cv sr_auc_lo,0.7762238507460415,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mlp_full_cv_sr_auc_lo
+T2,-,mlp_full cv sr_auc_hi,0.8922975016371509,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mlp_full_cv_sr_auc_hi
+T2,-,mlp_full cv cap10,0.6102280925992266,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mlp_full_cv_cap10
+T2,-,mlp_full cv cap10_lo,0.4349507318467902,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mlp_full_cv_cap10_lo
+T2,-,mlp_full cv cap10_hi,0.7157394379913039,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mlp_full_cv_cap10_hi
+T2,-,mlp_full lodo auc,0.8356681272027128,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_auc
+T2,-,mlp_full lodo auc_lo,0.7573327840795723,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_auc_lo
+T2,-,mlp_full lodo auc_hi,0.8735831082376455,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_auc_hi
+T2,-,mlp_full lodo sr_auc,0.8430217490448927,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_sr_auc
+T2,-,mlp_full lodo sr_auc_lo,0.7544633657571507,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_sr_auc_lo
+T2,-,mlp_full lodo sr_auc_hi,0.8796346581735018,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_sr_auc_hi
+T2,-,mlp_full lodo cap10,0.5992194609684725,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_cap10
+T2,-,mlp_full lodo cap10_lo,0.4272151100909571,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_cap10_lo
+T2,-,mlp_full lodo cap10_hi,0.6877527900869248,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mlp_full_lodo_cap10_hi
+T2,-,rf_full cv auc,0.8763424266244607,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rf_full_cv_auc
+T2,-,rf_full cv auc_lo,0.8079958610173458,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rf_full_cv_auc_lo
+T2,-,rf_full cv auc_hi,0.9110611767910012,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rf_full_cv_auc_hi
+T2,-,rf_full cv sr_auc,0.8990139789687188,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rf_full_cv_sr_auc
+T2,-,rf_full cv sr_auc_lo,0.8301356822641257,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rf_full_cv_sr_auc_lo
+T2,-,rf_full cv sr_auc_hi,0.9265088181989808,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rf_full_cv_sr_auc_hi
+T2,-,rf_full cv cap10,0.7136690298545968,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rf_full_cv_cap10
+T2,-,rf_full cv cap10_lo,0.5232421910727721,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rf_full_cv_cap10_lo
+T2,-,rf_full cv cap10_hi,0.8168111379906419,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rf_full_cv_cap10_hi
+T2,-,rf_full lodo auc,0.8240551107666457,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rf_full_lodo_auc
+T2,-,rf_full lodo auc_lo,0.713279691241689,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rf_full_lodo_auc_lo
+T2,-,rf_full lodo auc_hi,0.8644150981521652,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rf_full_lodo_auc_hi
+T2,-,rf_full lodo sr_auc,0.8418953310538295,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rf_full_lodo_sr_auc
+T2,-,rf_full lodo sr_auc_lo,0.7270974795495413,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rf_full_lodo_sr_auc_lo
+T2,-,rf_full lodo sr_auc_hi,0.8748141217004158,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rf_full_lodo_sr_auc_hi
+T2,-,rf_full lodo cap10,0.5337074173693709,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rf_full_lodo_cap10
+T2,-,rf_full lodo cap10_lo,0.3311366200556921,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rf_full_lodo_cap10_lo
+T2,-,rf_full lodo cap10_hi,0.6226465693191382,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rf_full_lodo_cap10_hi
+T2,-,xgb_full cv auc,0.8622574083768416,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_xgb_full_cv_auc
+T2,-,xgb_full cv auc_lo,0.7799490045557942,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_xgb_full_cv_auc_lo
+T2,-,xgb_full cv auc_hi,0.9037758313180488,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_xgb_full_cv_auc_hi
+T2,-,xgb_full cv sr_auc,0.8899944733922599,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_xgb_full_cv_sr_auc
+T2,-,xgb_full cv sr_auc_lo,0.8073041447998336,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_xgb_full_cv_sr_auc_lo
+T2,-,xgb_full cv sr_auc_hi,0.9219897654514646,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_xgb_full_cv_sr_auc_hi
+T2,-,xgb_full cv cap10,0.6982824356020233,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_xgb_full_cv_cap10
+T2,-,xgb_full cv cap10_lo,0.5157586476213001,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_xgb_full_cv_cap10_lo
+T2,-,xgb_full cv cap10_hi,0.8249955609705852,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_xgb_full_cv_cap10_hi
+T2,-,xgb_full lodo auc,0.7718534280975684,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_auc
+T2,-,xgb_full lodo auc_lo,0.6549814425325945,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_auc_lo
+T2,-,xgb_full lodo auc_hi,0.8484709815158928,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_auc_hi
+T2,-,xgb_full lodo sr_auc,0.8074242810348174,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_sr_auc
+T2,-,xgb_full lodo sr_auc_lo,0.6828804529722949,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_sr_auc_lo
+T2,-,xgb_full lodo sr_auc_hi,0.8698199083661212,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_sr_auc_hi
+T2,-,xgb_full lodo cap10,0.5350271776237647,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_cap10
+T2,-,xgb_full lodo cap10_lo,0.3226701264228392,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_cap10_lo
+T2,-,xgb_full lodo cap10_hi,0.6667967155848117,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_xgb_full_lodo_cap10_hi
+T2,-,physics_gnn cv auc,0.8438419831117387,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_auc
+T2,-,physics_gnn cv auc_lo,0.7383268725314769,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_auc_lo
+T2,-,physics_gnn cv auc_hi,0.8812230846263723,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_auc_hi
+T2,-,physics_gnn cv sr_auc,0.866464634025412,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_sr_auc
+T2,-,physics_gnn cv sr_auc_lo,0.7429434212655587,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_sr_auc_lo
+T2,-,physics_gnn cv sr_auc_hi,0.9017757011189564,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_sr_auc_hi
+T2,-,physics_gnn cv cap10,0.7089230467580983,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_cap10
+T2,-,physics_gnn cv cap10_lo,0.5034126057529115,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_cap10_lo
+T2,-,physics_gnn cv cap10_hi,0.7778248115300284,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_cv_cap10_hi
+T2,-,physics_gnn lodo auc,0.7577477177294906,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_auc
+T2,-,physics_gnn lodo auc_lo,0.6546931884769299,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_auc_lo
+T2,-,physics_gnn lodo auc_hi,0.8194942788787632,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_auc_hi
+T2,-,physics_gnn lodo sr_auc,0.7938032921132075,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_sr_auc
+T2,-,physics_gnn lodo sr_auc_lo,0.6740070375050781,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_sr_auc_lo
+T2,-,physics_gnn lodo sr_auc_hi,0.8498362738113796,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_sr_auc_hi
+T2,-,physics_gnn lodo cap10,0.5136866663405846,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_cap10
+T2,-,physics_gnn lodo cap10_lo,0.3226967922392482,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_cap10_lo
+T2,-,physics_gnn lodo cap10_hi,0.6326076492849478,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_lodo_cap10_hi
+T2,-,physics_gnn_unbounded cv auc,0.8476105364813623,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_auc
+T2,-,physics_gnn_unbounded cv auc_lo,0.7749781160001983,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_auc_lo
+T2,-,physics_gnn_unbounded cv auc_hi,0.8801454715562386,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_auc_hi
+T2,-,physics_gnn_unbounded cv sr_auc,0.8763139758130316,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_sr_auc
+T2,-,physics_gnn_unbounded cv sr_auc_lo,0.7913342106837165,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_sr_auc_lo
+T2,-,physics_gnn_unbounded cv sr_auc_hi,0.9048086971697504,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_sr_auc_hi
+T2,-,physics_gnn_unbounded cv cap10,0.694972793117123,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_cap10
+T2,-,physics_gnn_unbounded cv cap10_lo,0.4904640682686199,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_cap10_lo
+T2,-,physics_gnn_unbounded cv cap10_hi,0.7743257028988831,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_cv_cap10_hi
+T2,-,physics_gnn_unbounded lodo auc,0.7721696382891705,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_auc
+T2,-,physics_gnn_unbounded lodo auc_lo,0.6585752495642335,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_auc_lo
+T2,-,physics_gnn_unbounded lodo auc_hi,0.8332832015353147,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_auc_hi
+T2,-,physics_gnn_unbounded lodo sr_auc,0.813279619161411,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_sr_auc
+T2,-,physics_gnn_unbounded lodo sr_auc_lo,0.6804376910860734,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_sr_auc_lo
+T2,-,physics_gnn_unbounded lodo sr_auc_hi,0.8662307646810478,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_sr_auc_hi
+T2,-,physics_gnn_unbounded lodo cap10,0.5464668366165337,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_cap10
+T2,-,physics_gnn_unbounded lodo cap10_lo,0.3743029333707788,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_cap10_lo
+T2,-,physics_gnn_unbounded lodo cap10_hi,0.6700540077313255,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_physics_gnn_unbounded_lodo_cap10_hi
+T2,-,gcn cv auc,0.8492311506052481,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_gcn_cv_auc
+T2,-,gcn cv auc_lo,0.7740738686079484,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_gcn_cv_auc_lo
+T2,-,gcn cv auc_hi,0.8915693077720754,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_gcn_cv_auc_hi
+T2,-,gcn cv sr_auc,0.8652483444332668,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_gcn_cv_sr_auc
+T2,-,gcn cv sr_auc_lo,0.778138708914265,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_gcn_cv_sr_auc_lo
+T2,-,gcn cv sr_auc_hi,0.9038023714569948,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_gcn_cv_sr_auc_hi
+T2,-,gcn cv cap10,0.6358845295958698,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_gcn_cv_cap10
+T2,-,gcn cv cap10_lo,0.4327516269714178,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_gcn_cv_cap10_lo
+T2,-,gcn cv cap10_hi,0.7495773252686074,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_gcn_cv_cap10_hi
+T2,-,gcn lodo auc,0.8208517331803916,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_gcn_lodo_auc
+T2,-,gcn lodo auc_lo,0.7011570541032538,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_gcn_lodo_auc_lo
+T2,-,gcn lodo auc_hi,0.874966002750418,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_gcn_lodo_auc_hi
+T2,-,gcn lodo sr_auc,0.8470320669483019,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_gcn_lodo_sr_auc
+T2,-,gcn lodo sr_auc_lo,0.720316176639117,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_gcn_lodo_sr_auc_lo
+T2,-,gcn lodo sr_auc_hi,0.8937360995069497,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_gcn_lodo_sr_auc_hi
+T2,-,gcn lodo cap10,0.6254825253123107,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_gcn_lodo_cap10
+T2,-,gcn lodo cap10_lo,0.4038704586838981,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_gcn_lodo_cap10_lo
+T2,-,gcn lodo cap10_hi,0.7341642097035703,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_gcn_lodo_cap10_hi
+T2,-,sage cv auc,0.8588905461294543,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_sage_cv_auc
+T2,-,sage cv auc_lo,0.7942524085962976,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_sage_cv_auc_lo
+T2,-,sage cv auc_hi,0.900549196628184,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_sage_cv_auc_hi
+T2,-,sage cv sr_auc,0.8680682466130889,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_sage_cv_sr_auc
+T2,-,sage cv sr_auc_lo,0.7858290796578838,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_sage_cv_sr_auc_lo
+T2,-,sage cv sr_auc_hi,0.9084701533674746,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_sage_cv_sr_auc_hi
+T2,-,sage cv cap10,0.6334739894533709,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_sage_cv_cap10
+T2,-,sage cv cap10_lo,0.4544484040325834,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_sage_cv_cap10_lo
+T2,-,sage cv cap10_hi,0.7415066885541254,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_sage_cv_cap10_hi
+T2,-,sage lodo auc,0.834238782160926,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_sage_lodo_auc
+T2,-,sage lodo auc_lo,0.7440316484302462,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_sage_lodo_auc_lo
+T2,-,sage lodo auc_hi,0.8784121033152458,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_sage_lodo_auc_hi
+T2,-,sage lodo sr_auc,0.8469524210269196,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_sage_lodo_sr_auc
+T2,-,sage lodo sr_auc_lo,0.7447005886017233,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_sage_lodo_sr_auc_lo
+T2,-,sage lodo sr_auc_hi,0.8861443655409689,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_sage_lodo_sr_auc_hi
+T2,-,sage lodo cap10,0.5869460160456633,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_sage_lodo_cap10
+T2,-,sage lodo cap10_lo,0.3905014754198984,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_sage_lodo_cap10_lo
+T2,-,sage lodo cap10_hi,0.6890115039272093,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_sage_lodo_cap10_hi
+T2,-,gat cv auc,0.8441267719290438,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_gat_cv_auc
+T2,-,gat cv auc_lo,0.770686729482909,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_gat_cv_auc_lo
+T2,-,gat cv auc_hi,0.8926064619429468,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_gat_cv_auc_hi
+T2,-,gat cv sr_auc,0.8648940470217672,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_gat_cv_sr_auc
+T2,-,gat cv sr_auc_lo,0.7725065999636602,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_gat_cv_sr_auc_lo
+T2,-,gat cv sr_auc_hi,0.9076718216565408,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_gat_cv_sr_auc_hi
+T2,-,gat cv cap10,0.6517199231632221,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_gat_cv_cap10
+T2,-,gat cv cap10_lo,0.4181303451930058,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_gat_cv_cap10_lo
+T2,-,gat cv cap10_hi,0.7616751816578281,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_gat_cv_cap10_hi
+T2,-,gat lodo auc,0.8130124914648386,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_gat_lodo_auc
+T2,-,gat lodo auc_lo,0.6978940460441867,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_gat_lodo_auc_lo
+T2,-,gat lodo auc_hi,0.872295049395246,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_gat_lodo_auc_hi
+T2,-,gat lodo sr_auc,0.841670182189892,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_gat_lodo_sr_auc
+T2,-,gat lodo sr_auc_lo,0.7160426307748698,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_gat_lodo_sr_auc_lo
+T2,-,gat lodo sr_auc_hi,0.8932052110961473,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_gat_lodo_sr_auc_hi
+T2,-,gat lodo cap10,0.6263602240868478,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_gat_lodo_cap10
+T2,-,gat lodo cap10_lo,0.3754688299276061,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_gat_lodo_cap10_lo
+T2,-,gat lodo cap10_hi,0.7579535059744985,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_gat_lodo_cap10_hi
+T2,-,rgcn cv auc,0.8467131706671663,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rgcn_cv_auc
+T2,-,rgcn cv auc_lo,0.7801514566966568,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rgcn_cv_auc_lo
+T2,-,rgcn cv auc_hi,0.8903461048509912,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rgcn_cv_auc_hi
+T2,-,rgcn cv sr_auc,0.8524952291689054,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rgcn_cv_sr_auc
+T2,-,rgcn cv sr_auc_lo,0.7694440544780016,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rgcn_cv_sr_auc_lo
+T2,-,rgcn cv sr_auc_hi,0.8954255113270657,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rgcn_cv_sr_auc_hi
+T2,-,rgcn cv cap10,0.5888471240017632,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rgcn_cv_cap10
+T2,-,rgcn cv cap10_lo,0.4169792180469385,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rgcn_cv_cap10_lo
+T2,-,rgcn cv cap10_hi,0.7161927868976307,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rgcn_cv_cap10_hi
+T2,-,rgcn lodo auc,0.829741487275067,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_rgcn_lodo_auc
+T2,-,rgcn lodo auc_lo,0.7258466055954538,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_rgcn_lodo_auc_lo
+T2,-,rgcn lodo auc_hi,0.8750538699986028,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_rgcn_lodo_auc_hi
+T2,-,rgcn lodo sr_auc,0.8451260244765157,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_rgcn_lodo_sr_auc
+T2,-,rgcn lodo sr_auc_lo,0.7313989929494553,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_rgcn_lodo_sr_auc_lo
+T2,-,rgcn lodo sr_auc_hi,0.8857927419775952,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_rgcn_lodo_sr_auc_hi
+T2,-,rgcn lodo cap10,0.5927828044687992,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_rgcn_lodo_cap10
+T2,-,rgcn lodo cap10_lo,0.3960343652964798,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_rgcn_lodo_cap10_lo
+T2,-,rgcn lodo cap10_hi,0.693448298061535,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_rgcn_lodo_cap10_hi
+T2,-,mean cv auc,0.8711095894663776,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mean_cv_auc
+T2,-,mean cv auc_lo,0.7790491079437887,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mean_cv_auc_lo
+T2,-,mean cv auc_hi,0.9050585795047156,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mean_cv_auc_hi
+T2,-,mean cv sr_auc,0.8922044724218907,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mean_cv_sr_auc
+T2,-,mean cv sr_auc_lo,0.7952076407162215,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mean_cv_sr_auc_lo
+T2,-,mean cv sr_auc_hi,0.922454643913848,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mean_cv_sr_auc_hi
+T2,-,mean cv cap10,0.7478758876697021,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mean_cv_cap10
+T2,-,mean cv cap10_lo,0.5524740627076576,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mean_cv_cap10_lo
+T2,-,mean cv cap10_hi,0.8191033729134702,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mean_cv_cap10_hi
+T2,-,mean lodo auc,0.7776682454275061,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_mean_lodo_auc
+T2,-,mean lodo auc_lo,0.6672338224397473,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_mean_lodo_auc_lo
+T2,-,mean lodo auc_hi,0.848172650650416,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_mean_lodo_auc_hi
+T2,-,mean lodo sr_auc,0.811894223654182,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_mean_lodo_sr_auc
+T2,-,mean lodo sr_auc_lo,0.6866890444999704,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_mean_lodo_sr_auc_lo
+T2,-,mean lodo sr_auc_hi,0.8720008423037579,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_mean_lodo_sr_auc_hi
+T2,-,mean lodo cap10,0.5614102835100281,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_mean_lodo_cap10
+T2,-,mean lodo cap10_lo,0.3386299685849749,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_mean_lodo_cap10_lo
+T2,-,mean lodo cap10_hi,0.7017462837402617,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_mean_lodo_cap10_hi
+T2,-,nn_logistic cv auc,0.8745845668622275,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_auc
+T2,-,nn_logistic cv auc_lo,0.7917167932919545,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_auc_lo
+T2,-,nn_logistic cv auc_hi,0.9088385099176794,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_auc_hi
+T2,-,nn_logistic cv sr_auc,0.89790575620565,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_sr_auc
+T2,-,nn_logistic cv sr_auc_lo,0.8110279739910293,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_sr_auc_lo
+T2,-,nn_logistic cv sr_auc_hi,0.9246681677390216,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_sr_auc_hi
+T2,-,nn_logistic cv cap10,0.7433899879260704,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_cap10
+T2,-,nn_logistic cv cap10_lo,0.5622659797527162,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_cap10_lo
+T2,-,nn_logistic cv cap10_hi,0.8384319665338239,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_cv_cap10_hi
+T2,-,nn_logistic lodo auc,0.7794061208072482,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_auc
+T2,-,nn_logistic lodo auc_lo,0.6675007211635267,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_auc_lo
+T2,-,nn_logistic lodo auc_hi,0.8543524479664686,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_auc_hi
+T2,-,nn_logistic lodo sr_auc,0.8152438777042876,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_sr_auc
+T2,-,nn_logistic lodo sr_auc_lo,0.6902725020688191,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_sr_auc_lo
+T2,-,nn_logistic lodo sr_auc_hi,0.8776468398987459,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_sr_auc_hi
+T2,-,nn_logistic lodo cap10,0.5735495938108816,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_cap10
+T2,-,nn_logistic lodo cap10_lo,0.3494134934087917,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_cap10_lo
+T2,-,nn_logistic lodo cap10_hi,0.7093840901212498,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_nn_logistic_lodo_cap10_hi
+T2,-,hybrid cv auc,0.8770046766273399,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_hybrid_cv_auc
+T2,-,hybrid cv auc_lo,0.8027372103258181,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_hybrid_cv_auc_lo
+T2,-,hybrid cv auc_hi,0.9123514835133992,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_hybrid_cv_auc_hi
+T2,-,hybrid cv sr_auc,0.8976964315697126,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_hybrid_cv_sr_auc
+T2,-,hybrid cv sr_auc_lo,0.8187790285058998,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_hybrid_cv_sr_auc_lo
+T2,-,hybrid cv sr_auc_hi,0.924956381382922,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_hybrid_cv_sr_auc_hi
+T2,-,hybrid cv cap10,0.7262414107774932,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_hybrid_cv_cap10
+T2,-,hybrid cv cap10_lo,0.5499596197043415,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_hybrid_cv_cap10_lo
+T2,-,hybrid cv cap10_hi,0.8302472853642505,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_hybrid_cv_cap10_hi
+T2,-,hybrid lodo auc,0.7783326859678142,metrics_summary,auc,20261030-164726_S15_headline,figT2_-_hybrid_lodo_auc
+T2,-,hybrid lodo auc_lo,0.6675507734623684,metrics_summary,auc_lo,20261030-164726_S15_headline,figT2_-_hybrid_lodo_auc_lo
+T2,-,hybrid lodo auc_hi,0.8485587387832483,metrics_summary,auc_hi,20261030-164726_S15_headline,figT2_-_hybrid_lodo_auc_hi
+T2,-,hybrid lodo sr_auc,0.8085402397029993,metrics_summary,sr_auc,20261030-164726_S15_headline,figT2_-_hybrid_lodo_sr_auc
+T2,-,hybrid lodo sr_auc_lo,0.6889363359702928,metrics_summary,sr_auc_lo,20261030-164726_S15_headline,figT2_-_hybrid_lodo_sr_auc_lo
+T2,-,hybrid lodo sr_auc_hi,0.8692191454441479,metrics_summary,sr_auc_hi,20261030-164726_S15_headline,figT2_-_hybrid_lodo_sr_auc_hi
+T2,-,hybrid lodo cap10,0.5175000664958818,metrics_summary,cap10,20261030-164726_S15_headline,figT2_-_hybrid_lodo_cap10
+T2,-,hybrid lodo cap10_lo,0.3245523608275725,metrics_summary,cap10_lo,20261030-164726_S15_headline,figT2_-_hybrid_lodo_cap10_lo
+T2,-,hybrid lodo cap10_hi,0.6564885055627597,metrics_summary,cap10_hi,20261030-164726_S15_headline,figT2_-_hybrid_lodo_cap10_hi

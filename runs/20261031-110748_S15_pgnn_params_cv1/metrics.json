@@ -1,0 +1,11 @@
+{
+ "unit": "cv1",
+ "rows": 122580,
+ "finite": true,
+ "inside": {
+  "c": 1.0,
+  "phi": 1.0,
+  "z": 1.0
+ },
+ "wall_s": 47.3
+}

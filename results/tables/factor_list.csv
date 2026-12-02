@@ -1,0 +1,49 @@
+factor,group,source,path,kind,time,fos_role,baseline16,in_full_stack,reason
+elevation,terrain,FABDEM V1-2 (unfilled),/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/dem.tif,continuous,static,,True,False,Spearman |rho| = 0.81 with soil_depth (kept: FoS role)
+slope,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/slope.tif,continuous,static,beta (slope angle),True,True,kept (VIF 1.53)
+aspect_sin,terrain,FABDEM,/Volumes/SSD Ex/landslide-hybrid/data/interim/factors/aspect_sin.tif,continuous,static,,True,True,kept (VIF 1.90)
+aspect_cos,terrain,FABDEM,/Volumes/SSD Ex/landslide-hybrid/data/interim/factors/aspect_cos.tif,continuous,static,,True,True,kept (VIF 1.14)
+plan_curv,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/plan_curv.tif,continuous,static,,True,True,kept (VIF 1.68)
+prof_curv,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/prof_curv.tif,continuous,static,,True,True,kept (VIF 1.68)
+relief_300m,terrain,FABDEM,/Volumes/SSD Ex/landslide-hybrid/data/interim/factors/relief_300m.tif,continuous,static,,True,False,Spearman |rho| = 0.82 with soil_depth (kept: FoS role)
+twi,terrain,FABDEM (D-inf),/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/twi.tif,continuous,static,wetness (a/b),True,False,VIF 11.1 > 5 (only FoS-role variables left above 5)
+sca,terrain,FABDEM (D-inf),/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/sca.tif,continuous,static,wetness: contributing area a/b,False,True,kept (VIF 2.25)
+spi,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/spi.tif,continuous,static,,False,False,Spearman |rho| = 0.85 with sca (kept: FoS role)
+tpi_150,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/tpi_150.tif,continuous,static,,False,False,Spearman |rho| = 0.84 with tpi_450
+tpi_450,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/tpi_450.tif,continuous,static,,False,False,Spearman |rho| = 0.82 with tpi_1500
+tpi_1500,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/tpi_1500.tif,continuous,static,,False,True,kept (VIF 2.49)
+tri,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/tri.tif,continuous,static,,False,False,Spearman |rho| = 0.94 with slope (kept: FoS role)
+windward,terrain,FABDEM,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/windward.tif,continuous,static,,False,False,VIF 7.2 > 5
+dist_drainage,terrain,FABDEM channels,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/dist_drainage.tif,continuous,static,,False,True,kept (VIF 1.82)
+hand,terrain,FABDEM channels,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/terrain/hand.tif,continuous,static,,False,False,VIF 5.9 > 5
+geology,geology,USGS OF 97-470,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/geology.tif,categorical,static,"c', phi' priors by formation",False,True,"categorical: area fractions, not screened"
+dist_faults,geology,USGS; GEM GAF; local faults,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/dist_faults.tif,continuous,static,,False,True,kept (VIF 1.92)
+soil_depth,soils,Pelletier et al. 2016,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/soil_depth.tif,continuous,static,z (soil depth prior),False,True,kept (VIF 2.36)
+clay,soils,SoilGrids 2.0,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/soil.tif,continuous,static,Ks class (texture),False,True,kept (VIF 1.37)
+sand,soils,SoilGrids 2.0,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/soil.tif,continuous,static,Ks class (texture),False,True,kept (VIF 2.21)
+bdod,soils,SoilGrids 2.0,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/soil.tif,continuous,static,gamma (unit weight),False,False,Spearman |rho| = 0.83 with soil_depth
+worldcover,land cover,ESA WorldCover v200,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/worldcover.tif,categorical,static (2021),,False,True,"categorical: area fractions, not screened"
+canopy,land cover,ETH canopy height 2020,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/canopy.tif,continuous,static (2020),root cohesion proxy,False,True,kept (VIF 1.52)
+treecover2000,land cover,Global Forest Change v1.12,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/hansen.tif,continuous,static (2000),,False,True,kept (VIF 1.99)
+hillcut_nf,human modification,SRTM v3 minus GLO-30,/Volumes/SSD Ex/landslide-hybrid/data/interim/factors/hillcut_nf.tif,continuous,static (2000 vs ~2013),,False,True,kept (VIF 1.12)
+dist_roads,human modification,OpenStreetMap,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/dist_roads.tif,continuous,static (OSM 2024),,False,True,kept (VIF 1.53)
+road_cells,human modification,"OpenStreetMap (node mean = road density, share of cells crossed by a road)",/Volumes/SSD Ex/landslide-hybrid/data/interim/factors/road_cells.tif,continuous,static (OSM 2024),,False,True,kept (VIF 1.06)
+buildings_2016,human modification,Google Open Buildings 2.5D Temporal,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/buildings.tif,continuous,static (2016),,False,True,kept (VIF 1.11)
+camp_frac,human modification,HDX camp outlines,/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/camp_frac.tif,continuous,static (2017+),,False,True,kept (VIF 1.01)
+t2m_annual,baseline covariates,ERA5-Land,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/era5_<y-1>.tif,continuous,year before (from 2000),,True,True,kept (VIF 1.86)
+soil_water_l1_annual,baseline covariates,ERA5-Land,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/era5_<y-1>.tif,continuous,year before (from 2000),,True,True,kept (VIF 1.36)
+ndvi_annual,baseline covariates,Landsat C2 (<2017) / Sentinel-2,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/optical_<y-1>.tif,continuous,year before (from 2000),,True,True,kept (VIF 3.14)
+ndmi_annual,baseline covariates,Landsat / Sentinel-2,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/optical_<y-1>.tif,continuous,year before (from 2000),,True,True,kept (VIF 2.62)
+nbr_annual,baseline covariates,Landsat / Sentinel-2,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/optical_<y-1>.tif,continuous,year before (from 2000),,True,False,Spearman |rho| = 0.94 with ndmi_annual
+s1_vv_annual,baseline covariates,Sentinel-1 GRD,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/s1_<y-1>.tif,continuous,year before (from 2015),,True,True,kept (VIF 2.00)
+s1_vh_annual,baseline covariates,Sentinel-1 GRD,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/s1_<y-1>.tif,continuous,year before (from 2015),,True,False,Spearman |rho| = 0.93 with s1_vv_annual
+dw_tree_prob_annual,baseline covariates,Dynamic World V1,/Volumes/SSD Ex/landslide-hybrid/data/raw/chittagong/gee/dw_<y-1>.tif,continuous,year before (from 2015),,True,True,kept (VIF 1.66)
+forest_loss_before,land cover,Global Forest Change v1.12 (loss year <= y-1),/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/hansen.tif,binary,year before (from 2001),,False,True,kept (VIF 1.06)
+relief_100m,not used,,,,,,False,False,replaced by relief_300m (framework: window set to 300 m)
+ndvi_monsoon,not used,,,,,,False,False,Sentinel-2 monsoon median 2019-2024 post-dates every training landslide (leakage rule); annual NDVI of the year before carries vegetation
+ksat (HiHydroSoil v2),not used,,,,,,False,False,"framework: not needed, SoilKsatDB bounds and SoilGrids texture carry Ks"
+imerg_annual_mm,not used,,,,,,False,False,not a static factor in the framework: rainfall enters as daily IMERG and the design recharge
+worldpop_2020,not used,,,,,,False,False,"framework: not needed, building density carries exposure"
+buildings 2023 band,not used,,,,,,False,False,post-dates the training landslides; 2016 band used
+alphaearth_2017/2024,not used,,,,,,False,False,deferred (README)
+"srtm, glo30, fabdem",not used,,,,,,False,False,"inputs to hillcut_nf and the DEM check, not factors"

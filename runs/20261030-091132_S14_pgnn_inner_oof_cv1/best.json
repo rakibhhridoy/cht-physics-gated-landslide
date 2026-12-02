@@ -1,0 +1,22 @@
+{
+ "unit": "cv1",
+ "params_from": "/workspace/p2/runs/20261027-161203_S12_tune_physics_gnn_full_cv1_woa/best.json",
+ "params": {
+  "width": 77,
+  "layers": 3,
+  "dropout": 0.31069823323476536,
+  "lr": 0.00136207863453262,
+  "weight_decay": 7.732288447875557e-07,
+  "lambda_F": 0.020250699923345557,
+  "lambda_M": 0.12571070709858148,
+  "lambda_P": 0.6728474393901107,
+  "focal_gamma": 0.0
+ },
+ "calib_tags": [
+  "cv1i0",
+  "cv1i2",
+  "cv1i3",
+  "cv1i4"
+ ],
+ "members": 10
+}

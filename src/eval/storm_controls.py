@@ -32,6 +32,7 @@ FAMILIES = {
     "physics": [("physics_gnn", z) for z in CONTROLS + ("mlp_full", "xgb_full")],
     "no_labels": [(a, z) for a in ("slope", "fos_cal") for z in ("xgb_full", "physics_gnn")],
     "combiner": [("hybrid", "mean")],
+    "unbounded": [("physics_gnn", "physics_gnn_unbounded")],  # exploratory (S25b): bounded vs unbounded conductivity
 }
 
 
@@ -71,8 +72,12 @@ def main(draws):
     d = D.load("r1")
     t, sc = all_scores(d)
     ran = {}
-    for m in CONTROLS:
-        f = sorted(glob.glob(str(ROOT / "runs" / f"*_S16_tune_{m}_full_all_woa_stormctl")))
+    for m in CONTROLS + ("physics_gnn_unbounded",):
+        # S25b (Dec 2026): full 60-evaluation search on 'all' (tag stormfull) replaces the S23 no-search controls
+        # (tag stormctl, kept in results/tables/forward_controls*_nosearch_S23.csv)
+        f = sorted(glob.glob(str(ROOT / "runs" / f"*_S16_tune_{m}_full_all_woa_stormfull")))
+        if not f and m != "physics_gnn_unbounded":
+            f = sorted(glob.glob(str(ROOT / "runs" / f"*_S16_tune_{m}_full_all_woa_stormctl")))
         f = [x for x in f if glob.glob(x + "/predictions.parquet")]
         if f:
             L, _ = H.member_mean(f[-1] + "/predictions.parquet", False)
@@ -85,11 +90,11 @@ def main(draws):
     use = [m for m in ("fos_cal", "slope", "physics_gnn", "mean", "nn_logistic", "hybrid", "mlp_full", "xgb_full", *ran)]
     pm, b = boot(tt, {m: sc[m][keep] for m in use}, draws, np.random.default_rng(16))
     res = pd.DataFrame([{"model": m, **pm[m], **{f"{k}_{q}": np.nanquantile(b[m][k], p) for k in b[m] for q, p in (("lo", .025), ("hi", .975))},
-                         "search": "params of best inner fold, no search" if m in ran else "full"} for m in use]).sort_values("auc", ascending=False)
+                         "search": ("params of best inner fold, no search" if ran.get(m, "").endswith("stormctl") else "full") if m in ran else "full"} for m in use]).sort_values("auc", ascending=False)
     cmp = [compare(pm, b, fam, n) for n, fam in FAMILIES.items()]
     i = (tt.district == "Bandarban").to_numpy()
     tb = tt[i].reset_index(drop=True)
-    ub = ["physics_gnn", "xgb_full", "mlp_full", *ran]
+    ub = ["physics_gnn", "xgb_full", "mlp_full", *[m for m in ran if m in CONTROLS]]  # pre-specified family: controls only
     pb, bb = boot(tb, {m: sc[m][keep][i] for m in ub}, draws, np.random.default_rng(17))
     cmp.append(compare(pb, bb, [("physics_gnn", z) for z in ub[1:]], "bandarban"))
     cmp = pd.concat(cmp, ignore_index=True)

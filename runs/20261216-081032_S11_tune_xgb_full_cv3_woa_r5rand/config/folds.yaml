@@ -1,0 +1,29 @@
+# Validation (framework: "Validation, transfer and metrics", "Cutting the graph for validation")
+catchment_cv:
+  units: "HydroBASINS level 12"
+  n_outer: 5
+  balance: landslide_count
+  inner: "the other 4 outer folds' catchments, catchment-grouped (inner folds = 4)"   # framework does not fix the number; set here
+  seed: 20261020
+inductive:
+  cut_edges_across: [fold, district]
+  drop_nodes_within_hops_of_border: 1
+  withheld_district_graph_built_alone: true
+district_transfer:
+  districts: [Chattogram, "Cox's Bazar", Rangamati, Khagrachhari, Bandarban]
+  flag_if_landslide_nodes_below: 30
+  covariate_shift: adversarial_validation
+  area_of_applicability: true
+forward_2023: {train_through: 2022, test: "NASA open inventory 6 Aug 2023 (1,811 points)"}
+temporal_holdout: {static_train_through: 2023, test_years: [2024, 2025, 2026],
+                   storms: ["2024-08-21/2024-08-25", "2026-07-05/2026-07-12"], daily: [held_out_years, leave_one_year_out]}
+comparability: {random_split: "70:30", blocks_km: 5, n_blocks_folds: 10}
+location_proxy_null: [coordinates, annual_rainfall, distance_to_faults]
+robustness_partitions: {latitude_bands: 5, blocks_km: 5}
+taiwan: {enabled: false}
+bootstrap:
+  draws: 2000
+  unit_static: catchment
+  unit_daily: district_year
+  interval: two_sided_95
+  multiple_testing: holm

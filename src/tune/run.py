@@ -60,6 +60,8 @@ def objective(model, prob, outer, inputs, seed, threads):
 def final(model, prob, outer, inputs, params, members, threads, run, variants=True):
     """Final members on the outer training area; returns the outer AUC of the member-mean score."""
     inner = (model == "xgb" and inputs == "full") or model == "physics_gnn"
+    if os.environ.get("RERUN_OUTER_ONLY") == "1":  # Dec 2026 reruns R3/R5: outer members only, no gate inputs or variants
+        inner, variants = False, False
     if model in CELLS:
         from src.models import cells
         pr = cells.final(prob[0], prob[1], model, inputs, params, outer, members, inner)

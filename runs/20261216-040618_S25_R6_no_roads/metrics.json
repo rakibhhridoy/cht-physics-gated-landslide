@@ -1,0 +1,12 @@
+{
+ "catchment_xgb_noroad": 0.8075254335422587,
+ "catchment_hybrid_noroad": 0.8434984377960202,
+ "district_xgb_noroad": 0.7427688803526696,
+ "district_hybrid_noroad": 0.7680754027015646,
+ "storm_xgb_noroad": 0.5579082768239851,
+ "storm_hybrid_noroad": 0.6405547180334419,
+ "storm_xgb_full (original)": 0.6162978387718464,
+ "storm_hybrid (original)": 0.6512017155634535,
+ "storm_physics_gnn (original)": 0.6735462651426571,
+ "wall_s": 3768.4
+}

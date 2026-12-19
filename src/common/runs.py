@@ -11,7 +11,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 CFG = ROOT / "config"
-REUSE = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper")
+REUSE = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper")
 
 
 def load(name):

@@ -9,8 +9,8 @@ W=${1:-3}
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 [ -d p2/src ] || (mkdir -p p2 && tar -xzf code.tgz --no-same-owner -C p2)
 tar -xzf calib.tgz --no-same-owner -C p2
-mkdir -p "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data" && tar -xzf E.tgz -C /tmp \
-  && cp -r /tmp/E/processed "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/"
+mkdir -p "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data" && tar -xzf E.tgz -C /tmp \
+  && cp -r /tmp/E/processed "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data/"
 python -c "import torch_geometric, numpyro" 2>/dev/null || pip install -q -r p2/pod/requirements.txt > pip.log 2>&1
 mkdir -p jobs p2/logs && touch p2/logs/progress.md
 printf "%s\n" "physics_gnn full all" "mlp full all" "mlp b16 all" > joblist.txt

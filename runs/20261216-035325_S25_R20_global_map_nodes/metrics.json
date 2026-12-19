@@ -1,0 +1,12 @@
+{
+ "catchment_nasa_map": 0.510792470200595,
+ "catchment_slope": 0.5843874252577004,
+ "district_nasa_map": 0.6125938703144383,
+ "district_slope": 0.659213058138505,
+ "storm_nasa_map": 0.6092385109280135,
+ "storm_slope": 0.6815546375564567,
+ "storm_physics_gnn": 0.6735462651426571,
+ "storm_xgb_full": 0.6162978387718464,
+ "storm_hybrid": 0.6512017155634535,
+ "wall_s": 9.3
+}

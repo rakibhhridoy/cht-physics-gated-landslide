@@ -6,8 +6,8 @@ set -e
 cd /workspace
 OUTER=${1:-0}; TAG=${2:-pilot}
 [ -d p2/src ] || (mkdir -p p2 && tar -xzf code.tgz -C p2)  # rerun: keep patched files
-mkdir -p "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data" && tar -xzf E.tgz -C /tmp \
-  && cp -r /tmp/E/processed "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/"
+mkdir -p "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data" && tar -xzf E.tgz -C /tmp \
+  && cp -r /tmp/E/processed "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data/"
 echo "installing" > status.txt
 pip install -q -r p2/pod/requirements.txt > pip.log 2>&1
 cd p2

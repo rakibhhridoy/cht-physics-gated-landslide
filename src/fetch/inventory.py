@@ -9,7 +9,7 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-R = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data")
+R = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data")
 
 # (dataset, region, role, framework status, path relative to R or None, note)
 ROWS = [

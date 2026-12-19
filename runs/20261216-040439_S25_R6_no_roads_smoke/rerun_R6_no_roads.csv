@@ -1,0 +1,3 @@
+design,model,auc
+catchment,xgb_noroad,0.8308497542732031
+catchment,hybrid_noroad,0.8462154314549094

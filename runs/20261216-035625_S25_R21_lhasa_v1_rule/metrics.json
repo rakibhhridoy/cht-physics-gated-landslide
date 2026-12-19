@@ -1,0 +1,13 @@
+{
+ "source_run": "20261102-152526_S19_daily_hazard",
+ "events": 58,
+ "ahead": 34,
+ "same_day": 6,
+ "late": 2,
+ "missed": 16,
+ "false_alarm_days_per_district_year_2018_26": 13.533333333333331,
+ "heldout_trigger_days": 34,
+ "heldout_hit_rate": 0.7941176470588235,
+ "heldout_false_alarm_days_per_district_year": 16.266666666666666,
+ "wall_s": 0.2
+}

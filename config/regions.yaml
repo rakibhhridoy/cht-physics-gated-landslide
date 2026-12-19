@@ -1,5 +1,5 @@
 # Study regions (framework: "Study domain and data rule"). Areas are approximate (framework open question: BBS 2022).
-reuse_root: "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper"   # read-only earlier project
+reuse_root: "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper"   # read-only earlier project
 chittagong:
   enabled: true
   crs: "EPSG:32646"          # UTM 46N

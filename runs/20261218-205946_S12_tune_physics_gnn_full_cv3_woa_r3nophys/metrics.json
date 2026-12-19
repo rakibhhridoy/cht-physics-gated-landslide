@@ -1,0 +1,7 @@
+{
+ "best_inner_auc": 0.8748255141017331,
+ "params_from": "pod/r3_params/cv3.json",
+ "outer_auc": 0.9007068288424346,
+ "final_wall_s": 42,
+ "wall_s": 45.7
+}

@@ -10,7 +10,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-R = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data")
+R = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data")
 OUT = ROOT / "data" / "raw" / "manifest.csv"
 
 # dataset, path under R (file or folder), url/doi, licence, original access date if known

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the archive and the article."
 title: "Physics-gated machine learning for landslide susceptibility in the Chittagong Hill Tracts: code and data"
-version: 1.0.0
-date-released: 2026-12-02
-doi: 10.5281/zenodo.24741737
+version: 1.1.0
+date-released: 2026-12-20
+doi: 10.5281/zenodo.25431803
 license: MIT
 repository-code: https://github.com/rakibhhridoy/cht-physics-gated-landslide
 authors:

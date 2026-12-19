@@ -50,9 +50,8 @@ done
 if [ $ok != 1 ]; then say "ALERT pull not verified; pod $ID left running"; exit 1; fi
 say "pulled and verified: $n files, md5 $got"
 
-runpodctl pod delete "$ID" > /dev/null 2>&1
-sleep 20
-if runpodctl pod list 2>/dev/null | grep -q "$ID"; then say "ALERT pod $ID still listed after delete"; exit 2; fi
+# GraphQL, not runpodctl: rest.runpod.io does not resolve on this network (Dec 2026)
+if ! python3 "$REPO/pod/rp_terminate.py" "$ID" > /dev/null 2>&1; then say "ALERT pod $ID still listed after delete"; exit 2; fi
 say "pod $ID deleted"
 up
 # merge: runs into the repo, job logs + status beside them, pod progress lines appended (pod clock is UTC)

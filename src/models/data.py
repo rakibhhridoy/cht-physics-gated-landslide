@@ -15,6 +15,7 @@ Inner folds. Inside outer catchment fold f, the inner folds are the other four o
 """
 from functools import lru_cache
 
+import os
 import geopandas as gpd
 import numpy as np
 import pandas as pd
@@ -109,8 +110,16 @@ def _adjacency(key, n):
 
 
 def negatives(key, d, train_mask, seed, ratio=2):
-    """Physics-guided negatives inside the training area. Returns node ids and a log of slope classes."""
+    """Physics-guided negatives inside the training area. Returns node ids and a log of slope classes.
+    NEG_MODE=random (environment; rerun R5, Dec 2026): `ratio` x positives drawn uniformly from the same pool (hill,
+    non-landslide, outside the 20 m exclusion), with no factor-of-safety filter, slope matching or ring split."""
     rng = np.random.default_rng(seed)
+    if os.environ.get("NEG_MODE") == "random":
+        ex = _excluded_20m(key)
+        pool = np.flatnonzero((train_mask & d.hill & (d.positive == 0) & ~d.node.isin(ex)).to_numpy())
+        need = ratio * int((train_mask & (d.positive == 1)).sum())
+        idx = rng.choice(pool, need, replace=False)
+        return d.node.to_numpy()[idx], pd.DataFrame([{"mode": "random", "positives": need // ratio, "need": need, "pool": len(pool)}])
     n = int(d.node.max()) + 1
     A = _adjacency(key, n)
     pos = np.zeros(n, np.int8)

@@ -1,0 +1,7 @@
+{
+ "best_inner_auc": 0.86609349643046,
+ "params_from": "pod/r5_params/all.json",
+ "outer_auc": 0.9736360416027136,
+ "final_wall_s": 71,
+ "wall_s": 75.1
+}

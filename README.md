@@ -1,14 +1,23 @@
 # Physics-gated machine learning for landslide susceptibility in the Chittagong Hill Tracts
 
-Code for the article *Physics-gated machine learning for landslide susceptibility and daily hazard in the
-data-poor Chittagong Hill Tracts* (Zubyer and Hasan, submitted to *npj Natural Hazards*).
+Code for the article *Physics-gated machine learning for landslide susceptibility in the Chittagong Hill Tracts*
+(Zubyer and Hasan, submitted to *npj Natural Hazards*).
 
 The study compares an XGBoost baseline with a physics-guided graph neural network (GNN) and a physics-gated
 hybrid, which weighs the GNN, a calibrated infinite-slope factor of safety and XGBoost at each slope unit. The
 models are tested on held-out catchments, on withheld districts and on landslides mapped after the storm of
 6 August 2023, and the hybrid is coupled with antecedent rainfall for daily hazard.
 
-Archive (code and data): https://doi.org/10.5281/zenodo.24741737
+Archive (code and data): release 1.1.0, https://doi.org/10.5281/zenodo.25431803 (all releases:
+https://doi.org/10.5281/zenodo.24741736).
+
+Release 1.1.0 adds the December 2026 analyses of the revised manuscript: `src/eval/reruns_dec.py` (road distance,
+within- and between-district storm skill, ensemble spread, the global map at node level, the original LHASA rule,
+monsoon-only daily skill, node area and point snapping, robustness ranks, refits without road features and with
+hill-cut thresholds, and the scorer for the GNN without physics losses and with random negatives), storm controls
+tuned with the full search (`src/eval/storm_controls.py`, including GAT and an unbounded physics-guided GNN), the
+manuscript figures (`src/report/ms_figures_dec.py`, output in `results/figures/ms_dec/`), the new tables in
+`results/tables/rerun_*.csv` and the run records in `runs/202612*`.
 
 ## Contents
 
@@ -46,7 +55,7 @@ were delineated with r.slopeunits in GRASS GIS.
 inventory, cleaning, feature and graph steps (the downloads of S02 run from `src/fetch/`). Later steps run their modules directly, for example
 `python -m src.physics.calibrate`, `python -m src.tune.run`, `python -m src.models.stack`,
 `python -m src.eval.headline`, `python -m src.eval.transfer`, `python -m src.daily.hazard` and
-`python -m src.report.ms_figures`. Each module documents its options in its docstring.
+`python -m src.eval.reruns_dec` and `python -m src.report.ms_figures_dec`. Each module documents its options in its docstring.
 
 Some scripts contain absolute paths of the authors' machines (for example under `/Volumes/`). Change them to
 your own data location before running. Raw inputs are public and are not redistributed; `src/fetch/` retrieves

@@ -8,7 +8,7 @@ import rasterio
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
-E = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data")  # earlier project, read-only
+E = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data")  # earlier project, read-only
 CFG = yaml.safe_load(open(ROOT / "config/cleaning.yaml"))
 GRID = json.load(open(ROOT / "data/processed/grid.json"))
 INTERIM = ROOT / "data/interim/clean"

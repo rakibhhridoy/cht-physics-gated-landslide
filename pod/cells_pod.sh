@@ -8,8 +8,8 @@ cd /workspace
 W=${1:-4}
 export CELLS_NJOBS=$(( $(nproc) / W )) PYTHONWARNINGS='ignore::UserWarning' OMP_NUM_THREADS=1
 [ -d p2/src ] || (mkdir -p p2 && tar -xf cells.tar -C p2)
-mkdir -p "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim" \
-  && cp -rn p2/E/graph "/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/"
+mkdir -p "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data/interim" \
+  && cp -rn p2/E/graph "/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data/interim/"
 export PATH=/opt/venv/bin:$PATH  # runpod/base CPU image has Python 3.8: Python 3.11 venv via uv, Mac versions
 [ -x /opt/venv/bin/python ] || { curl -LsSf https://astral.sh/uv/install.sh | sh; ~/.local/bin/uv venv -p 3.11 /opt/venv \
   && ~/.local/bin/uv pip install -p /opt/venv/bin/python pandas==2.2.3 pyarrow pyyaml scipy scikit-learn==1.8.0 \

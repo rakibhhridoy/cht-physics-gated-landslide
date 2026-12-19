@@ -1,0 +1,6 @@
+model,catchment_auc,storm_auc
+physics_gnn_r3nophys,,
+physics_gnn_r5rand,,
+xgb_full_r5rand,0.8804183536105515,0.6178405030373044
+physics_gnn,0.8438419831117386,0.6735462651426571
+xgb_full,0.8622574083768416,0.6162978387718464

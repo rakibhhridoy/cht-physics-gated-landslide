@@ -1,0 +1,7 @@
+{
+ "best_inner_auc": 0.8632092254785514,
+ "params_from": "runs/20261027-220359_S11_tune_xgb_full_cv0_woa/best.json",
+ "outer_auc": 0.8733346488878866,
+ "final_wall_s": 21,
+ "wall_s": 24.3
+}

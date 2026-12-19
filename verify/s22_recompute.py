@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "verify/out"
 OUT.mkdir(parents=True, exist_ok=True)
 GR = ROOT / "data/processed/graph_r1"
-EARLIER = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data")
+EARLIER = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data")
 B = 2000
 CHUNK = 100
 SEED = 22

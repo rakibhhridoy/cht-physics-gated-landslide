@@ -1,0 +1,10 @@
+{
+ "controls": [
+  "sage",
+  "gcn",
+  "rgcn",
+  "gat",
+  "physics_gnn_unbounded"
+ ],
+ "wall_s": 515.4
+}

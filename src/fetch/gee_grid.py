@@ -66,7 +66,7 @@ def _tile(img, col0, row0, w, h, band_names):
             time.sleep(10 * (attempt + 1))
 
 
-HILL_MASK = Path("/Volumes/SSD Rx/Research/LandSlide/npj Natural Hazards Paper/data/interim/slopeunits/units_r1.tif")
+HILL_MASK = Path("/Volumes/SSD Rx/Research/LandSlide/physics/npj Natural Hazards Paper/data/interim/slopeunits/units_r1.tif")
 
 
 def hill_tiles(side):

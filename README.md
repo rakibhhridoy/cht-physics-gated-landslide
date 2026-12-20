@@ -8,10 +8,10 @@ hybrid, which weighs the GNN, a calibrated infinite-slope factor of safety and X
 models are tested on held-out catchments, on withheld districts and on landslides mapped after the storm of
 6 August 2023, and the hybrid is coupled with antecedent rainfall for daily hazard.
 
-Archive (code and data): release 1.1.0, https://doi.org/10.5281/zenodo.25431803 (all releases:
+Archive (code and data): release 1.1.1, https://doi.org/10.5281/zenodo.25453709 (all releases:
 https://doi.org/10.5281/zenodo.24741736).
 
-Release 1.1.0 adds the December 2026 analyses of the revised manuscript: `src/eval/reruns_dec.py` (road distance,
+Release 1.1.1 adds `prespecification/`, the pre-specified comparisons and decision rules. Release 1.1.0 adds the December 2026 analyses of the revised manuscript: `src/eval/reruns_dec.py` (road distance,
 within- and between-district storm skill, ensemble spread, the global map at node level, the original LHASA rule,
 monsoon-only daily skill, node area and point snapping, robustness ranks, refits without road features and with
 hill-cut thresholds, and the scorer for the GNN without physics losses and with random negatives), storm controls
@@ -36,6 +36,7 @@ manuscript figures (`src/report/ms_figures_dec.py`, output in `results/figures/m
 | `verify/` | Independent recomputation of the results log, written without importing `src/eval` |
 | `config/` | Cleaning rules, folds, models, regions and tuner budgets; `FROZEN.txt` holds the hashes of the frozen cleaning rules |
 | `pod/` | Shell scripts used to run the searches on RunPod GPU and CPU pods |
+| `prespecification/` | The comparisons, tests, Holm families, robustness checks and decision rules as fixed on 18 October 2026, before any outer fold or the 2023 storm inventory was scored |
 | `runs/` | One record per run: configuration snapshot, seed, git commit, metrics and search history |
 | `results/` | Results log, decision rules, tables, figures and the verification report |
 | `refs/` | Reference list checked against Crossref |
